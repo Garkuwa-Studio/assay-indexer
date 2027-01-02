@@ -6,6 +6,7 @@ import {
   matchesTemplate,
   sep1Fields,
   tally,
+  type TomlFetch,
 } from "../src/toml/index.js";
 import { errors, fixture, fixtureFetcher, ISSUER } from "./helpers.js";
 
@@ -87,7 +88,7 @@ describe("findCurrency", () => {
 
 describe("failed files", () => {
   const t = (error_kind: string | null, http_status: number | null = null, error = "") =>
-    ({ url: T, http_status, error_kind, error, data: null }) as Parameters<typeof isTemporary>[0];
+    ({ url: T, http_status, error_kind, error, data: null }) as TomlFetch;
   it("retries only failures that may pass", () => {
     for (const x of [t("timeout"), t("network"), t("http_5xx", 503), t("http_4xx", 429)])
       expect(isTemporary(x)).toBe(true);

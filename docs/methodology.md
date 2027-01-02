@@ -14,7 +14,9 @@ transcriptions are recorded. For a quick overview, see the
 3. Keeps assets with `is_asset_anchored = true` or an
    `attestation_of_reserve` link.
 4. Fetches each reserve link (GET): HTTP status, final URL, content type,
-   size, `Last-Modified`, SHA-256 of the body, and the kind of failure.
+   size, `Last-Modified`, SHA-256 of the body, and the kind of failure. A
+   temporary failure is tried up to three more times, after 1, 2 and 5
+   minutes; `checked_at` is the time of the last try.
 5. Reads figures from a `reserve-report-v0` JSON report, or from a manual
    transcription in `data/manual/`.
 6. Checks `collateral_address_signatures` for Stellar addresses and reads
@@ -40,7 +42,7 @@ Discovery starts from the ledger, not from a list of known issuers:
    exact `code` or a `code_template` (`?` is any one character). Entries that
    only link to another file (`toml = "…"`) are followed.
 3. A temporary failure (timeout, network, HTTP 429 or 5xx) is tried a second
-   time.
+   time, at least a minute later.
 
 `summary.toml_files` and `summary.linked_currency_files` say how many files
 were fetched, loaded and failed, by reason. **Coverage is every asset matched
