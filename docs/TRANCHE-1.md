@@ -44,7 +44,7 @@
 
 ## Section 3: Status
 
-Checked 2 January 2027. **5 done, 8 partly done, 4 missing.**
+Checked 2 January 2027. **6 done, 7 partly done, 4 missing.**
 
 Code was read at commit `21fbc5e`; `main` on GitHub differs from it only by
 newer `data/snapshots/board-*.json` files. Lint, typecheck and all 56 tests
@@ -72,9 +72,9 @@ snapshot" means
 - **Done: ledger and timestamp on each asset record.**
   - Each record now has its own `ledger` and `computed_at` (`AssetEntry` in `src/types.ts`; tested in `test/run.test.ts`).
   - In the latest snapshot all 22,754 records have both, and every ledger is within the run.
-- **Partly done: four fixture tests.**
-  - Passing in `test/run.test.ts`: broken link (GOLD, HTTP 403), unstructured PDF (BOND, `test/fixtures/report.pdf`), structured report (USDX, `test/fixtures/reserves.json`).
-  - A missing link is tested only as a function input (`test/status.test.ts`) and a hand-built record (`test/headline.test.ts`). No fixture asset goes through a run and ends as `NO_REPORT_LINK`.
+- **Done: four fixture tests.**
+  - Each goes through a full run in `test/run.test.ts`: missing link (CASH, anchored with no `attestation_of_reserve` in `test/fixtures/stellar.toml`), broken link (GOLD, HTTP 403), unstructured PDF (BOND, `test/fixtures/report.pdf`), structured report (USDX, `test/fixtures/reserves.json`).
+  - The missing-link asset ends as `NO_REPORT_LINK`, with its report date, age and coverage null.
 - **Done: manually transcribed figures flagged.**
   - `manually_transcribed` is set in `src/run.ts` and tested in `test/run.test.ts`, `test/api.test.ts` and `test/manual.test.ts`.
   - 20 headline assets have a transcription in `data/manual/`, each with its source, page and as-of date. All 20 are flagged in the latest snapshot, and their figures match the files.
