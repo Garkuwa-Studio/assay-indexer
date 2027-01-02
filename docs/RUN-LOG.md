@@ -10,6 +10,7 @@ history and the published snapshots.
 
 | Date | Start | End | Ledgers | Result | Started by | Log |
 |---|---|---|---|---|---|---|
+| 2027-01-02 | 2027-01-02 03:50 | 2027-01-02 04:51 | 66314060–66314766 | not published, limit passed: working reserve links fell 97.3% (37 to 1, limit 30.0%) | hand | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53244356096/attempts/1) |
 | 2027-01-02 | 2027-01-02 03:47 | 2027-01-02 03:47 | unknown | failed at: Forced failure (test) | hand | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53244054501/attempts/1) |
 | 2027-01-02 | 2027-01-02 03:45 | 2027-01-02 03:45 | unknown | failed at: Forced failure (test) | hand | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53243837658/attempts/1) |
 | 2027-01-02 | 2027-01-02 03:42 | 2027-01-02 03:42 | unknown | failed at: Forced failure (test) | hand | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53243600974/attempts/1) |
