@@ -1,0 +1,16 @@
+# Figures cover PYUSD on all chains, not only Stellar.
+asset: PYUSD-GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5
+source_url: https://framerusercontent.com/assets/a6gPmqlTHzJPJwIGBUfLe5Nl9x0.pdf
+page: 10
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 10, Exhibit C: columns "November 12, 2026" and "November 30, 2026" (the later is used)
+as_of: 2026-11-30
+reserves:
+  # p. 10: "Redemption assets ... $2,319,550,078"
+  - { amount: "2319550078", unit: USD }
+# p. 10: "Less: Amount of PYUSD redeemable tokens outstanding ... 2,311,579,132"
+# This excludes 282,126 access-restricted tokens; total minted is 2,311,861,258 (p. 6).
+liabilities: { supply: "2311579132", unit: PYUSD }
+# p. 1: "KPMG LLP"
+attestor: { name: KPMG LLP, role: independent accountant }

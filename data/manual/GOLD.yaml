@@ -1,0 +1,14 @@
+# Live page in Persian, read on 2 January 2027; it can change.
+# Liabilities are left out: the page shows a total supply of 0 gram, but for 2 January 2027, not the certificate date.
+asset: GOLD-GB3LY6R3ZYTFLCTXFTT6DJ4D457B5YTK6JWSBVJJDFGMHJXYBBTOIBBT
+source_url: https://scan.dokme.com/asset/GOLD
+page: web page
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# "گواهی Dokme, ۱ دی ۱۴۰۵ (معتبر تا ۶ بهمن ۱۴۰۵)": Dokme certificate, 1 Dey 1405, valid to 6 Bahman 1405.
+# 1 Dey 1405 in the Persian calendar is 22 December 2026.
+as_of: 2026-12-22
+reserves:
+  # "پشتوانهٔ اعلام‌شده ۱٬۰۰۰٫۰۰۰۰۰۰۰۰۰۰۰۰۰۰۰۰۰۰ gram": declared backing, 1,000 gram
+  # "1 gram of 750 gold held in the custodian vault"
+  - { type: 750 gold, amount: "1000", unit: gram }

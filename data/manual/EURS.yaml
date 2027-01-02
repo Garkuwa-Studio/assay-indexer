@@ -1,0 +1,12 @@
+# A bank account statement, so it states no token supply and liabilities are left out.
+# Newest file listed on https://stasis.net/transparency on 2 January 2027, labelled December 12, 2025 there.
+asset: EURS-GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ
+source_url: https://api-site.stasis.net/api/dailyStatement/download?id=2301
+page: 1
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "Period: from 2025-12-11 to 2025-12-11" (statement printed 2025-12-12 00:02)
+as_of: 2025-12-11
+reserves:
+  # p. 1: "Closing balance: 7,382,350.66 EUR"
+  - { type: cash, amount: "7382350.66", unit: EUR }

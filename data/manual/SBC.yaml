@@ -1,0 +1,16 @@
+# Figures cover SBC on all chains, not only Stellar.
+asset: SBC-GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR
+source_url: https://brale.xyz/assets/reports/SBC-Stable-Coin-Reserve-Attestation-Report-09-2026.pdf
+page: 2
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 2: "as of the reporting date of September 30, 2026 at 11:50pm Eastern Time"
+as_of: 2026-09-30
+reserves:
+  # p. 2: "Fair Value of Reserve Assets $21,593,854"
+  # The total is used: its two parts add up to 1 more, from rounding in the report.
+  - { amount: "21593854", unit: USD }
+# p. 2: "SBC Issued 21,593,854"
+liabilities: { supply: "21593854", unit: SBC }
+# p. 1: "Michael Coglianese, CPA, P.C. (MCCPA)"
+attestor: { name: "Michael Coglianese, CPA, P.C.", role: independent accountant }

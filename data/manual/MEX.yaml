@@ -1,0 +1,16 @@
+# The report identifies the token as CeteszTBgDCiRWyPX6KFMHGVcSBTAg82dbaiFC7xDXSn.
+# It does not mention Stellar or say which chains its token count covers.
+asset: MEX-GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+source_url: https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf
+page: 6
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "backed by funds available in bank accounts and investments in financial instruments as of December 22, 2026"
+as_of: 2026-12-22
+reserves:
+  # p. 6: "Total MXN $432,047", rounded to whole pesos in the report ("Reserve Ratio 100.00%")
+  - { amount: "432047", unit: MXN }
+# Liabilities are left out: p. 6 states "Token Value in Circulation MXN $432,047.18", but reserves are
+# rounded to whole pesos, so a computed coverage would fall just below the report's own 100.00%.
+# p. 3: signed by "C.P.C. Ramón Máynez Cervantes"; "BHR México" on every page
+attestor: { name: BHR México, role: independent accountant }

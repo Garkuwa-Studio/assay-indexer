@@ -1,0 +1,16 @@
+# The report identifies the token as BRNTNaZeTJANz9PeuD8drNbBHwGgg7ZTjiQYrFgWQ48p.
+# It does not mention Stellar or say which chains its token count covers.
+asset: TESOURO-GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+source_url: https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf
+page: 4
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "backed by funds available in bank accounts and investments in financial instruments as of December 22, 2026"
+as_of: 2026-12-22
+reserves:
+  # p. 4: "Total BRL R$2,777,969"
+  - { amount: "2777969", unit: BRL }
+# p. 4: "Token Value in Circulation BRL R$2,732,582.65"
+liabilities: { supply: "2732582.65", unit: BRL }
+# p. 3: signed by "C.P.C. Ramón Máynez Cervantes"; "BHR México" on every page
+attestor: { name: BHR México, role: independent accountant }

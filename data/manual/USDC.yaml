@@ -1,0 +1,15 @@
+# Figures cover USDC on all chains, not only Stellar.
+asset: USDC-GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN
+source_url: https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20November%2026.pdf
+page: 2
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 2: "Report Dates November 13, 2026 November 30, 2026" (the later column is used)
+as_of: 2026-11-30
+reserves:
+  # p. 2: "Fair Value of Assets Held in USDC Reserve ... $ 68,097,666,030"
+  - { amount: "68097666030", unit: USD }
+# p. 2: "USDC in Circulation ... 68,019,310,326"
+liabilities: { supply: "68019310326", unit: USDC }
+# p. 1: letterhead and signature, "Deloitte & Touche LLP"
+attestor: { name: Deloitte & Touche LLP, role: independent accountant }

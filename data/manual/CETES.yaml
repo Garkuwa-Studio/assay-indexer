@@ -1,0 +1,16 @@
+# The report identifies the token as CETES7CKqqKQizuSN6iWQwmTeFRjbJR6Vw2XRKfEDR8f.
+# It does not mention Stellar or say which chains its token count covers.
+asset: CETES-GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+source_url: https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf
+page: 7
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "backed by funds available in bank accounts and investments in financial instruments as of December 22, 2026"
+as_of: 2026-12-22
+reserves:
+  # p. 7: "Total MXN $59,360,932"
+  - { amount: "59360932", unit: MXN }
+# p. 7: "Token Value in Circulation MXN $56,445,228.60"
+liabilities: { supply: "56445228.60", unit: MXN }
+# p. 3: signed by "C.P.C. Ramón Máynez Cervantes"; "BHR México" on every page
+attestor: { name: BHR México, role: independent accountant }
