@@ -2,6 +2,7 @@
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import type { Fetcher } from "../src/http.js";
 import { runCensus } from "../src/run.js";
 import { fixture, fixtureFetcher, ISSUER, type Route } from "./helpers.js";
 
@@ -54,7 +55,9 @@ const routes: Record<string, Route> = {
   "https://blocked.example/transparency": { status: 403, body: "" },
 };
 
-export async function fixtureSnapshot() {
+/** `wrap` can make some requests fail; waits are recorded in `sleeps`, not slept. */
+export async function fixtureSnapshot(wrap: (f: Fetcher) => Fetcher = (f) => f) {
+  const sleeps: number[] = [];
   const manualDir = mkdtempSync(join(tmpdir(), "manual-"));
   writeFileSync(
     join(manualDir, "bond.yaml"),
@@ -70,12 +73,13 @@ liabilities: { supply: "1000000", unit: MXN }
   );
   const f = fixtureFetcher(routes);
   const snap = await runCensus({
-    fetch: f,
+    fetch: wrap(f),
+    sleep: async (ms) => void sleeps.push(ms),
     cacheDir: mkdtempSync(join(tmpdir(), "cache-")),
     manualDir,
     maxAssets: null,
     horizon: H,
     now: () => new Date("2026-10-12T12:00:00Z"),
   });
-  return { snap, calls: f.calls };
+  return { snap, calls: f.calls, sleeps };
 }

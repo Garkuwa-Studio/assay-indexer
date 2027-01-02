@@ -63,12 +63,20 @@ export interface RunOptions {
   now?: () => Date;
   horizon?: string;
   tomlConcurrency?: number;
+  sleep?: (ms: number) => Promise<void>;
 }
+
+const MINUTE = 60_000;
+/** Waits before each further try of a reserve link that failed temporarily. */
+const LINK_RETRY_WAITS = [1 * MINUTE, 2 * MINUTE, 5 * MINUTE];
+/** Fewer connections than the first pass: these hosts are mostly slow or down. */
+const TOML_RETRY_CONCURRENCY = 8;
 
 export async function runCensus(o: RunOptions): Promise<Snapshot> {
   const now = o.now ?? (() => new Date());
   const f = o.fetch;
   const horizon = o.horizon ?? HORIZON;
+  const sleep = o.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)));
   mkdirSync(join(o.cacheDir, "toml"), { recursive: true });
   const manual = loadManual(o.manualDir); // fail fast on invalid entries
 
@@ -144,12 +152,19 @@ export async function runCensus(o: RunOptions): Promise<Snapshot> {
 
   // Second try for temporary failures, after every other file has been read.
   const again = tomlUrls.filter((u) => isTemporary(tomls.get(u)!) && !tomls.get(u)!.retried);
-  if (again.length) log(`retrying ${again.length} stellar.toml files that failed temporarily`);
-  await mapPool(again, o.tomlConcurrency ?? 12, async (url) => {
+  if (again.length) {
+    log(`retrying ${again.length} stellar.toml files that failed temporarily, after a minute`);
+    await sleep(MINUTE);
+  }
+  await mapPool(again, Math.min(TOML_RETRY_CONCURRENCY, o.tomlConcurrency ?? 12), async (url) => {
     const t: TomlFetch = { ...(await fetchToml(f, url)), retried: true };
     writeFileSync(join(o.cacheDir, "toml", `${hash(url)}.json`), JSON.stringify(t));
     tomls.set(url, t);
   });
+  if (again.length) {
+    const loaded = again.filter((u) => !tomls.get(u)!.error_kind).length;
+    log(`  ${loaded} of ${again.length} loaded on the second try`);
+  }
 
   const linked = new Map<string, TomlFetch>();
   const fetchLinked = async (url: string) => {
@@ -190,6 +205,18 @@ export async function runCensus(o: RunOptions): Promise<Snapshot> {
   await mapPool(reportUrls, 6, async (url) => {
     reports.set(url, await checkReport(f, url, now));
   });
+  // A network fault on our side must not be published as a broken link.
+  for (const wait of LINK_RETRY_WAITS) {
+    const failed = reportUrls.filter((u) => isTemporary(reports.get(u)!.link));
+    if (failed.length === 0) break;
+    log(`retrying ${failed.length} reserve links that failed temporarily, in ${wait / MINUTE} min`);
+    await sleep(wait);
+    await mapPool(failed, 6, async (url) => {
+      reports.set(url, await checkReport(f, url, now));
+    });
+    const ok = failed.filter((u) => !reports.get(u)!.link.error_kind).length;
+    log(`  ${ok} of ${failed.length} loaded`);
+  }
 
   const nowDate = now();
   const assets: AssetEntry[] = [];

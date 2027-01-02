@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
+import type { Fetcher } from "../src/http.js";
 import { fixtureSnapshot, ORG } from "./fixture-run.js";
+import { errors } from "./helpers.js";
 
 describe("runCensus (fixtures only)", () => {
   it("builds a snapshot with neutral statuses and the board summary", async () => {
@@ -57,5 +59,53 @@ describe("runCensus (fixtures only)", () => {
         STRUCTURED_REPORT: 1,
       },
     });
+  });
+});
+
+describe("temporary failures", () => {
+  const PDF = "https://example.org/report.pdf";
+  const MIN = 60_000;
+  /** Time out the first `times` requests for `url`, then answer from the fixtures. */
+  const failing = (url: string, times: number) => {
+    const state = { tries: 0 };
+    const wrap =
+      (f: Fetcher): Fetcher =>
+      async (u, init) => {
+        if (u === url && ++state.tries <= times) throw errors.timeout();
+        return f(u, init);
+      };
+    return { state, wrap };
+  };
+  const bond = (r: Awaited<ReturnType<typeof fixtureSnapshot>>) =>
+    r.snap.assets.find((a) => a.code === "BOND")!;
+
+  it("keeps a reserve link that recovers on a later try", async () => {
+    const { state, wrap } = failing(PDF, 2);
+    const r = await fixtureSnapshot(wrap);
+    expect(state.tries).toBe(3);
+    expect(r.sleeps).toEqual([1 * MIN, 2 * MIN]);
+    expect(bond(r).status).toBe("UNSTRUCTURED_REPORT");
+    expect(bond(r).report_link?.error_kind).toBeNull();
+  });
+  it("records a link that never recovers as broken, after four tries", async () => {
+    const { state, wrap } = failing(PDF, Infinity);
+    const r = await fixtureSnapshot(wrap);
+    expect(state.tries).toBe(4);
+    expect(r.sleeps).toEqual([1 * MIN, 2 * MIN, 5 * MIN]);
+    expect(bond(r).status).toBe("LINK_BROKEN");
+    expect(bond(r).report_link?.error_kind).toBe("timeout");
+  });
+  it("does not retry a refusal (HTTP 403)", async () => {
+    const { calls, sleeps } = await fixtureSnapshot();
+    expect(calls.filter((c) => c === "https://blocked.example/transparency")).toHaveLength(1);
+    expect(sleeps).toEqual([]);
+  });
+  it("tries a stellar.toml a second time, after a minute", async () => {
+    const { state, wrap } = failing(ORG, 1);
+    const r = await fixtureSnapshot(wrap);
+    expect(state.tries).toBe(2);
+    expect(r.sleeps).toEqual([1 * MIN]);
+    expect(r.snap.assets).toHaveLength(3);
+    expect(r.snap.summary.toml_files?.loaded).toBe(1);
   });
 });

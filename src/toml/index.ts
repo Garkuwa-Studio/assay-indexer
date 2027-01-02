@@ -48,7 +48,7 @@ export async function fetchToml(f: Fetcher, url: string): Promise<TomlFetch> {
 }
 
 /** Failures that may pass by themselves. A missing domain or page is not one. */
-export function isTemporary(t: TomlFetch): boolean {
+export function isTemporary(t: Pick<TomlFetch, "error_kind" | "http_status" | "error">): boolean {
   return (
     t.error_kind === "timeout" ||
     t.error_kind === "network" ||
