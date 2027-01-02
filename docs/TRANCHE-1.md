@@ -44,29 +44,32 @@
 
 ## Section 3: Status
 
-Checked 2 January 2027. **3 done, 10 partly done, 4 missing.**
+Checked 2 January 2027. **5 done, 8 partly done, 4 missing.**
 
 Code was read at commit `21fbc5e`; `main` on GitHub differs from it only by
 newer `data/snapshots/board-*.json` files. Lint, typecheck and all 56 tests
-passed. The first three entries under 1.1 were updated later the same day, with
-the daily census work. "Latest snapshot" means
-[snapshot-2026-12-28](https://github.com/Garkuwa-Studio/assay-indexer/releases/tag/snapshot-2026-12-28)
-(ledgers 66232462 to 66233174). Files marked (board) or (docs) are in the
+passed. The first three entries under 1.1 were updated later the same day, after
+the daily census work was merged (`f20daf5`, 74 tests passing) and a full run
+was published. "Latest snapshot" means
+[snapshot-2027-01-02](https://github.com/Garkuwa-Studio/assay-indexer/releases/tag/snapshot-2027-01-02)
+(ledgers 66315055 to 66315981, [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53252742112)). Files marked (board) or (docs) are in the
 `assay-board` and `assay-docs` repos; `assay-board` is private.
 
 ### 1.1 Indexer v1
 
-- **Partly done: 100% of discoverable anchored assets covered, method documented.**
+- **Done: 100% of discoverable anchored assets covered, method documented.**
   - The method, and what it does not cover, is in [methodology.md](methodology.md), "How assets are discovered". The code is in `src/census/horizon.ts` and `src/toml/index.ts`.
   - Runs now count the files that loaded and failed, by reason (`summary.toml_files`), retry temporary failures once and match `code_template`. Tests: `test/toml.test.ts`, `test/run.test.ts`.
-  - Still needed: a published full run with these counts.
+  - "Covered" means every asset matched in a `stellar.toml` file that loaded. In the latest snapshot 7,496 of 19,723 files loaded, and 22,796 assets were kept.
+  - What the other 12,227 files would have listed is unknown. 960 of them still had a temporary failure after the second try.
 - **Partly done: daily refresh for 7 consecutive days.**
-  - The workflow is now daily (`.github/workflows/census.yml`), and every run is recorded in [RUN-LOG.md](RUN-LOG.md). Still needed: 7 consecutive days started by schedule.
+  - The workflow is now daily (`.github/workflows/census.yml`), and every run is recorded in [RUN-LOG.md](RUN-LOG.md). Still needed: 7 consecutive days started by schedule. None has run on the daily schedule yet; the 2 January run was started by hand.
+  - A failed run opens an issue: a forced failure ([run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53243600974)) opened [#2](https://github.com/Garkuwa-Studio/assay-indexer/issues/2). A run that passes a publish limit is not published: [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53244356096), [#5](https://github.com/Garkuwa-Studio/assay-indexer/issues/5).
   - Before this, it ran weekly. 10 of the 11 scheduled runs from 19 October to 28 December 2026 succeeded. The 2 November run failed (HTTP 429 from stellar.expert) and was re-run by hand on 3 November.
   - The board's refresh is still weekly: `.github/workflows/refresh.yml` (board).
-- **Partly done: ledger and timestamp on each asset record.**
+- **Done: ledger and timestamp on each asset record.**
   - Each record now has its own `ledger` and `computed_at` (`AssetEntry` in `src/types.ts`; tested in `test/run.test.ts`).
-  - Still needed: a published snapshot that contains them.
+  - In the latest snapshot all 22,796 records have both, and every ledger is within the run.
 - **Partly done: four fixture tests.**
   - Passing in `test/run.test.ts`: broken link (GOLD, HTTP 403), unstructured PDF (BOND, `test/fixtures/report.pdf`), structured report (USDX, `test/fixtures/reserves.json`).
   - A missing link is tested only as a function input (`test/status.test.ts`) and a hand-built record (`test/headline.test.ts`). No fixture asset goes through a run and ends as `NO_REPORT_LINK`.
@@ -90,14 +93,14 @@ the daily census work. "Latest snapshot" means
 ### 1.3 Public board v1, API v1 and correction workflow
 
 - **Partly done: board and API live with identical data.**
-  - The [board](https://assay.wtf/board/) is live. Asset IDs, domains and statuses in its [census.json](https://assay.wtf/census.json) match the latest release.
+  - The [board](https://assay.wtf/board/) is live. Asset IDs, domains and statuses in its [census.json](https://assay.wtf/census.json) match the 2026-12-28 release. It did not yet show the 2027-01-02 release when checked that day.
   - No live API was found: [assay.wtf/v1/assets](https://assay.wtf/v1/assets) returns 404 and `api.assay.wtf` does not resolve.
   - The two would not match as built. The API serves the full snapshot (`src/api/store.ts`), and the board shows only the headline set (`boardFile` in `src/snapshot.ts`).
   - The only full snapshot in the repo is 12 October 2026, so an API deployed from it would serve that one.
 - **Partly done: a source link for every figure.**
   - Asset pages link the `stellar.toml`, the reserve link and the source of any transcription: `src/pages/board/[id].astro` (board).
   - Holder counts name stellar.expert and the date but have no link. No check covers every figure.
-- **Missing: a test correction processed end to end.** The [public log](https://docs.assay.wtf/project/corrections/) says "No corrections yet", and the repo has [no issues](https://github.com/Garkuwa-Studio/assay-indexer/issues?q=is%3Aissue).
+- **Missing: a test correction processed end to end.** The [public log](https://docs.assay.wtf/project/corrections/) says "No corrections yet", and the only [issues](https://github.com/Garkuwa-Studio/assay-indexer/issues?q=is%3Aissue) in the repo are about failed census runs.
 - **Done: disclaimers on every asset page.** All 257 live asset pages had the disclaimer on 2 January 2027. `scripts/check-dist.mjs` (board) fails the build check if one lacks it.
 - **Done: Lighthouse accessibility of 95 or more.** CI fails below 95 (`lighthouserc.json`, board) and passed on 29 December 2026: [run](https://github.com/Garkuwa-Studio/assay-board/actions/runs/52583995700). It tests the built site on four pages: home, board, method and one asset page (CETES).
 - **Partly done: API documented with examples.**
