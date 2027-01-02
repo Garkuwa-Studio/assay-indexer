@@ -50,9 +50,11 @@ Code was read at commit `21fbc5e`; `main` on GitHub differs from it only by
 newer `data/snapshots/board-*.json` files. Lint, typecheck and all 56 tests
 passed. The first three entries under 1.1 were updated later the same day, after
 the daily census work was merged (`f20daf5`, 74 tests passing) and a full run
-was published. "Latest snapshot" means
+was published, and again after the manual transcriptions were merged (`ad01d5d`,
+74 tests passing) and a second full run replaced that day's snapshot. "Latest
+snapshot" means
 [snapshot-2027-01-02](https://github.com/Garkuwa-Studio/assay-indexer/releases/tag/snapshot-2027-01-02)
-(ledgers 66315055 to 66315981, [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53252742112)). Files marked (board) or (docs) are in the
+(ledgers 66317775 to 66318680, [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53275482653)). Files marked (board) or (docs) are in the
 `assay-board` and `assay-docs` repos; `assay-board` is private.
 
 ### 1.1 Indexer v1
@@ -60,22 +62,23 @@ was published. "Latest snapshot" means
 - **Done: 100% of discoverable anchored assets covered, method documented.**
   - The method, and what it does not cover, is in [methodology.md](methodology.md), "How assets are discovered". The code is in `src/census/horizon.ts` and `src/toml/index.ts`.
   - Runs now count the files that loaded and failed, by reason (`summary.toml_files`), retry temporary failures once and match `code_template`. Tests: `test/toml.test.ts`, `test/run.test.ts`.
-  - "Covered" means every asset matched in a `stellar.toml` file that loaded. In the latest snapshot 7,496 of 19,723 files loaded, and 22,796 assets were kept.
-  - What the other 12,227 files would have listed is unknown. 960 of them still had a temporary failure after the second try.
+  - "Covered" means every asset matched in a `stellar.toml` file that loaded. In the latest snapshot 7,494 of 19,723 files loaded, and 22,754 assets were kept.
+  - What the other 12,229 files would have listed is unknown. 1,002 of them still had a temporary failure after the second try.
 - **Partly done: daily refresh for 7 consecutive days.**
-  - The workflow is now daily (`.github/workflows/census.yml`), and every run is recorded in [RUN-LOG.md](RUN-LOG.md). Still needed: 7 consecutive days started by schedule. None has run on the daily schedule yet; the 2 January run was started by hand.
+  - The workflow is now daily (`.github/workflows/census.yml`), and every run is recorded in [RUN-LOG.md](RUN-LOG.md). Still needed: 7 consecutive days started by schedule. None has run on the daily schedule yet; both published 2 January runs were started by hand.
   - A failed run opens an issue: a forced failure ([run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53243600974)) opened [#2](https://github.com/Garkuwa-Studio/assay-indexer/issues/2). A run that passes a publish limit is not published: [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53244356096), [#5](https://github.com/Garkuwa-Studio/assay-indexer/issues/5).
   - Before this, it ran weekly. 10 of the 11 scheduled runs from 19 October to 28 December 2026 succeeded. The 2 November run failed (HTTP 429 from stellar.expert) and was re-run by hand on 3 November.
   - The board's refresh is still weekly: `.github/workflows/refresh.yml` (board).
 - **Done: ledger and timestamp on each asset record.**
   - Each record now has its own `ledger` and `computed_at` (`AssetEntry` in `src/types.ts`; tested in `test/run.test.ts`).
-  - In the latest snapshot all 22,796 records have both, and every ledger is within the run.
+  - In the latest snapshot all 22,754 records have both, and every ledger is within the run.
 - **Partly done: four fixture tests.**
   - Passing in `test/run.test.ts`: broken link (GOLD, HTTP 403), unstructured PDF (BOND, `test/fixtures/report.pdf`), structured report (USDX, `test/fixtures/reserves.json`).
   - A missing link is tested only as a function input (`test/status.test.ts`) and a hand-built record (`test/headline.test.ts`). No fixture asset goes through a run and ends as `NO_REPORT_LINK`.
 - **Done: manually transcribed figures flagged.**
   - `manually_transcribed` is set in `src/run.ts` and tested in `test/run.test.ts`, `test/api.test.ts` and `test/manual.test.ts`.
-  - No real transcription exists yet: `data/manual/` is empty and the latest board file has none.
+  - 20 headline assets have a transcription in `data/manual/`, each with its source, page and as-of date. All 20 are flagged in the latest snapshot, and their figures match the files.
+  - Of the 37 assets with a working reserve link, 16 have a recent report (under 35 days), 4 an older one and 17 an unknown date. [worklist.md](transcription/worklist.md) gives the type of each link and the reason.
 
 ### 1.2 Risk-context checks
 
