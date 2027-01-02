@@ -99,7 +99,7 @@ describe("enrichSnapshot and boardFile", () => {
     expect(by.POPULAR!.headline).toBe("holders");
     expect(by.LOOKALIKE!.headline).toBeNull();
     expect(by.USDX!.headline).toBe("reserve_link");
-    expect(e.summary).toMatchObject({ self_declared_anchored: 5, assets_checked: 3 }); // GOLD: off-domain link
+    expect(e.summary).toMatchObject({ self_declared_anchored: 6, assets_checked: 3 }); // GOLD: off-domain link
     expect(e.summary.by_status.NO_REPORT_LINK).toBe(1);
     expect(e.run.holders_source).toMatchObject({ assets: 2, min_total: 50 });
 

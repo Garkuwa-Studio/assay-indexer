@@ -28,6 +28,7 @@ const routes: Record<string, Route> = {
       _embedded: {
         records: [
           asset("BOND", ORG),
+          asset("CASH", ORG),
           asset("GOLD", ORG),
           asset("MEME", ORG),
           asset("NODOM", null),

@@ -8,7 +8,7 @@ describe("runCensus (fixtures only)", () => {
     const { snap, calls } = await fixtureSnapshot();
     expect(calls.filter((c) => c === ORG)).toHaveLength(1); // one fetch per stellar.toml
     expect(snap.ledger_start).toBe(64905000);
-    expect(snap.assets.map((a) => a.code)).toEqual(["BOND", "GOLD", "USDX"]); // anchored only; MEME not anchored
+    expect(snap.assets.map((a) => a.code)).toEqual(["BOND", "CASH", "GOLD", "USDX"]); // anchored only; MEME not anchored
 
     const by = Object.fromEntries(snap.assets.map((a) => [a.code, a]));
     expect(by.USDX).toMatchObject({
@@ -41,12 +41,12 @@ describe("runCensus (fixtures only)", () => {
     expect(snap.summary).toMatchObject({
       toml_files: { total: 2, loaded: 1, failed: { not_toml: 1 } },
       linked_currency_files: { total: 1, loaded: 1, failed: {} },
-      assets_with_toml_link: 5,
-      assets_listed: 4,
+      assets_with_toml_link: 6,
+      assets_listed: 5,
       assets_invalid_home_domain: 1,
-      self_declared_anchored: 3,
+      self_declared_anchored: 4,
       // GOLD links to blocked.example, not its issuer's domain, and has no
-      // holder data, so it is outside the headline set.
+      // holder data, so it is outside the headline set. So is CASH: no link.
       assets_checked: 2,
       with_report_link: 2,
       with_working_link: 2,
@@ -59,6 +59,29 @@ describe("runCensus (fixtures only)", () => {
         STRUCTURED_REPORT: 1,
       },
     });
+  });
+
+  it("records an anchored asset without a reserve link as NO_REPORT_LINK, with nothing filled in", async () => {
+    const { snap, sleeps } = await fixtureSnapshot();
+    const cash = snap.assets.find((a) => a.code === "CASH")!;
+    // The issuer's file loaded and lists the asset: the link is missing, not unread.
+    expect(cash.toml).toMatchObject({ http_status: 200, error_kind: null, currency_listed: true });
+    expect(cash.sep1).toMatchObject({ is_asset_anchored: true, attestation_of_reserve: null });
+    expect(cash).toMatchObject({
+      status: "NO_REPORT_LINK",
+      report_link: null,
+      report_kind: null,
+      report_date: null,
+      report_date_source: null,
+      report_age_days: null,
+      stated: null,
+      coverage_as_stated: null,
+      coverage_basis: null,
+      manually_transcribed: false,
+      ledger: 64904321,
+      computed_at: "2026-10-12T12:00:00.000Z",
+    });
+    expect(sleeps).toEqual([]); // nothing to retry
   });
 });
 
@@ -105,7 +128,7 @@ describe("temporary failures", () => {
     const r = await fixtureSnapshot(wrap);
     expect(state.tries).toBe(2);
     expect(r.sleeps).toEqual([1 * MIN]);
-    expect(r.snap.assets).toHaveLength(3);
+    expect(r.snap.assets).toHaveLength(4);
     expect(r.snap.summary.toml_files?.loaded).toBe(1);
   });
 });

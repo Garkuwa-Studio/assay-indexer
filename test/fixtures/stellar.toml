@@ -19,6 +19,14 @@ anchor_asset_type = "bond"
 anchor_asset = "MXN government bonds"
 attestation_of_reserve = "https://example.org/report.pdf"
 
+# Anchored, but publishes no attestation_of_reserve.
+[[CURRENCIES]]
+code = "CASH"
+issuer = "GDVEU3DD4KOFECV66VIHWEZOYX4ZKR3WV27L464SIIPOU2IUI3JCZA57"
+is_asset_anchored = true
+anchor_asset_type = "fiat"
+anchor_asset = "EUR"
+
 [[CURRENCIES]]
 toml = "https://example.org/.well-known/GOLD.toml"
 

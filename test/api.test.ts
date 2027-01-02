@@ -22,7 +22,7 @@ describe("API v1", async () => {
   });
   it("lists and filters assets", async () => {
     const all = (await (await app.request("/v1/assets")).json()) as { total: number };
-    expect(all.total).toBe(3);
+    expect(all.total).toBe(4);
     const broken = (await (await app.request("/v1/assets?status=LINK_BROKEN")).json()) as {
       assets: { code: string }[];
     };
