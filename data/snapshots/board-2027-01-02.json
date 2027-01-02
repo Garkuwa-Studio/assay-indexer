@@ -2,33 +2,33 @@
   "schema": "assay-board-v0",
   "snapshot": "2027-01-02",
   "network": "mainnet",
-  "computed_at": "2027-01-02T06:30:50.061Z",
-  "ledger_start": 66315055,
-  "ledger_end": 66315981,
-  "ledger": 66315981,
+  "computed_at": "2027-01-02T10:15:50.284Z",
+  "ledger_start": 66317775,
+  "ledger_end": 66318680,
+  "ledger": 66318680,
   "headline_rule": "Declares is_asset_anchored = true or publishes attestation_of_reserve, AND has at least 50 funded holders (stellar.expert) or publishes attestation_of_reserve on the same registrable domain as its home_domain.",
   "holders_source": {
     "url": "https://api.stellar.expert/explorer/public/asset?sort=trustlines&order=desc",
-    "fetched_at": "2027-01-02T06:33:29.745Z",
+    "fetched_at": "2027-01-02T10:18:29.732Z",
     "min_total": 50,
-    "assets": 10195
+    "assets": 10194
   },
   "summary": {
     "assets_with_toml_link": 305060,
-    "assets_listed": 135132,
+    "assets_listed": 134507,
     "assets_invalid_home_domain": 432,
     "toml_files": {
       "total": 19723,
-      "loaded": 7496,
+      "loaded": 7494,
       "failed": {
-        "dns": 9227,
-        "http_4xx": 692,
-        "not_toml": 405,
-        "tls": 1215,
-        "network": 346,
-        "http_5xx": 66,
-        "blocked_403": 216,
-        "timeout": 55,
+        "dns": 9249,
+        "http_4xx": 691,
+        "not_toml": 398,
+        "tls": 1217,
+        "network": 331,
+        "http_5xx": 68,
+        "blocked_403": 214,
+        "timeout": 56,
         "redirect_loop": 5
       }
     },
@@ -37,12 +37,12 @@
       "loaded": 0,
       "failed": {}
     },
-    "self_declared_anchored": 22765,
+    "self_declared_anchored": 22723,
     "assets_checked": 269,
     "with_report_link": 45,
     "with_working_link": 37,
-    "with_recent_report": 0,
-    "with_unknown_report_date": 37,
+    "with_recent_report": 16,
+    "with_unknown_report_date": 17,
     "by_status": {
       "NO_REPORT_LINK": 224,
       "LINK_BROKEN": 8,
@@ -52,7 +52,7 @@
     "coverage": {
       "method": "value-weighted",
       "value": null,
-      "assets_with_figure": 0,
+      "assets_with_figure": 16,
       "assets_total": 269,
       "note": "Aggregate coverage needs comparable units and published supply; null in v0."
     }
@@ -63,8 +63,8 @@
       "code": "1984803ORD",
       "issuer": "GDRM3MK6KMHSYIT4E2AG2S2LWTDBJNYXE4H72C7YTTRWOWX5ZBECFWO7",
       "home_domain": "blocktransfer.com",
-      "ledger": 66315056,
-      "computed_at": "2027-01-02T05:13:50.424Z",
+      "ledger": 66317777,
+      "computed_at": "2027-01-02T09:00:34.232Z",
       "toml": {
         "url": "https://blocktransfer.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -84,7 +84,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://blocktransfer.com/board-resolutions/1984803.pdf",
-        "checked_at": "2027-01-02T06:21:44.956Z",
+        "checked_at": "2027-01-02T10:06:45.107Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://blocktransfer.com/board-resolutions/1984803.pdf",
@@ -114,8 +114,8 @@
       "code": "AAL",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315059,
-      "computed_at": "2027-01-02T05:14:06.914Z",
+      "ledger": 66317780,
+      "computed_at": "2027-01-02T09:00:50.169Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -156,8 +156,8 @@
       "code": "AAL",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315059,
-      "computed_at": "2027-01-02T05:14:06.914Z",
+      "ledger": 66317780,
+      "computed_at": "2027-01-02T09:00:50.169Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -198,8 +198,8 @@
       "code": "abUSDC",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315061,
-      "computed_at": "2027-01-02T05:14:14.579Z",
+      "ledger": 66317781,
+      "computed_at": "2027-01-02T09:00:58.330Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -229,7 +229,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 402,
+        "total": 401,
         "funded": 50
       },
       "reserve_link_on_issuer_domain": null,
@@ -240,8 +240,8 @@
       "code": "acCELO",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315061,
-      "computed_at": "2027-01-02T05:14:14.579Z",
+      "ledger": 66317781,
+      "computed_at": "2027-01-02T09:00:58.330Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -282,8 +282,8 @@
       "code": "ACDC",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315061,
-      "computed_at": "2027-01-02T05:14:16.659Z",
+      "ledger": 66317782,
+      "computed_at": "2027-01-02T09:01:00.268Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -324,8 +324,8 @@
       "code": "ACNR",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315062,
-      "computed_at": "2027-01-02T05:14:17.592Z",
+      "ledger": 66317782,
+      "computed_at": "2027-01-02T09:01:01.217Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -366,8 +366,8 @@
       "code": "ACT",
       "issuer": "GAHHULDPDVGB5WS5PH7BCGLJ7ZHECDBIIMKB62UPVDUOCHNFL7HX3FS7",
       "home_domain": "authentic-payment.com",
-      "ledger": 66315062,
-      "computed_at": "2027-01-02T05:14:18.584Z",
+      "ledger": 66317782,
+      "computed_at": "2027-01-02T09:01:02.199Z",
       "toml": {
         "url": "https://authentic-payment.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -408,8 +408,8 @@
       "code": "ADANI",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315062,
-      "computed_at": "2027-01-02T05:14:21.593Z",
+      "ledger": 66317783,
+      "computed_at": "2027-01-02T09:01:05.196Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -450,8 +450,8 @@
       "code": "ADIA",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315063,
-      "computed_at": "2027-01-02T05:14:23.549Z",
+      "ledger": 66317783,
+      "computed_at": "2027-01-02T09:01:07.186Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -492,8 +492,8 @@
       "code": "ADPA",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315063,
-      "computed_at": "2027-01-02T05:14:25.560Z",
+      "ledger": 66317784,
+      "computed_at": "2027-01-02T09:01:09.180Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -534,8 +534,8 @@
       "code": "aeETH",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315064,
-      "computed_at": "2027-01-02T05:14:28.579Z",
+      "ledger": 66317784,
+      "computed_at": "2027-01-02T09:01:12.184Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -576,8 +576,8 @@
       "code": "aeUSDC",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315064,
-      "computed_at": "2027-01-02T05:14:30.576Z",
+      "ledger": 66317785,
+      "computed_at": "2027-01-02T09:01:14.361Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -618,8 +618,8 @@
       "code": "AGT",
       "issuer": "GDFO2XBFIOHLK5FWR5WRQR2FLYNQAMNDMFKHUUVSUBQCAYANQQ5PMTSR",
       "home_domain": "agtrail.agrolinking.com",
-      "ledger": 66315065,
-      "computed_at": "2027-01-02T05:14:36.568Z",
+      "ledger": 66317786,
+      "computed_at": "2027-01-02T09:01:20.202Z",
       "toml": {
         "url": "https://agtrail.agrolinking.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -639,7 +639,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://agtrail.agrolinking.com/agt-reserve-attestation",
-        "checked_at": "2027-01-02T06:21:44.956Z",
+        "checked_at": "2027-01-02T10:06:45.107Z",
         "method": "GET",
         "http_status": 404,
         "final_url": "https://agtrail.agrolinking.com/agt-reserve-attestation",
@@ -669,8 +669,8 @@
       "code": "AKE",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315067,
-      "computed_at": "2027-01-02T05:14:45.782Z",
+      "ledger": 66317788,
+      "computed_at": "2027-01-02T09:01:29.159Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -711,8 +711,8 @@
       "code": "ALB",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315067,
-      "computed_at": "2027-01-02T05:14:46.658Z",
+      "ledger": 66317788,
+      "computed_at": "2027-01-02T09:01:30.201Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -753,8 +753,8 @@
       "code": "ALC",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315068,
-      "computed_at": "2027-01-02T05:14:47.697Z",
+      "ledger": 66317788,
+      "computed_at": "2027-01-02T09:01:31.158Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -795,8 +795,8 @@
       "code": "ALG",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315068,
-      "computed_at": "2027-01-02T05:14:48.633Z",
+      "ledger": 66317788,
+      "computed_at": "2027-01-02T09:01:32.162Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -837,8 +837,8 @@
       "code": "ALRS",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315070,
-      "computed_at": "2027-01-02T05:14:59.633Z",
+      "ledger": 66317791,
+      "computed_at": "2027-01-02T09:01:43.164Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -879,8 +879,8 @@
       "code": "ALTR",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315070,
-      "computed_at": "2027-01-02T05:15:00.726Z",
+      "ledger": 66317791,
+      "computed_at": "2027-01-02T09:01:44.173Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -921,8 +921,8 @@
       "code": "AMR",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315072,
-      "computed_at": "2027-01-02T05:15:11.565Z",
+      "ledger": 66317793,
+      "computed_at": "2027-01-02T09:01:55.152Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -963,8 +963,8 @@
       "code": "AMS",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315072,
-      "computed_at": "2027-01-02T05:15:11.565Z",
+      "ledger": 66317793,
+      "computed_at": "2027-01-02T09:01:55.152Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1005,8 +1005,8 @@
       "code": "ANGLO",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315073,
-      "computed_at": "2027-01-02T05:15:16.599Z",
+      "ledger": 66317794,
+      "computed_at": "2027-01-02T09:02:00.155Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1047,8 +1047,8 @@
       "code": "ANWFI",
       "issuer": "GDL2SW75SO24Z6N2LJBNEB3BBV5MC6PD5P4K4A4XLKMFDS4JRHEJANWF",
       "home_domain": "anwfi.org",
-      "ledger": 66315074,
-      "computed_at": "2027-01-02T05:15:21.550Z",
+      "ledger": 66317795,
+      "computed_at": "2027-01-02T09:02:05.134Z",
       "toml": {
         "url": "https://anwfi.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -1089,8 +1089,8 @@
       "code": "apMATIC",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315075,
-      "computed_at": "2027-01-02T05:15:26.547Z",
+      "ledger": 66317796,
+      "computed_at": "2027-01-02T09:02:10.130Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -1131,8 +1131,8 @@
       "code": "APSEURM",
       "issuer": "GB7OUO5NY5WQKXJJ7PFFZEJOKN4BA7IOEN3Z6SWAY26LGTREJJYZH2ZT",
       "home_domain": "aps.money",
-      "ledger": 66315077,
-      "computed_at": "2027-01-02T05:15:32.555Z",
+      "ledger": 66317797,
+      "computed_at": "2027-01-02T09:02:16.133Z",
       "toml": {
         "url": "https://aps.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -1173,8 +1173,8 @@
       "code": "APSUSDM",
       "issuer": "GB7OUO5NY5WQKXJJ7PFFZEJOKN4BA7IOEN3Z6SWAY26LGTREJJYZH2ZT",
       "home_domain": "aps.money",
-      "ledger": 66315077,
-      "computed_at": "2027-01-02T05:15:32.555Z",
+      "ledger": 66317797,
+      "computed_at": "2027-01-02T09:02:16.133Z",
       "toml": {
         "url": "https://aps.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -1215,8 +1215,8 @@
       "code": "apUSDC",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315077,
-      "computed_at": "2027-01-02T05:15:33.593Z",
+      "ledger": 66317797,
+      "computed_at": "2027-01-02T09:02:17.157Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -1257,8 +1257,8 @@
       "code": "ARCH",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315078,
-      "computed_at": "2027-01-02T05:15:38.569Z",
+      "ledger": 66317798,
+      "computed_at": "2027-01-02T09:02:22.153Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1299,8 +1299,8 @@
       "code": "ARLP",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315079,
-      "computed_at": "2027-01-02T05:15:42.590Z",
+      "ledger": 66317799,
+      "computed_at": "2027-01-02T09:02:26.135Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1341,8 +1341,8 @@
       "code": "ARNC",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315079,
-      "computed_at": "2027-01-02T05:15:43.555Z",
+      "ledger": 66317799,
+      "computed_at": "2027-01-02T09:02:27.136Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1383,8 +1383,8 @@
       "code": "ARS",
       "issuer": "GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS",
       "home_domain": "api.anclap.com",
-      "ledger": 66315079,
-      "computed_at": "2027-01-02T05:15:44.564Z",
+      "ledger": 66317799,
+      "computed_at": "2027-01-02T09:02:28.153Z",
       "toml": {
         "url": "https://api.anclap.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1425,8 +1425,8 @@
       "code": "ARST",
       "issuer": "GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG",
       "home_domain": "pubnet-sep.latamex.com",
-      "ledger": 66315079,
-      "computed_at": "2027-01-02T05:15:44.564Z",
+      "ledger": 66317799,
+      "computed_at": "2027-01-02T09:02:28.153Z",
       "toml": {
         "url": "https://pubnet-sep.latamex.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1446,7 +1446,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://anchors.relay.vision/audits/ARST-Audit-No-1.pdf",
-        "checked_at": "2027-01-02T06:30:35.061Z",
+        "checked_at": "2027-01-02T10:15:35.283Z",
         "method": "GET",
         "http_status": null,
         "final_url": null,
@@ -1479,8 +1479,8 @@
       "code": "ASA",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315079,
-      "computed_at": "2027-01-02T05:15:46.549Z",
+      "ledger": 66317800,
+      "computed_at": "2027-01-02T09:02:30.131Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1521,8 +1521,8 @@
       "code": "ASCENSION",
       "issuer": "GC5VNST2DLFWCG535357CC5JVZCUCJ2R7IYYL76LG63R7BOMW6TNQOSE",
       "home_domain": "mercury-ascension.co",
-      "ledger": 66315080,
-      "computed_at": "2027-01-02T05:15:47.571Z",
+      "ledger": 66317800,
+      "computed_at": "2027-01-02T09:02:31.145Z",
       "toml": {
         "url": "https://mercury-ascension.co/.well-known/stellar.toml",
         "http_status": 200,
@@ -1563,8 +1563,8 @@
       "code": "asSOL",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315080,
-      "computed_at": "2027-01-02T05:15:50.584Z",
+      "ledger": 66317801,
+      "computed_at": "2027-01-02T09:02:34.145Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -1605,8 +1605,8 @@
       "code": "asUSDC",
       "issuer": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
       "home_domain": "allbridge.io",
-      "ledger": 66315081,
-      "computed_at": "2027-01-02T05:15:54.583Z",
+      "ledger": 66317802,
+      "computed_at": "2027-01-02T09:02:38.166Z",
       "toml": {
         "url": "https://allbridge.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -1647,8 +1647,8 @@
       "code": "ATI",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315081,
-      "computed_at": "2027-01-02T05:15:56.604Z",
+      "ledger": 66317802,
+      "computed_at": "2027-01-02T09:02:40.150Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1689,8 +1689,8 @@
       "code": "AUDD",
       "issuer": "GDC7X2MXTYSAKUUGAIQ7J7RPEIM7GXSAIWFYWWH4GLNFECQVJJLB2EEU",
       "home_domain": "audd.digital",
-      "ledger": 66315083,
-      "computed_at": "2027-01-02T05:16:03.559Z",
+      "ledger": 66317803,
+      "computed_at": "2027-01-02T09:02:47.210Z",
       "toml": {
         "url": "https://audd.digital/.well-known/stellar.toml",
         "http_status": 200,
@@ -1710,7 +1710,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://www.audd.digital",
-        "checked_at": "2027-01-02T06:21:45.514Z",
+        "checked_at": "2027-01-02T10:06:45.579Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.audd.digital/",
@@ -1722,17 +1722,42 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-11-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 33,
+      "stated": {
+        "reserves": [
+          {
+            "type": "cash",
+            "amount": "10419563.29",
+            "unit": "AUD"
+          }
+        ],
+        "liabilities": {
+          "supply": "10258637.67",
+          "unit": "AUDD"
+        },
+        "as_of": "2026-11-30T00:00:00.000Z",
+        "attestor": {
+          "name": "William Buck Audit (Vic) Pty Ltd",
+          "stellar_key": null,
+          "role": "agreed-upon procedures"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://www.audd.digital/documents/assurance/2026-11-agreed-upon-procedures.pdf",
+          "page": "4",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.015686,
+      "coverage_basis": "1 AUDD = 1 AUD (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 1569,
+        "total": 1568,
         "funded": 453
       },
       "reserve_link_on_issuer_domain": true,
@@ -1743,8 +1768,8 @@
       "code": "BATT",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315089,
-      "computed_at": "2027-01-02T05:16:35.563Z",
+      "ledger": 66317810,
+      "computed_at": "2027-01-02T09:03:19.206Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1785,8 +1810,8 @@
       "code": "BATT",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315089,
-      "computed_at": "2027-01-02T05:16:35.563Z",
+      "ledger": 66317810,
+      "computed_at": "2027-01-02T09:03:19.206Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1827,8 +1852,8 @@
       "code": "BCH",
       "issuer": "GBCHK4TINAK6KXTD4BBWWKR5BI2OKJ7C7HYX55BJ5I4KHNQMTL5UXBCH",
       "home_domain": "fchain.io",
-      "ledger": 66315090,
-      "computed_at": "2027-01-02T05:16:40.552Z",
+      "ledger": 66317811,
+      "computed_at": "2027-01-02T09:03:24.141Z",
       "toml": {
         "url": "https://fchain.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -1869,8 +1894,8 @@
       "code": "BCN",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315090,
-      "computed_at": "2027-01-02T05:16:41.537Z",
+      "ledger": 66317811,
+      "computed_at": "2027-01-02T09:03:25.165Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1911,8 +1936,8 @@
       "code": "BCOAL",
       "issuer": "GDSEA7DZETFOTS2TLENCPMCOCK5DERVDRE2GCN2UPA3TEJXMANVMQZWX",
       "home_domain": "mybcoal.com",
-      "ledger": 66315090,
-      "computed_at": "2027-01-02T05:16:41.537Z",
+      "ledger": 66317811,
+      "computed_at": "2027-01-02T09:03:25.165Z",
       "toml": {
         "url": "https://mybcoal.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1953,8 +1978,8 @@
       "code": "BENJI",
       "issuer": "GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
       "home_domain": "www.franklintempleton.com",
-      "ledger": 66315091,
-      "computed_at": "2027-01-02T05:16:46.573Z",
+      "ledger": 66317812,
+      "computed_at": "2027-01-02T09:03:30.131Z",
       "toml": {
         "url": "https://www.franklintempleton.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -1995,8 +2020,8 @@
       "code": "BHP",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315093,
-      "computed_at": "2027-01-02T05:16:53.592Z",
+      "ledger": 66317813,
+      "computed_at": "2027-01-02T09:03:37.158Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2037,8 +2062,8 @@
       "code": "BHP",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315093,
-      "computed_at": "2027-01-02T05:16:53.592Z",
+      "ledger": 66317813,
+      "computed_at": "2027-01-02T09:03:37.158Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2079,8 +2104,8 @@
       "code": "BILLITON",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315093,
-      "computed_at": "2027-01-02T05:16:56.555Z",
+      "ledger": 66317814,
+      "computed_at": "2027-01-02T09:03:40.142Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2121,8 +2146,8 @@
       "code": "BJI",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315095,
-      "computed_at": "2027-01-02T05:17:04.575Z",
+      "ledger": 66317815,
+      "computed_at": "2027-01-02T09:03:48.138Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2163,8 +2188,8 @@
       "code": "BLACKRIDGE",
       "issuer": "GA2B6E5FKKPUHA2SL436DXBOHFSQTXAWNWJ7EJS3N4EMPQA65YUBLACK",
       "home_domain": "blackridgetrust.com",
-      "ledger": 66315095,
-      "computed_at": "2027-01-02T05:17:06.566Z",
+      "ledger": 66317816,
+      "computed_at": "2027-01-02T09:03:50.149Z",
       "toml": {
         "url": "https://blackridgetrust.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2184,7 +2209,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://blackridgetrust.com",
-        "checked_at": "2027-01-02T06:21:46.014Z",
+        "checked_at": "2027-01-02T10:08:05.172Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://blackridgetrust.com/",
@@ -2217,8 +2242,8 @@
       "code": "BRS",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315103,
-      "computed_at": "2027-01-02T05:17:43.526Z",
+      "ledger": 66317823,
+      "computed_at": "2027-01-02T09:04:27.344Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2259,8 +2284,8 @@
       "code": "BTC",
       "issuer": "GBVOL67TMUQBGL4TZYNMY3ZQ5WGQYFPFD5VJRWXR72VA33VFNL225PL5",
       "home_domain": "stellarport.io",
-      "ledger": 66315104,
-      "computed_at": "2027-01-02T05:17:48.544Z",
+      "ledger": 66317824,
+      "computed_at": "2027-01-02T09:04:32.354Z",
       "toml": {
         "url": "https://stellarport.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -2290,7 +2315,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 16037,
+        "total": 16035,
         "funded": 2396
       },
       "reserve_link_on_issuer_domain": null,
@@ -2301,8 +2326,8 @@
       "code": "BTC",
       "issuer": "GDPJALI4AZKUU2W426U5WKMAT6CN3AJRPIIRYR2YM54TL2GDWO5O2MZM",
       "home_domain": "ultracapital.xyz",
-      "ledger": 66315104,
-      "computed_at": "2027-01-02T05:17:50.559Z",
+      "ledger": 66317825,
+      "computed_at": "2027-01-02T09:04:34.394Z",
       "toml": {
         "url": "https://ultracapital.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -2332,8 +2357,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 19874,
-        "funded": 3383
+        "total": 19872,
+        "funded": 3382
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -2343,8 +2368,8 @@
       "code": "BTCLN",
       "issuer": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
       "home_domain": "kbtrading.org",
-      "ledger": 66315105,
-      "computed_at": "2027-01-02T05:17:52.574Z",
+      "ledger": 66317825,
+      "computed_at": "2027-01-02T09:04:36.442Z",
       "toml": {
         "url": "https://kbtrading.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -2374,7 +2399,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 8922,
+        "total": 8921,
         "funded": 7112
       },
       "reserve_link_on_issuer_domain": null,
@@ -2385,8 +2410,8 @@
       "code": "BTCZ",
       "issuer": "GAT63G6FINKAES4473ZZZT3SYJVUIXKYBVFBQYQHEZF6EE3VY5AGBTCZ",
       "home_domain": "zeam.money",
-      "ledger": 66315105,
-      "computed_at": "2027-01-02T05:17:53.553Z",
+      "ledger": 66317825,
+      "computed_at": "2027-01-02T09:04:37.466Z",
       "toml": {
         "url": "https://zeam.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -2430,7 +2455,7 @@
       ],
       "supply": null,
       "holders": {
-        "total": 368,
+        "total": 370,
         "funded": 68
       },
       "reserve_link_on_issuer_domain": null,
@@ -2441,8 +2466,8 @@
       "code": "BTU",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315105,
-      "computed_at": "2027-01-02T05:17:55.580Z",
+      "ledger": 66317826,
+      "computed_at": "2027-01-02T09:04:39.372Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2483,8 +2508,8 @@
       "code": "CARTIER",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315110,
-      "computed_at": "2027-01-02T05:18:21.546Z",
+      "ledger": 66317831,
+      "computed_at": "2027-01-02T09:05:05.360Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2525,8 +2550,8 @@
       "code": "CC",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315112,
-      "computed_at": "2027-01-02T05:18:29.544Z",
+      "ledger": 66317832,
+      "computed_at": "2027-01-02T09:05:13.312Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2567,8 +2592,8 @@
       "code": "CCE",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315112,
-      "computed_at": "2027-01-02T05:18:30.532Z",
+      "ledger": 66317833,
+      "computed_at": "2027-01-02T09:05:14.335Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2609,8 +2634,8 @@
       "code": "CEAT",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315113,
-      "computed_at": "2027-01-02T05:18:33.609Z",
+      "ledger": 66317833,
+      "computed_at": "2027-01-02T09:05:17.315Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2651,8 +2676,8 @@
       "code": "CETES",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315114,
-      "computed_at": "2027-01-02T05:18:38.554Z",
+      "ledger": 66317834,
+      "computed_at": "2027-01-02T09:05:22.323Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2672,29 +2697,54 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves#cetes",
-        "checked_at": "2027-01-02T06:21:48.010Z",
+        "checked_at": "2027-01-02T10:06:49.149Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d8e5746c1abdd62fdb7a8dfc8b5439fa799cb5d257d526879b9f245d4dd7446c",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "59360932",
+            "unit": "MXN"
+          }
+        ],
+        "liabilities": {
+          "supply": "56445228.60",
+          "unit": "MXN"
+        },
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "7",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.051655,
+      "coverage_basis": "reserves and liabilities both in MXN",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 1438,
+        "total": 1437,
         "funded": 420
       },
       "reserve_link_on_issuer_domain": true,
@@ -2705,8 +2755,8 @@
       "code": "CETESZ",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315114,
-      "computed_at": "2027-01-02T05:18:38.554Z",
+      "ledger": 66317834,
+      "computed_at": "2027-01-02T09:05:22.323Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2726,14 +2776,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves",
-        "checked_at": "2027-01-02T06:21:48.067Z",
+        "checked_at": "2027-01-02T10:06:49.157Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
@@ -2756,8 +2806,8 @@
       "code": "CIL",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315117,
-      "computed_at": "2027-01-02T05:18:54.512Z",
+      "ledger": 66317838,
+      "computed_at": "2027-01-02T09:05:38.321Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2798,8 +2848,8 @@
       "code": "CLPX",
       "issuer": "GDYSPBVZHPQTYMGSYNOHRZQNLB3ZWFVQ2F7EP7YBOLRGD42XIC3QUX5G",
       "home_domain": "clpx.finance",
-      "ledger": 66315119,
-      "computed_at": "2027-01-02T05:19:07.098Z",
+      "ledger": 66317840,
+      "computed_at": "2027-01-02T09:05:50.370Z",
       "toml": {
         "url": "https://clpx.finance/.well-known/stellar.toml",
         "http_status": 200,
@@ -2829,7 +2879,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 5812,
+        "total": 5813,
         "funded": 4138
       },
       "reserve_link_on_issuer_domain": null,
@@ -2840,8 +2890,8 @@
       "code": "CNP",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315120,
-      "computed_at": "2027-01-02T05:19:10.812Z",
+      "ledger": 66317841,
+      "computed_at": "2027-01-02T09:05:54.322Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2882,8 +2932,8 @@
       "code": "CNTL",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315120,
-      "computed_at": "2027-01-02T05:19:11.921Z",
+      "ledger": 66317841,
+      "computed_at": "2027-01-02T09:05:55.297Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -2924,8 +2974,8 @@
       "code": "CREDIT",
       "issuer": "GBAKUWF2HTJ325PH6VATZQ3UNTK2AGTATR43U52WQCYJ25JNSCF5OFUN",
       "home_domain": "cyberbrawl.io",
-      "ledger": 66315127,
-      "computed_at": "2027-01-02T05:19:45.650Z",
+      "ledger": 66317848,
+      "computed_at": "2027-01-02T09:06:29.319Z",
       "toml": {
         "url": "https://cyberbrawl.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -2966,8 +3016,8 @@
       "code": "CRSL",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315128,
-      "computed_at": "2027-01-02T05:19:50.636Z",
+      "ledger": 66317849,
+      "computed_at": "2027-01-02T09:06:34.292Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3008,8 +3058,8 @@
       "code": "CRU",
       "issuer": "GBOH4PRP2JZIH4JRFZTC426HAI5UY55OP4SWTI53XUBOSRUY6XLNLFZC",
       "home_domain": "centralcru.com",
-      "ledger": 66315128,
-      "computed_at": "2027-01-02T05:19:50.636Z",
+      "ledger": 66317849,
+      "computed_at": "2027-01-02T09:06:34.292Z",
       "toml": {
         "url": "https://centralcru.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3050,8 +3100,8 @@
       "code": "CSR",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315129,
-      "computed_at": "2027-01-02T05:19:56.609Z",
+      "ledger": 66317850,
+      "computed_at": "2027-01-02T09:06:40.294Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3092,8 +3142,8 @@
       "code": "DBG",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315133,
-      "computed_at": "2027-01-02T05:20:16.656Z",
+      "ledger": 66317854,
+      "computed_at": "2027-01-02T09:07:00.280Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3134,8 +3184,8 @@
       "code": "DBlue",
       "issuer": "GB7PWW56VL54VIO7HGK76TQSDACSVG5IP2FFIGTMRHQBVCQAHFZ5BLUE",
       "home_domain": "dblueempowerment.com",
-      "ledger": 66315133,
-      "computed_at": "2027-01-02T05:20:16.656Z",
+      "ledger": 66317854,
+      "computed_at": "2027-01-02T09:07:00.280Z",
       "toml": {
         "url": "https://dblueempowerment.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3176,8 +3226,8 @@
       "code": "DEB",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315134,
-      "computed_at": "2027-01-02T05:20:20.650Z",
+      "ledger": 66317855,
+      "computed_at": "2027-01-02T09:07:04.366Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3218,8 +3268,8 @@
       "code": "DEBEERS",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315134,
-      "computed_at": "2027-01-02T05:20:20.650Z",
+      "ledger": 66317855,
+      "computed_at": "2027-01-02T09:07:04.366Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3260,8 +3310,8 @@
       "code": "DF",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315151,
-      "computed_at": "2027-01-02T05:21:43.681Z",
+      "ledger": 66317872,
+      "computed_at": "2027-01-02T09:08:28.488Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3302,8 +3352,8 @@
       "code": "DMAT",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315155,
-      "computed_at": "2027-01-02T05:22:02.622Z",
+      "ledger": 66317875,
+      "computed_at": "2027-01-02T09:08:47.465Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3344,8 +3394,8 @@
       "code": "DMMK",
       "issuer": "GDMMKKNI5KTQWFEI57ZTCAPFUJFGQSW5YUN5AJ4O2I25JXEU3IL2DZXD",
       "home_domain": "nugpay.app",
-      "ledger": 66315155,
-      "computed_at": "2027-01-02T05:22:03.640Z",
+      "ledger": 66317876,
+      "computed_at": "2027-01-02T09:08:48.472Z",
       "toml": {
         "url": "https://nugpay.app/.well-known/stellar.toml",
         "http_status": 200,
@@ -3375,8 +3425,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 41299,
-        "funded": 33587
+        "total": 41306,
+        "funded": 33596
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -3386,8 +3436,8 @@
       "code": "DOM",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315157,
-      "computed_at": "2027-01-02T05:22:14.625Z",
+      "ledger": 66317878,
+      "computed_at": "2027-01-02T09:08:59.495Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3428,8 +3478,8 @@
       "code": "DTT",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315160,
-      "computed_at": "2027-01-02T05:22:27.614Z",
+      "ledger": 66317880,
+      "computed_at": "2027-01-02T09:09:12.481Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3470,8 +3520,8 @@
       "code": "EDIM",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315163,
-      "computed_at": "2027-01-02T05:22:45.611Z",
+      "ledger": 66317884,
+      "computed_at": "2027-01-02T09:09:30.467Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3512,8 +3562,8 @@
       "code": "ELS",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315166,
-      "computed_at": "2027-01-02T05:22:59.618Z",
+      "ledger": 66317887,
+      "computed_at": "2027-01-02T09:09:44.549Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3554,8 +3604,8 @@
       "code": "ENS",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315168,
-      "computed_at": "2027-01-02T05:23:07.615Z",
+      "ledger": 66317888,
+      "computed_at": "2027-01-02T09:09:52.487Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3596,8 +3646,8 @@
       "code": "ERA",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315169,
-      "computed_at": "2027-01-02T05:23:14.596Z",
+      "ledger": 66317890,
+      "computed_at": "2027-01-02T09:09:59.675Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3638,8 +3688,8 @@
       "code": "ETH",
       "issuer": "GBFXOHVAS43OIWNIO7XLRJAHT3BICFEIKOJLZVXNT572MISM4CMGSOCC",
       "home_domain": "ultracapital.xyz",
-      "ledger": 66315171,
-      "computed_at": "2027-01-02T05:23:22.604Z",
+      "ledger": 66317891,
+      "computed_at": "2027-01-02T09:10:07.506Z",
       "toml": {
         "url": "https://ultracapital.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -3669,7 +3719,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 16253,
+        "total": 16251,
         "funded": 3049
       },
       "reserve_link_on_issuer_domain": null,
@@ -3680,8 +3730,8 @@
       "code": "ETH",
       "issuer": "GBVOL67TMUQBGL4TZYNMY3ZQ5WGQYFPFD5VJRWXR72VA33VFNL225PL5",
       "home_domain": "stellarport.io",
-      "ledger": 66315171,
-      "computed_at": "2027-01-02T05:23:23.584Z",
+      "ledger": 66317892,
+      "computed_at": "2027-01-02T09:10:08.441Z",
       "toml": {
         "url": "https://stellarport.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -3711,7 +3761,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 15725,
+        "total": 15724,
         "funded": 2289
       },
       "reserve_link_on_issuer_domain": null,
@@ -3722,8 +3772,8 @@
       "code": "EURC",
       "issuer": "GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM",
       "home_domain": "mykobo.co",
-      "ledger": 66315172,
-      "computed_at": "2027-01-02T05:23:31.603Z",
+      "ledger": 66317893,
+      "computed_at": "2027-01-02T09:10:16.453Z",
       "toml": {
         "url": "https://mykobo.co/.well-known/stellar.toml",
         "http_status": 200,
@@ -3743,7 +3793,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://www.mykobo.co/attestations/",
-        "checked_at": "2027-01-02T06:21:52.017Z",
+        "checked_at": "2027-01-02T10:06:53.146Z",
         "method": "GET",
         "http_status": 404,
         "final_url": "https://www.mykobo.co/attestations/",
@@ -3773,8 +3823,8 @@
       "code": "EURC",
       "issuer": "GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
       "home_domain": "circle.com",
-      "ledger": 66315172,
-      "computed_at": "2027-01-02T05:23:31.603Z",
+      "ledger": 66317893,
+      "computed_at": "2027-01-02T09:10:16.453Z",
       "toml": {
         "url": "https://circle.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3794,7 +3844,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://www.circle.com/en/transparency",
-        "checked_at": "2027-01-02T06:21:52.271Z",
+        "checked_at": "2027-01-02T10:06:53.394Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.circle.com/transparency",
@@ -3806,18 +3856,43 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-11-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 33,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "457054982",
+            "unit": "EUR"
+          }
+        ],
+        "liabilities": {
+          "supply": "454304368",
+          "unit": "EURC"
+        },
+        "as_of": "2026-11-30T00:00:00.000Z",
+        "attestor": {
+          "name": "Deloitte & Touche LLP",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20November%2026.pdf",
+          "page": "2",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.006054,
+      "coverage_basis": "1 EURC = 1 EUR (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 65442,
-        "funded": 8649
+        "total": 65469,
+        "funded": 8655
       },
       "reserve_link_on_issuer_domain": true,
       "headline": "holders_and_reserve_link"
@@ -3827,8 +3902,8 @@
       "code": "EURMTL",
       "issuer": "GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
       "home_domain": "mtlf.me",
-      "ledger": 66315173,
-      "computed_at": "2027-01-02T05:23:32.586Z",
+      "ledger": 66317893,
+      "computed_at": "2027-01-02T09:10:17.476Z",
       "toml": {
         "url": "https://mtlf.me/.well-known/stellar.toml",
         "http_status": 200,
@@ -3869,8 +3944,8 @@
       "code": "EUROB",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315173,
-      "computed_at": "2027-01-02T05:23:32.586Z",
+      "ledger": 66317893,
+      "computed_at": "2027-01-02T09:10:17.476Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -3890,25 +3965,50 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves#eurob",
-        "checked_at": "2027-01-02T06:21:52.559Z",
+        "checked_at": "2027-01-02T10:06:53.748Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "7767",
+            "unit": "EUR"
+          }
+        ],
+        "liabilities": {
+          "supply": "505.69",
+          "unit": "EUR"
+        },
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "5",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 15.359212,
+      "coverage_basis": "reserves and liabilities both in EUR",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": null,
@@ -3920,8 +4020,8 @@
       "code": "EURS",
       "issuer": "GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ",
       "home_domain": "stasis.net",
-      "ledger": 66315173,
-      "computed_at": "2027-01-02T05:23:34.618Z",
+      "ledger": 66317894,
+      "computed_at": "2027-01-02T09:10:19.473Z",
       "toml": {
         "url": "https://stasis.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -3941,25 +4041,43 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://stasis.net/transparency",
-        "checked_at": "2027-01-02T06:21:52.655Z",
+        "checked_at": "2027-01-02T10:06:53.871Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://stasis.net/transparency",
         "content_type": "text/html;charset=UTF-8",
         "size_bytes": 94752,
         "last_modified": null,
-        "sha256": "1b8c0557df08e8d86cf7c6d8404ac3e52c8ddb07d22280eb1bc652e27d82480c",
+        "sha256": "734796ca8595fcf143df56ae331a7f238339322ea6671732353022d1ca0fc1c6",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
+      "report_date": "2025-12-11T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 387,
+      "stated": {
+        "reserves": [
+          {
+            "type": "cash",
+            "amount": "7382350.66",
+            "unit": "EUR"
+          }
+        ],
+        "liabilities": null,
+        "as_of": "2025-12-11T00:00:00.000Z",
+        "attestor": null,
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api-site.stasis.net/api/dailyStatement/download?id=2301",
+          "page": "1",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
       "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "coverage_basis": "liabilities not stated",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
@@ -3974,8 +4092,8 @@
       "code": "EURS",
       "issuer": "GC76DS44Q6DJ5P6DCOLWINT7SMPEO7JQUKBWLCFXOKS4NHSQ7WO5EURS",
       "home_domain": "eurs.me",
-      "ledger": 66315173,
-      "computed_at": "2027-01-02T05:23:34.618Z",
+      "ledger": 66317894,
+      "computed_at": "2027-01-02T09:10:19.473Z",
       "toml": {
         "url": "https://eurs.me/.well-known/stellar.toml",
         "http_status": 200,
@@ -3995,7 +4113,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://eurs.me/reserves",
-        "checked_at": "2027-01-02T06:21:53.008Z",
+        "checked_at": "2027-01-02T10:06:54.139Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://eurs.me/reserves/",
@@ -4025,8 +4143,8 @@
       "code": "EURx",
       "issuer": "GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
       "home_domain": "assets.fxdao.io",
-      "ledger": 66315173,
-      "computed_at": "2027-01-02T05:23:34.618Z",
+      "ledger": 66317894,
+      "computed_at": "2027-01-02T09:10:19.473Z",
       "toml": {
         "url": "https://assets.fxdao.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -4067,8 +4185,8 @@
       "code": "EURZ",
       "issuer": "GAM5BKSKTHYS6IE4OUHCISGI6YVH75XIMOCG4RB5TR74KZDJRSNKEURZ",
       "home_domain": "zeam.money",
-      "ledger": 66315173,
-      "computed_at": "2027-01-02T05:23:34.618Z",
+      "ledger": 66317894,
+      "computed_at": "2027-01-02T09:10:19.473Z",
       "toml": {
         "url": "https://zeam.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -4098,7 +4216,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 493,
+        "total": 494,
         "funded": 79
       },
       "reserve_link_on_issuer_domain": null,
@@ -4109,8 +4227,8 @@
       "code": "FDT",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315177,
-      "computed_at": "2027-01-02T05:23:55.598Z",
+      "ledger": 66317898,
+      "computed_at": "2027-01-02T09:10:40.479Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4151,8 +4269,8 @@
       "code": "FIRE",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315180,
-      "computed_at": "2027-01-02T05:24:07.584Z",
+      "ledger": 66317900,
+      "computed_at": "2027-01-02T09:10:52.437Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4193,8 +4311,8 @@
       "code": "FORK",
       "issuer": "GD764CKZESSXSSEBQQJLAEZCF4KOWBIAPK27MAPTUDSZY2RUTVPFLOKI",
       "home_domain": "floki-fork.com",
-      "ledger": 66315182,
-      "computed_at": "2027-01-02T05:24:20.609Z",
+      "ledger": 66317903,
+      "computed_at": "2027-01-02T09:11:05.466Z",
       "toml": {
         "url": "https://floki-fork.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4214,7 +4332,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://floki-fork.com",
-        "checked_at": "2027-01-02T06:21:53.181Z",
+        "checked_at": "2027-01-02T10:06:54.396Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://floki-fork.com/",
@@ -4247,8 +4365,8 @@
       "code": "FREEDOM",
       "issuer": "GBVGKPCESZJ5SILAOQLXYRSNUYFIEB6CS3IDVLO34ZLOBQMZQXRZFREE",
       "home_domain": "freedom-djt.net",
-      "ledger": 66315183,
-      "computed_at": "2027-01-02T05:24:26.613Z",
+      "ledger": 66317904,
+      "computed_at": "2027-01-02T09:11:11.507Z",
       "toml": {
         "url": "https://freedom-djt.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -4289,8 +4407,8 @@
       "code": "GBONX",
       "issuer": "GDVWYXJHZ6OIXZCBQGDCG34JAFZUONBU425QHEHTQDG4UE6DTF3OGTPT",
       "home_domain": "mutualfunds.jpmorganchase.co.com",
-      "ledger": 66315188,
-      "computed_at": "2027-01-02T05:24:47.594Z",
+      "ledger": 66317908,
+      "computed_at": "2027-01-02T09:11:32.463Z",
       "toml": {
         "url": "https://mutualfunds.jpmorganchase.co.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4331,8 +4449,8 @@
       "code": "GBPx",
       "issuer": "GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
       "home_domain": "assets.fxdao.io",
-      "ledger": 66315188,
-      "computed_at": "2027-01-02T05:24:48.576Z",
+      "ledger": 66317908,
+      "computed_at": "2027-01-02T09:11:33.614Z",
       "toml": {
         "url": "https://assets.fxdao.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -4373,8 +4491,8 @@
       "code": "GEAGLE",
       "issuer": "GA6U3A3WJREWMRNZX4XQBYV6U3QHWHGFM5ERYMQEB4EHFMAMBVVNCLZ7",
       "home_domain": "sl8.online",
-      "ledger": 66315189,
-      "computed_at": "2027-01-02T05:24:52.574Z",
+      "ledger": 66317909,
+      "computed_at": "2027-01-02T09:11:37.448Z",
       "toml": {
         "url": "https://sl8.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -4404,8 +4522,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 725,
-        "funded": 89
+        "total": 716,
+        "funded": 87
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -4415,8 +4533,8 @@
       "code": "GEMD",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315189,
-      "computed_at": "2027-01-02T05:24:52.574Z",
+      "ledger": 66317909,
+      "computed_at": "2027-01-02T09:11:37.448Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4457,8 +4575,8 @@
       "code": "GILTS",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315191,
-      "computed_at": "2027-01-02T05:25:02.640Z",
+      "ledger": 66317911,
+      "computed_at": "2027-01-02T09:11:47.445Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4478,25 +4596,50 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves#gilts",
-        "checked_at": "2027-01-02T06:21:53.286Z",
+        "checked_at": "2027-01-02T10:06:54.534Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "13261",
+            "unit": "GBP"
+          }
+        ],
+        "liabilities": {
+          "supply": "8790.78",
+          "unit": "GBP"
+        },
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "9",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.508512,
+      "coverage_basis": "reserves and liabilities both in GBP",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": null,
@@ -4508,8 +4651,8 @@
       "code": "GLEN",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315191,
-      "computed_at": "2027-01-02T05:25:04.688Z",
+      "ledger": 66317912,
+      "computed_at": "2027-01-02T09:11:49.445Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4550,8 +4693,8 @@
       "code": "GLEN",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315191,
-      "computed_at": "2027-01-02T05:25:04.688Z",
+      "ledger": 66317912,
+      "computed_at": "2027-01-02T09:11:49.445Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4592,8 +4735,8 @@
       "code": "GMET",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315192,
-      "computed_at": "2027-01-02T05:25:08.773Z",
+      "ledger": 66317913,
+      "computed_at": "2027-01-02T09:11:53.484Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4634,8 +4777,8 @@
       "code": "GMG",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315192,
-      "computed_at": "2027-01-02T05:25:08.773Z",
+      "ledger": 66317913,
+      "computed_at": "2027-01-02T09:11:53.484Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4676,8 +4819,8 @@
       "code": "GMKN",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315192,
-      "computed_at": "2027-01-02T05:25:08.773Z",
+      "ledger": 66317913,
+      "computed_at": "2027-01-02T09:11:53.484Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4718,8 +4861,8 @@
       "code": "GMS",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315192,
-      "computed_at": "2027-01-02T05:25:09.773Z",
+      "ledger": 66317913,
+      "computed_at": "2027-01-02T09:11:54.501Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4760,8 +4903,8 @@
       "code": "GNEN",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315192,
-      "computed_at": "2027-01-02T05:25:11.671Z",
+      "ledger": 66317913,
+      "computed_at": "2027-01-02T09:11:56.499Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4802,8 +4945,8 @@
       "code": "GOLD",
       "issuer": "GB3LY6R3ZYTFLCTXFTT6DJ4D457B5YTK6JWSBVJJDFGMHJXYBBTOIBBT",
       "home_domain": "dokme.com",
-      "ledger": 66315193,
-      "computed_at": "2027-01-02T05:25:15.599Z",
+      "ledger": 66317914,
+      "computed_at": "2027-01-02T09:12:00.435Z",
       "toml": {
         "url": "https://dokme.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4823,25 +4966,43 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://scan.dokme.com/asset/GOLD",
-        "checked_at": "2027-01-02T06:21:53.463Z",
+        "checked_at": "2027-01-02T10:06:54.873Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://scan.dokme.com/asset/GOLD",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 17132,
         "last_modified": null,
-        "sha256": "3631593ba8d18f6bd5f3ab8cbd77cf3c0d43bad6acb5d5e2b2fc80ffea43dbc8",
+        "sha256": "8c4ec43a447269d33276d8f92fe6eae5a0198a8535de12abf38cd9c03e12006c",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": "750 gold",
+            "amount": "1000",
+            "unit": "gram"
+          }
+        ],
+        "liabilities": null,
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": null,
+        "source": "manual",
+        "manual": {
+          "source_url": "https://scan.dokme.com/asset/GOLD",
+          "page": "web page",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
       "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "coverage_basis": "liabilities not stated",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": null,
@@ -4853,8 +5014,8 @@
       "code": "GT",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315199,
-      "computed_at": "2027-01-02T05:25:44.577Z",
+      "ledger": 66317920,
+      "computed_at": "2027-01-02T09:12:29.430Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4895,8 +5056,8 @@
       "code": "GXY",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315200,
-      "computed_at": "2027-01-02T05:25:49.584Z",
+      "ledger": 66317921,
+      "computed_at": "2027-01-02T09:12:34.420Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4937,8 +5098,8 @@
       "code": "GYEN",
       "issuer": "GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB",
       "home_domain": "stablecoin.z.com",
-      "ledger": 66315200,
-      "computed_at": "2027-01-02T05:25:49.584Z",
+      "ledger": 66317921,
+      "computed_at": "2027-01-02T09:12:34.420Z",
       "toml": {
         "url": "https://stablecoin.z.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -4958,7 +5119,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://stablecoin.z.com/attestation/",
-        "checked_at": "2027-01-02T06:21:53.644Z",
+        "checked_at": "2027-01-02T10:06:55.139Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://stablecoin.z.com/attestation/",
@@ -4970,13 +5131,38 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-11-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 33,
+      "stated": {
+        "reserves": [
+          {
+            "type": "cash",
+            "amount": "2100475",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "2100475",
+          "unit": "USD"
+        },
+        "as_of": "2026-11-30T00:00:00.000Z",
+        "attestor": {
+          "name": "The Network Firm LLP",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://stablecoin.z.com/attestation/file/2026-11%20GYEN%20%26%20ZUSD%20Attestation.pdf",
+          "page": "6",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1,
+      "coverage_basis": "reserves and liabilities both in USD",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
@@ -4991,8 +5177,8 @@
       "code": "GZC",
       "issuer": "GCGZCF3IK52DJ6JAFAMDQUGSSTFXNCCLZI5YL2WQZ4SJ4B66T4FRIGZC",
       "home_domain": "gzconstellation.com",
-      "ledger": 66315200,
-      "computed_at": "2027-01-02T05:25:50.589Z",
+      "ledger": 66317921,
+      "computed_at": "2027-01-02T09:12:35.444Z",
       "toml": {
         "url": "https://gzconstellation.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5012,14 +5198,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://gzconstellation.com/proof-of-reserve/",
-        "checked_at": "2027-01-02T06:21:53.785Z",
+        "checked_at": "2027-01-02T10:06:55.623Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://gzconstellation.com/proof-of-reserve/",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 34243,
         "last_modified": "Mon, 30 Nov 2026 19:08:30 GMT",
-        "sha256": "4308eb6004248982a0d011e3c1bd8938a7a7067486cb7f82d56be418c5986a36",
+        "sha256": "17c21c15aad779e4e031119a04bcb01a01a86c01c341eca05f78153e059558fb",
         "error_kind": null,
         "error": null
       },
@@ -5045,8 +5231,8 @@
       "code": "HAYNES",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315201,
-      "computed_at": "2027-01-02T05:25:56.582Z",
+      "ledger": 66317922,
+      "computed_at": "2027-01-02T09:12:41.439Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5087,8 +5273,8 @@
       "code": "HNK",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315204,
-      "computed_at": "2027-01-02T05:26:11.622Z",
+      "ledger": 66317925,
+      "computed_at": "2027-01-02T09:12:56.434Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5129,8 +5315,8 @@
       "code": "HUN",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315208,
-      "computed_at": "2027-01-02T05:26:27.569Z",
+      "ledger": 66317928,
+      "computed_at": "2027-01-02T09:13:12.456Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5171,8 +5357,8 @@
       "code": "HYC",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315208,
-      "computed_at": "2027-01-02T05:26:29.576Z",
+      "ledger": 66317929,
+      "computed_at": "2027-01-02T09:13:14.424Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5213,8 +5399,8 @@
       "code": "IDRT",
       "issuer": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
       "home_domain": "kbtrading.org",
-      "ledger": 66315211,
-      "computed_at": "2027-01-02T05:26:43.573Z",
+      "ledger": 66317932,
+      "computed_at": "2027-01-02T09:13:28.443Z",
       "toml": {
         "url": "https://kbtrading.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -5255,8 +5441,8 @@
       "code": "IGO",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315211,
-      "computed_at": "2027-01-02T05:26:45.599Z",
+      "ledger": 66317932,
+      "computed_at": "2027-01-02T09:13:30.446Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5297,8 +5483,8 @@
       "code": "IMR",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315212,
-      "computed_at": "2027-01-02T05:26:50.578Z",
+      "ledger": 66317933,
+      "computed_at": "2027-01-02T09:13:35.426Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5339,8 +5525,8 @@
       "code": "INTERSTELLAR",
       "issuer": "GBHOCTI4P6TZAMP3GXHUSHVAMESJD2RWXQUI3UAHE3SKXCKFEN4ELTXX",
       "home_domain": "stellarlottery.net",
-      "ledger": 66315216,
-      "computed_at": "2027-01-02T05:27:09.591Z",
+      "ledger": 66317937,
+      "computed_at": "2027-01-02T09:13:54.443Z",
       "toml": {
         "url": "https://stellarlottery.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -5381,8 +5567,8 @@
       "code": "JGL",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315223,
-      "computed_at": "2027-01-02T05:27:47.561Z",
+      "ledger": 66317944,
+      "computed_at": "2027-01-02T09:14:32.417Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5423,8 +5609,8 @@
       "code": "JJN",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315224,
-      "computed_at": "2027-01-02T05:27:48.595Z",
+      "ledger": 66317944,
+      "computed_at": "2027-01-02T09:14:33.418Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5465,8 +5651,8 @@
       "code": "JOHNATM",
       "issuer": "GBVGKPCESZJ5SILAOQLXYRSNUYFIEB6CS3IDVLO34ZLOBQMZQXRZFREE",
       "home_domain": "freedom-djt.net",
-      "ledger": 66315224,
-      "computed_at": "2027-01-02T05:27:51.592Z",
+      "ledger": 66317945,
+      "computed_at": "2027-01-02T09:14:36.412Z",
       "toml": {
         "url": "https://freedom-djt.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -5507,8 +5693,8 @@
       "code": "JOHNFARM",
       "issuer": "GBVGKPCESZJ5SILAOQLXYRSNUYFIEB6CS3IDVLO34ZLOBQMZQXRZFREE",
       "home_domain": "freedom-djt.net",
-      "ledger": 66315224,
-      "computed_at": "2027-01-02T05:27:51.592Z",
+      "ledger": 66317945,
+      "computed_at": "2027-01-02T09:14:36.412Z",
       "toml": {
         "url": "https://freedom-djt.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -5549,8 +5735,8 @@
       "code": "JSR",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315225,
-      "computed_at": "2027-01-02T05:27:58.560Z",
+      "ledger": 66317946,
+      "computed_at": "2027-01-02T09:14:43.419Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5591,8 +5777,8 @@
       "code": "KDU",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315227,
-      "computed_at": "2027-01-02T05:28:07.560Z",
+      "ledger": 66317948,
+      "computed_at": "2027-01-02T09:14:52.427Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5633,8 +5819,8 @@
       "code": "KRLK",
       "issuer": "GD445ZRFZUG2M3UW2VV4JWMFEJOXVDHDMN5AIZM4NDODIDPEM5XRDACM",
       "home_domain": "kurilka.org.ua",
-      "ledger": 66315231,
-      "computed_at": "2027-01-02T05:28:27.564Z",
+      "ledger": 66317952,
+      "computed_at": "2027-01-02T09:15:12.408Z",
       "toml": {
         "url": "https://kurilka.org.ua/.well-known/stellar.toml",
         "http_status": 200,
@@ -5722,8 +5908,8 @@
       "code": "KRO",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315231,
-      "computed_at": "2027-01-02T05:28:27.564Z",
+      "ledger": 66317952,
+      "computed_at": "2027-01-02T09:15:12.408Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5764,8 +5950,8 @@
       "code": "KRW",
       "issuer": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
       "home_domain": "kbtrading.org",
-      "ledger": 66315231,
-      "computed_at": "2027-01-02T05:28:28.575Z",
+      "ledger": 66317952,
+      "computed_at": "2027-01-02T09:15:13.435Z",
       "toml": {
         "url": "https://kbtrading.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -5806,8 +5992,8 @@
       "code": "KTB",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315232,
-      "computed_at": "2027-01-02T05:28:29.575Z",
+      "ledger": 66317953,
+      "computed_at": "2027-01-02T09:15:14.435Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5827,25 +6013,50 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves",
-        "checked_at": "2027-01-02T06:21:48.067Z",
+        "checked_at": "2027-01-02T10:06:49.157Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "240976116",
+            "unit": "KRW"
+          }
+        ],
+        "liabilities": {
+          "supply": "224099359",
+          "unit": "KRW"
+        },
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "8",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.075309,
+      "coverage_basis": "reserves and liabilities both in KRW",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
@@ -5860,8 +6071,8 @@
       "code": "LAC",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315233,
-      "computed_at": "2027-01-02T05:28:34.571Z",
+      "ledger": 66317954,
+      "computed_at": "2027-01-02T09:15:19.454Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5902,8 +6113,8 @@
       "code": "LIQUIDATION",
       "issuer": "GBBPYBBL4YAIRLOBZCRIB6ZX3HEN56AVUMVPBZV3F4XSIKG5DPNUQPRZ",
       "home_domain": "trump-liqevent.org",
-      "ledger": 66315238,
-      "computed_at": "2027-01-02T05:28:59.626Z",
+      "ledger": 66317959,
+      "computed_at": "2027-01-02T09:15:44.460Z",
       "toml": {
         "url": "https://trump-liqevent.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -5944,8 +6155,8 @@
       "code": "LIT",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315238,
-      "computed_at": "2027-01-02T05:29:00.606Z",
+      "ledger": 66317959,
+      "computed_at": "2027-01-02T09:15:45.695Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -5986,8 +6197,8 @@
       "code": "LTC",
       "issuer": "GBVOL67TMUQBGL4TZYNMY3ZQ5WGQYFPFD5VJRWXR72VA33VFNL225PL5",
       "home_domain": "stellarport.io",
-      "ledger": 66315280,
-      "computed_at": "2027-01-02T05:32:31.520Z",
+      "ledger": 66318001,
+      "computed_at": "2027-01-02T09:19:16.552Z",
       "toml": {
         "url": "https://stellarport.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -6028,8 +6239,8 @@
       "code": "LTHM",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315281,
-      "computed_at": "2027-01-02T05:32:32.517Z",
+      "ledger": 66318001,
+      "computed_at": "2027-01-02T09:19:17.582Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6070,8 +6281,8 @@
       "code": "LUC",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315281,
-      "computed_at": "2027-01-02T05:32:34.514Z",
+      "ledger": 66318002,
+      "computed_at": "2027-01-02T09:19:19.550Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6112,8 +6323,8 @@
       "code": "MEX",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315290,
-      "computed_at": "2027-01-02T05:33:21.683Z",
+      "ledger": 66318011,
+      "computed_at": "2027-01-02T09:20:06.566Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6133,25 +6344,47 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves",
-        "checked_at": "2027-01-02T06:21:48.067Z",
+        "checked_at": "2027-01-02T10:06:49.157Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "432047",
+            "unit": "MXN"
+          }
+        ],
+        "liabilities": null,
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "6",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
       "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "coverage_basis": "liabilities not stated",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": null,
@@ -6163,8 +6396,8 @@
       "code": "MEXe",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315290,
-      "computed_at": "2027-01-02T05:33:21.683Z",
+      "ledger": 66318011,
+      "computed_at": "2027-01-02T09:20:06.566Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6184,25 +6417,46 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves#cetes",
-        "checked_at": "2027-01-02T06:21:48.010Z",
+        "checked_at": "2027-01-02T10:06:49.149Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d8e5746c1abdd62fdb7a8dfc8b5439fa799cb5d257d526879b9f245d4dd7446c",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2027-01-02T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 0,
+      "stated": {
+        "reserves": [
+          {
+            "type": "CETES in escrow",
+            "amount": "197828",
+            "unit": "MXN"
+          }
+        ],
+        "liabilities": {
+          "supply": "193538",
+          "unit": "MXN"
+        },
+        "as_of": "2027-01-02T00:00:00.000Z",
+        "attestor": null,
+        "source": "manual",
+        "manual": {
+          "source_url": "https://etherfuse.com/resources/proof-of-reserves",
+          "page": "web page, \"Principal tokens\"",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.022166,
+      "coverage_basis": "reserves and liabilities both in MXN",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": null,
@@ -6214,8 +6468,8 @@
       "code": "MGUSD",
       "issuer": "GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ",
       "home_domain": "mgusd.moneygram.com",
-      "ledger": 66315291,
-      "computed_at": "2027-01-02T05:33:23.545Z",
+      "ledger": 66318011,
+      "computed_at": "2027-01-02T09:20:08.538Z",
       "toml": {
         "url": "https://mgusd.moneygram.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6256,8 +6510,8 @@
       "code": "MIN",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315292,
-      "computed_at": "2027-01-02T05:33:30.507Z",
+      "ledger": 66318013,
+      "computed_at": "2027-01-02T09:20:15.611Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6298,8 +6552,8 @@
       "code": "ML",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315294,
-      "computed_at": "2027-01-02T05:33:38.510Z",
+      "ledger": 66318014,
+      "computed_at": "2027-01-02T09:20:23.541Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6340,8 +6594,8 @@
       "code": "MRF",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315297,
-      "computed_at": "2027-01-02T05:33:54.519Z",
+      "ledger": 66318018,
+      "computed_at": "2027-01-02T09:20:39.542Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6382,8 +6636,8 @@
       "code": "MTC",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315298,
-      "computed_at": "2027-01-02T05:34:00.521Z",
+      "ledger": 66318019,
+      "computed_at": "2027-01-02T09:20:45.549Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6424,8 +6678,8 @@
       "code": "MTL",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315298,
-      "computed_at": "2027-01-02T05:34:00.521Z",
+      "ledger": 66318019,
+      "computed_at": "2027-01-02T09:20:45.549Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6466,8 +6720,8 @@
       "code": "MTRN",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315298,
-      "computed_at": "2027-01-02T05:34:01.528Z",
+      "ledger": 66318019,
+      "computed_at": "2027-01-02T09:20:46.532Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6508,8 +6762,8 @@
       "code": "MVRS",
       "issuer": "GAKH6DXMK45TF7C6ZDJAFHARVRLW4GJIQHC64GX24IUBL4UJ3J7EFDRK",
       "home_domain": "metaversestudios.pages.dev",
-      "ledger": 66315299,
-      "computed_at": "2027-01-02T05:34:06.775Z",
+      "ledger": 66318020,
+      "computed_at": "2027-01-02T09:20:51.520Z",
       "toml": {
         "url": "https://metaversestudios.pages.dev/.well-known/stellar.toml",
         "http_status": 200,
@@ -6529,7 +6783,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://stellar.expert/explorer/public/market?asset=MVRS-GAKH6DXMK45TF7C6ZDJAFHARVRLW4GJIQHC64GX24IUBL4UJ3J7EFDRK",
-        "checked_at": "2027-01-02T06:21:55.009Z",
+        "checked_at": "2027-01-02T10:06:57.172Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://stellar.expert/explorer/public/market?asset=MVRS-GAKH6DXMK45TF7C6ZDJAFHARVRLW4GJIQHC64GX24IUBL4UJ3J7EFDRK",
@@ -6562,8 +6816,8 @@
       "code": "mZAR",
       "issuer": "GCBNWTCCMC32UHZ5OCC2PNMFDGXRVPA7MFFBFFTCVW77SX5PMRB7Q4BY",
       "home_domain": "mzar.co.za",
-      "ledger": 66315300,
-      "computed_at": "2027-01-02T05:34:08.748Z",
+      "ledger": 66318021,
+      "computed_at": "2027-01-02T09:20:53.527Z",
       "toml": {
         "url": "https://mzar.co.za/.well-known/stellar.toml",
         "http_status": 200,
@@ -6583,25 +6837,50 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://mzar.co.za/#mzar-attestations",
-        "checked_at": "2027-01-02T06:21:56.014Z",
+        "checked_at": "2027-01-02T10:06:58.151Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://mzar.co.za/",
         "content_type": "text/html; charset=UTF-8",
         "size_bytes": 261626,
         "last_modified": null,
-        "sha256": "cc3900e5a5cecfd0451613e8db4339451b89bba5e65d6e4f53986a4f3cdbd62c",
+        "sha256": "275795e0816ed9d34824ed1e944bed465ab6b44350174d6989d5e4d5f43e9c8c",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-02-28T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 308,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "4251446.27",
+            "unit": "ZAR"
+          }
+        ],
+        "liabilities": {
+          "supply": "4249400.26",
+          "unit": "mZAR"
+        },
+        "as_of": "2026-02-28T00:00:00.000Z",
+        "attestor": {
+          "name": "Acredo Accounting (Pty) Ltd",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://mzar.co.za/wp-content/uploads/2026/04/mZAR_Attestation_02_26.pdf",
+          "page": "5",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.000481,
+      "coverage_basis": "1 mZAR = 1 ZAR (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
@@ -6616,8 +6895,8 @@
       "code": "NBE",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315301,
-      "computed_at": "2027-01-02T05:34:16.565Z",
+      "ledger": 66318022,
+      "computed_at": "2027-01-02T09:21:01.575Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6658,8 +6937,8 @@
       "code": "NC",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315301,
-      "computed_at": "2027-01-02T05:34:16.565Z",
+      "ledger": 66318022,
+      "computed_at": "2027-01-02T09:21:01.575Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6700,8 +6979,8 @@
       "code": "NDTC",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315302,
-      "computed_at": "2027-01-02T05:34:17.513Z",
+      "ledger": 66318022,
+      "computed_at": "2027-01-02T09:21:02.564Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6742,8 +7021,8 @@
       "code": "NGACT",
       "issuer": "GACOGM2AFHVX7FDLHB6VNU5TRRQENTOUTNW7NDOC3DGQ5CT73G43MUQG",
       "home_domain": "gesara-nesara.org",
-      "ledger": 66315312,
-      "computed_at": "2027-01-02T05:35:10.501Z",
+      "ledger": 66318033,
+      "computed_at": "2027-01-02T09:21:56.725Z",
       "toml": {
         "url": "https://gesara-nesara.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -6773,7 +7052,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 1471,
+        "total": 1472,
         "funded": 1325
       },
       "reserve_link_on_issuer_domain": null,
@@ -6784,8 +7063,8 @@
       "code": "NGNC",
       "issuer": "GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6",
       "home_domain": "ngnc.online",
-      "ledger": 66315312,
-      "computed_at": "2027-01-02T05:35:11.503Z",
+      "ledger": 66318033,
+      "computed_at": "2027-01-02T09:21:57.695Z",
       "toml": {
         "url": "https://ngnc.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -6826,8 +7105,8 @@
       "code": "NNK",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315315,
-      "computed_at": "2027-01-02T05:35:22.515Z",
+      "ledger": 66318035,
+      "computed_at": "2027-01-02T09:22:08.696Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6868,8 +7147,8 @@
       "code": "NTPC",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315319,
-      "computed_at": "2027-01-02T05:35:42.485Z",
+      "ledger": 66318039,
+      "computed_at": "2027-01-02T09:22:28.669Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -6910,8 +7189,8 @@
       "code": "NZDSC",
       "issuer": "GCUIIJ6J6KIOOYOICVFOEVH6XRY3WX4NUZDYGPUCJQZM6R3OFJE2QGY2",
       "home_domain": "audd.digital",
-      "ledger": 66315320,
-      "computed_at": "2027-01-02T05:35:51.474Z",
+      "ledger": 66318042,
+      "computed_at": "2027-01-02T09:22:37.688Z",
       "toml": {
         "url": "https://audd.digital/.well-known/stellar.toml",
         "http_status": 200,
@@ -6931,7 +7210,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://www.audd.digital",
-        "checked_at": "2027-01-02T06:21:45.514Z",
+        "checked_at": "2027-01-02T10:06:45.579Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.audd.digital/",
@@ -6961,8 +7240,8 @@
       "code": "ORE",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315325,
-      "computed_at": "2027-01-02T05:36:16.473Z",
+      "ledger": 66318046,
+      "computed_at": "2027-01-02T09:23:02.763Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7003,8 +7282,8 @@
       "code": "PCC",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315330,
-      "computed_at": "2027-01-02T05:36:40.509Z",
+      "ledger": 66318051,
+      "computed_at": "2027-01-02T09:23:26.674Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7045,8 +7324,8 @@
       "code": "PDL",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315331,
-      "computed_at": "2027-01-02T05:36:42.484Z",
+      "ledger": 66318051,
+      "computed_at": "2027-01-02T09:23:28.700Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7087,8 +7366,8 @@
       "code": "PEN",
       "issuer": "GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN",
       "home_domain": "api.anclap.com",
-      "ledger": 66315331,
-      "computed_at": "2027-01-02T05:36:44.497Z",
+      "ledger": 66318051,
+      "computed_at": "2027-01-02T09:23:30.688Z",
       "toml": {
         "url": "https://api.anclap.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7129,8 +7408,8 @@
       "code": "PEPE",
       "issuer": "GDRVJQAJVABH4GA2RIFTVT4UCVIPVXTJR3XAFJGCZFPI3SXJQBRMPEPE",
       "home_domain": "pepestellar.com",
-      "ledger": 66315331,
-      "computed_at": "2027-01-02T05:36:47.485Z",
+      "ledger": 66318053,
+      "computed_at": "2027-01-02T09:23:33.675Z",
       "toml": {
         "url": "https://pepestellar.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7171,8 +7450,8 @@
       "code": "PICK",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315334,
-      "computed_at": "2027-01-02T05:36:59.500Z",
+      "ledger": 66318055,
+      "computed_at": "2027-01-02T09:23:45.762Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7213,8 +7492,8 @@
       "code": "PIRC",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315335,
-      "computed_at": "2027-01-02T05:37:03.482Z",
+      "ledger": 66318055,
+      "computed_at": "2027-01-02T09:23:49.681Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7255,8 +7534,8 @@
       "code": "PLL",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315336,
-      "computed_at": "2027-01-02T05:37:09.526Z",
+      "ledger": 66318057,
+      "computed_at": "2027-01-02T09:23:57.076Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7297,8 +7576,8 @@
       "code": "PLS",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315337,
-      "computed_at": "2027-01-02T05:37:12.523Z",
+      "ledger": 66318058,
+      "computed_at": "2027-01-02T09:24:00.100Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7339,8 +7618,8 @@
       "code": "POM",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315338,
-      "computed_at": "2027-01-02T05:37:20.474Z",
+      "ledger": 66318059,
+      "computed_at": "2027-01-02T09:24:08.058Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7381,8 +7660,8 @@
       "code": "PSNC",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315342,
-      "computed_at": "2027-01-02T05:37:37.474Z",
+      "ledger": 66318063,
+      "computed_at": "2027-01-02T09:24:26.361Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7423,8 +7702,8 @@
       "code": "PTT",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315342,
-      "computed_at": "2027-01-02T05:37:39.482Z",
+      "ledger": 66318063,
+      "computed_at": "2027-01-02T09:24:28.358Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7465,8 +7744,8 @@
       "code": "PYUSD",
       "issuer": "GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5",
       "home_domain": "token-metadata.paxos.com",
-      "ledger": 66315343,
-      "computed_at": "2027-01-02T05:37:44.488Z",
+      "ledger": 66318065,
+      "computed_at": "2027-01-02T09:24:34.645Z",
       "toml": {
         "url": "https://token-metadata.paxos.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7486,7 +7765,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://www.paxos.com/pyusd-transparency#pyusd-attestations",
-        "checked_at": "2027-01-02T06:21:58.718Z",
+        "checked_at": "2027-01-02T10:07:00.150Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.paxos.com/transparency/pyusd",
@@ -7498,18 +7777,43 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
+      "report_date": "2026-11-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 33,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "2319550078",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "2311579132",
+          "unit": "PYUSD"
+        },
+        "as_of": "2026-11-30T00:00:00.000Z",
+        "attestor": {
+          "name": "KPMG LLP",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://framerusercontent.com/assets/a6gPmqlTHzJPJwIGBUfLe5Nl9x0.pdf",
+          "page": "10",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
       "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "coverage_basis": "units differ (reserves: USD; liabilities: PYUSD)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 12001,
-        "funded": 1115
+        "total": 11999,
+        "funded": 1116
       },
       "reserve_link_on_issuer_domain": true,
       "headline": "holders_and_reserve_link"
@@ -7519,8 +7823,8 @@
       "code": "REET",
       "issuer": "GCNCYRM6XXYYWSKMWYW5JN7Y6DW5GH3MQMIAE2RAUJ3QXMKQ4RGFZETF",
       "home_domain": "ishares.com.de",
-      "ledger": 66315355,
-      "computed_at": "2027-01-02T05:38:45.493Z",
+      "ledger": 66318077,
+      "computed_at": "2027-01-02T09:25:38.136Z",
       "toml": {
         "url": "https://ishares.com.de/.well-known/stellar.toml",
         "http_status": 200,
@@ -7561,8 +7865,8 @@
       "code": "REMX",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315356,
-      "computed_at": "2027-01-02T05:38:48.482Z",
+      "ledger": 66318077,
+      "computed_at": "2027-01-02T09:25:41.102Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7603,8 +7907,8 @@
       "code": "RIO",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315358,
-      "computed_at": "2027-01-02T05:39:00.478Z",
+      "ledger": 66318080,
+      "computed_at": "2027-01-02T09:25:53.098Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7645,8 +7949,8 @@
       "code": "RIPPLEFLIP",
       "issuer": "GA6RDFO33UJFWVUP5XVIBBJ3QTVQJC2TUZQE7DBXOJL2PMV7BGAVCLTT",
       "home_domain": "rplflip.com",
-      "ledger": 66315358,
-      "computed_at": "2027-01-02T05:39:01.462Z",
+      "ledger": 66318081,
+      "computed_at": "2027-01-02T09:25:54.117Z",
       "toml": {
         "url": "https://rplflip.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7676,7 +7980,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 286,
+        "total": 287,
         "funded": 224
       },
       "reserve_link_on_issuer_domain": null,
@@ -7687,8 +7991,8 @@
       "code": "RJG",
       "issuer": "GCXIOFIBGBHNTKERREDKDECDCOS2JF3W4P2T5GDKSX27QIIASQFAJPTW",
       "home_domain": "rawjuiceguru.com",
-      "ledger": 66315359,
-      "computed_at": "2027-01-02T05:39:05.646Z",
+      "ledger": 66318081,
+      "computed_at": "2027-01-02T09:25:58.218Z",
       "toml": {
         "url": "https://rawjuiceguru.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7708,7 +8012,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://rawjuiceguru.com/product/gift-juice-bucks/",
-        "checked_at": "2027-01-02T06:21:59.010Z",
+        "checked_at": "2027-01-02T10:07:00.414Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://rawjuiceguru.com/product/gift-juice-bucks/",
@@ -7738,8 +8042,8 @@
       "code": "RKWL",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315359,
-      "computed_at": "2027-01-02T05:39:05.646Z",
+      "ledger": 66318081,
+      "computed_at": "2027-01-02T09:25:58.218Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7780,8 +8084,8 @@
       "code": "ROOF",
       "issuer": "GB2KC7OOZXA3DLAEIV7KOEASZCOA3YKOADVZ3ZGJVIOYYQYVZ5DCROOF",
       "home_domain": "realtyfund.cc",
-      "ledger": 66315361,
-      "computed_at": "2027-01-02T05:39:16.480Z",
+      "ledger": 66318084,
+      "computed_at": "2027-01-02T09:26:09.218Z",
       "toml": {
         "url": "https://realtyfund.cc/.well-known/stellar.toml",
         "http_status": 200,
@@ -7801,7 +8105,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://realtyfund.cc/verifiedholdings/audit",
-        "checked_at": "2027-01-02T06:21:59.361Z",
+        "checked_at": "2027-01-02T10:07:00.597Z",
         "method": "GET",
         "http_status": 404,
         "final_url": "https://realtyfund.cc/verifiedholdings/audit",
@@ -7831,8 +8135,8 @@
       "code": "RTG",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315363,
-      "computed_at": "2027-01-02T05:39:23.445Z",
+      "ledger": 66318085,
+      "computed_at": "2027-01-02T09:26:16.122Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7873,8 +8177,8 @@
       "code": "RTI",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315363,
-      "computed_at": "2027-01-02T05:39:23.445Z",
+      "ledger": 66318085,
+      "computed_at": "2027-01-02T09:26:16.122Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7915,8 +8219,8 @@
       "code": "S32",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315365,
-      "computed_at": "2027-01-02T05:39:32.474Z",
+      "ledger": 66318087,
+      "computed_at": "2027-01-02T09:26:25.124Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7957,8 +8261,8 @@
       "code": "SAV",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315368,
-      "computed_at": "2027-01-02T05:39:48.460Z",
+      "ledger": 66318090,
+      "computed_at": "2027-01-02T09:26:41.112Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -7999,8 +8303,8 @@
       "code": "SBC",
       "issuer": "GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR",
       "home_domain": "brale.xyz",
-      "ledger": 66315368,
-      "computed_at": "2027-01-02T05:39:49.467Z",
+      "ledger": 66318090,
+      "computed_at": "2027-01-02T09:26:42.104Z",
       "toml": {
         "url": "https://brale.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -8020,7 +8324,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://brale.xyz/stablecoins/SBC",
-        "checked_at": "2027-01-02T06:22:00.020Z",
+        "checked_at": "2027-01-02T10:07:00.841Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://brale.xyz/stablecoins/SBC",
@@ -8032,13 +8336,38 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-09-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 94,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "21593854",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "21593854",
+          "unit": "SBC"
+        },
+        "as_of": "2026-09-30T00:00:00.000Z",
+        "attestor": {
+          "name": "Michael Coglianese, CPA, P.C.",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://brale.xyz/assets/reports/SBC-Stable-Coin-Reserve-Attestation-Report-09-2026.pdf",
+          "page": "2",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1,
+      "coverage_basis": "1 SBC = 1 USD (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": null,
@@ -8050,8 +8379,8 @@
       "code": "SCHN",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315370,
-      "computed_at": "2027-01-02T05:40:01.484Z",
+      "ledger": 66318093,
+      "computed_at": "2027-01-02T09:26:54.107Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8092,8 +8421,8 @@
       "code": "SCI",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315371,
-      "computed_at": "2027-01-02T05:40:03.481Z",
+      "ledger": 66318093,
+      "computed_at": "2027-01-02T09:26:56.125Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8134,8 +8463,8 @@
       "code": "SCIO",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315371,
-      "computed_at": "2027-01-02T05:40:03.481Z",
+      "ledger": 66318093,
+      "computed_at": "2027-01-02T09:26:56.125Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8176,8 +8505,8 @@
       "code": "SCORPIUS",
       "issuer": "GCTMHQDIXYCVDLRU53YB3HX7FBFYF4HVQPAD66QWF55UGSE42UNKMFB2",
       "home_domain": "stellarlottery.net",
-      "ledger": 66315371,
-      "computed_at": "2027-01-02T05:40:04.858Z",
+      "ledger": 66318093,
+      "computed_at": "2027-01-02T09:26:57.113Z",
       "toml": {
         "url": "https://stellarlottery.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -8218,8 +8547,8 @@
       "code": "SEAGLE",
       "issuer": "GA6U3A3WJREWMRNZX4XQBYV6U3QHWHGFM5ERYMQEB4EHFMAMBVVNCLZ7",
       "home_domain": "sl8.online",
-      "ledger": 66315372,
-      "computed_at": "2027-01-02T05:40:09.568Z",
+      "ledger": 66318094,
+      "computed_at": "2027-01-02T09:27:02.100Z",
       "toml": {
         "url": "https://sl8.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -8249,8 +8578,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 693,
-        "funded": 84
+        "total": 684,
+        "funded": 81
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -8260,8 +8589,8 @@
       "code": "SeagullCash",
       "issuer": "GBC2VA3YMAIVB3A77VNRPKMQI3RAPDUDDP7JI2PE426MGKDDJFPRVWP7",
       "home_domain": "seagull-xlm.xyz",
-      "ledger": 66315372,
-      "computed_at": "2027-01-02T05:40:09.568Z",
+      "ledger": 66318094,
+      "computed_at": "2027-01-02T09:27:02.100Z",
       "toml": {
         "url": "https://seagull-xlm.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -8281,7 +8610,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://linktr.ee/boredseagullclub",
-        "checked_at": "2027-01-02T06:22:00.295Z",
+        "checked_at": "2027-01-02T10:07:01.148Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://linktr.ee/boredseagullclub",
@@ -8314,8 +8643,8 @@
       "code": "SGEIGER20",
       "issuer": "GA6U3A3WJREWMRNZX4XQBYV6U3QHWHGFM5ERYMQEB4EHFMAMBVVNCLZ7",
       "home_domain": "sl8.online",
-      "ledger": 66315408,
-      "computed_at": "2027-01-02T05:43:10.424Z",
+      "ledger": 66318130,
+      "computed_at": "2027-01-02T09:30:03.072Z",
       "toml": {
         "url": "https://sl8.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -8356,8 +8685,8 @@
       "code": "SHIB",
       "issuer": "GCNIHNVIXNJFVDPX4IDCKCCUJI5MRUNMBWXEZDPEQNBY2ZEOPTMYFIJJ",
       "home_domain": "stellarmemes.vercel.app",
-      "ledger": 66315410,
-      "computed_at": "2027-01-02T05:43:21.438Z",
+      "ledger": 66318133,
+      "computed_at": "2027-01-02T09:30:14.098Z",
       "toml": {
         "url": "https://stellarmemes.vercel.app/.well-known/stellar.toml",
         "http_status": 200,
@@ -8398,8 +8727,8 @@
       "code": "SHNE",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315411,
-      "computed_at": "2027-01-02T05:43:25.426Z",
+      "ledger": 66318133,
+      "computed_at": "2027-01-02T09:30:18.179Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8440,8 +8769,8 @@
       "code": "SINO",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315414,
-      "computed_at": "2027-01-02T05:43:40.436Z",
+      "ledger": 66318136,
+      "computed_at": "2027-01-02T09:30:33.059Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8482,8 +8811,8 @@
       "code": "SLBG",
       "issuer": "GA7Y4SXJQUND7WO2QSIRPLR7TTOYSE3IOU7S3XDMY4VYCVTAN2SZ7QHD",
       "home_domain": "geen.sl8.com.ua",
-      "ledger": 66315416,
-      "computed_at": "2027-01-02T05:43:49.445Z",
+      "ledger": 66318138,
+      "computed_at": "2027-01-02T09:30:42.178Z",
       "toml": {
         "url": "https://geen.sl8.com.ua/.well-known/stellar.toml",
         "http_status": 200,
@@ -8524,8 +8853,8 @@
       "code": "SLX",
       "issuer": "GBCI6LM7XXEM44OLMEV53WZXKEUQCACURK4NZIHRJN7PAOIYKV7VVXPV",
       "home_domain": "slx.sl8.online",
-      "ledger": 66315417,
-      "computed_at": "2027-01-02T05:43:52.475Z",
+      "ledger": 66318139,
+      "computed_at": "2027-01-02T09:30:45.243Z",
       "toml": {
         "url": "https://slx.sl8.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -8589,8 +8918,8 @@
       "code": "SMT",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315417,
-      "computed_at": "2027-01-02T05:43:56.498Z",
+      "ledger": 66318140,
+      "computed_at": "2027-01-02T09:30:49.220Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8631,8 +8960,8 @@
       "code": "SMTO",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315417,
-      "computed_at": "2027-01-02T05:43:56.498Z",
+      "ledger": 66318140,
+      "computed_at": "2027-01-02T09:30:49.220Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8673,8 +9002,8 @@
       "code": "SOUTH32",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315421,
-      "computed_at": "2027-01-02T05:44:16.415Z",
+      "ledger": 66318144,
+      "computed_at": "2027-01-02T09:31:09.124Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8715,8 +9044,8 @@
       "code": "SQM",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315431,
-      "computed_at": "2027-01-02T05:45:04.428Z",
+      "ledger": 66318153,
+      "computed_at": "2027-01-02T09:31:57.068Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8757,8 +9086,8 @@
       "code": "SSL",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315432,
-      "computed_at": "2027-01-02T05:45:08.428Z",
+      "ledger": 66318154,
+      "computed_at": "2027-01-02T09:32:01.056Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8799,8 +9128,8 @@
       "code": "SSLX",
       "issuer": "GBHFGY3ZNEJWLNO4LBUKLYOCEK4V7ENEBJGPRHHX7JU47GWHBREH37UR",
       "home_domain": "sslx.sl8.online",
-      "ledger": 66315432,
-      "computed_at": "2027-01-02T05:45:09.438Z",
+      "ledger": 66318154,
+      "computed_at": "2027-01-02T09:32:02.075Z",
       "toml": {
         "url": "https://sslx.sl8.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -8857,8 +9186,8 @@
       ],
       "supply": null,
       "holders": {
-        "total": 20986,
-        "funded": 19700
+        "total": 20947,
+        "funded": 19682
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -8868,8 +9197,8 @@
       "code": "SSW",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315432,
-      "computed_at": "2027-01-02T05:45:10.491Z",
+      "ledger": 66318155,
+      "computed_at": "2027-01-02T09:32:03.056Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8910,8 +9239,8 @@
       "code": "StellarPro",
       "issuer": "GBRITVEGSC5A66B3YQUUWRV253IZ55BEWL7RXOOUZIS4C33BV4VB6PRO",
       "home_domain": "stellarpro.net",
-      "ledger": 66315435,
-      "computed_at": "2027-01-02T05:45:26.426Z",
+      "ledger": 66318158,
+      "computed_at": "2027-01-02T09:32:19.065Z",
       "toml": {
         "url": "https://stellarpro.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -8952,8 +9281,8 @@
       "code": "SVK",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315440,
-      "computed_at": "2027-01-02T05:45:50.403Z",
+      "ledger": 66318163,
+      "computed_at": "2027-01-02T09:32:43.041Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -8994,8 +9323,8 @@
       "code": "SYIG",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315441,
-      "computed_at": "2027-01-02T05:45:57.404Z",
+      "ledger": 66318164,
+      "computed_at": "2027-01-02T09:32:50.040Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9036,8 +9365,8 @@
       "code": "TECK",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315444,
-      "computed_at": "2027-01-02T05:46:12.399Z",
+      "ledger": 66318167,
+      "computed_at": "2027-01-02T09:33:05.043Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9078,8 +9407,8 @@
       "code": "TESOURO",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315446,
-      "computed_at": "2027-01-02T05:46:22.407Z",
+      "ledger": 66318169,
+      "computed_at": "2027-01-02T09:33:15.044Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9099,29 +9428,54 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves#tesouro",
-        "checked_at": "2027-01-02T06:22:00.500Z",
+        "checked_at": "2027-01-02T10:07:01.403Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "2777969",
+            "unit": "BRL"
+          }
+        ],
+        "liabilities": {
+          "supply": "2732582.65",
+          "unit": "BRL"
+        },
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "4",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.016609,
+      "coverage_basis": "reserves and liabilities both in BRL",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 225,
+        "total": 224,
         "funded": 99
       },
       "reserve_link_on_issuer_domain": true,
@@ -9132,8 +9486,8 @@
       "code": "TFC",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315447,
-      "computed_at": "2027-01-02T05:46:27.409Z",
+      "ledger": 66318170,
+      "computed_at": "2027-01-02T09:33:20.037Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9174,8 +9528,8 @@
       "code": "TFLIP",
       "issuer": "GBKRDRLEDLUYUQCBQDJMXYMXPCC4ZTGFHRJ6OCTD4UQC4PEJKBRCFIIA",
       "home_domain": "tflip.org",
-      "ledger": 66315448,
-      "computed_at": "2027-01-02T05:46:28.393Z",
+      "ledger": 66318170,
+      "computed_at": "2027-01-02T09:33:21.088Z",
       "toml": {
         "url": "https://tflip.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -9216,8 +9570,8 @@
       "code": "TINTO",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315450,
-      "computed_at": "2027-01-02T05:46:38.391Z",
+      "ledger": 66318172,
+      "computed_at": "2027-01-02T09:33:31.038Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9258,8 +9612,8 @@
       "code": "TLC",
       "issuer": "GDIJJIN5QG5YJNA5SZ5EHEQKF55GOV2OUWXTSJRTNG64R3PS76WDICBJ",
       "home_domain": "lithium.stellar-commodities.com",
-      "ledger": 66315450,
-      "computed_at": "2027-01-02T05:46:40.393Z",
+      "ledger": 66318172,
+      "computed_at": "2027-01-02T09:33:33.033Z",
       "toml": {
         "url": "https://lithium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9300,8 +9654,8 @@
       "code": "TMT",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315450,
-      "computed_at": "2027-01-02T05:46:42.380Z",
+      "ledger": 66318173,
+      "computed_at": "2027-01-02T09:33:35.043Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9342,8 +9696,8 @@
       "code": "TNR",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315451,
-      "computed_at": "2027-01-02T05:46:43.391Z",
+      "ledger": 66318173,
+      "computed_at": "2027-01-02T09:33:36.050Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9384,8 +9738,8 @@
       "code": "TOHO",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315451,
-      "computed_at": "2027-01-02T05:46:44.400Z",
+      "ledger": 66318173,
+      "computed_at": "2027-01-02T09:33:37.041Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9426,8 +9780,8 @@
       "code": "TOYO",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315452,
-      "computed_at": "2027-01-02T05:46:51.393Z",
+      "ledger": 66318175,
+      "computed_at": "2027-01-02T09:33:44.052Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9468,8 +9822,8 @@
       "code": "TRFM",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315454,
-      "computed_at": "2027-01-02T05:46:59.397Z",
+      "ledger": 66318176,
+      "computed_at": "2027-01-02T09:33:52.052Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9510,8 +9864,8 @@
       "code": "TRNX",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315454,
-      "computed_at": "2027-01-02T05:47:00.379Z",
+      "ledger": 66318177,
+      "computed_at": "2027-01-02T09:33:53.041Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9552,8 +9906,8 @@
       "code": "TRS",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315454,
-      "computed_at": "2027-01-02T05:47:01.401Z",
+      "ledger": 66318177,
+      "computed_at": "2027-01-02T09:33:54.042Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9594,8 +9948,8 @@
       "code": "TRUMP",
       "issuer": "GDZEADSFRTEVIXCRSLIA54WXMTNUQIQZDHGDW54F3K52LQNDZJSTRUMP",
       "home_domain": "trumpfightcoin.net",
-      "ledger": 66315455,
-      "computed_at": "2027-01-02T05:47:03.375Z",
+      "ledger": 66318177,
+      "computed_at": "2027-01-02T09:33:56.050Z",
       "toml": {
         "url": "https://trumpfightcoin.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -9636,8 +9990,8 @@
       "code": "TSRC",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315456,
-      "computed_at": "2027-01-02T05:47:11.397Z",
+      "ledger": 66318179,
+      "computed_at": "2027-01-02T09:34:04.103Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9678,8 +10032,8 @@
       "code": "UAF",
       "issuer": "GDT5EUZMXIABSKZAQA4HNTWYOJI2D64DATP6KNVTV4WDZJ3K7FZDRC5E",
       "home_domain": "uaf.sl8.online",
-      "ledger": 66315458,
-      "computed_at": "2027-01-02T05:47:19.377Z",
+      "ledger": 66318180,
+      "computed_at": "2027-01-02T09:34:12.073Z",
       "toml": {
         "url": "https://uaf.sl8.online/.well-known/stellar.toml",
         "http_status": 200,
@@ -9709,8 +10063,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 1180,
-        "funded": 783
+        "total": 1167,
+        "funded": 775
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -9720,8 +10074,8 @@
       "code": "UCC",
       "issuer": "GBA7CPVFM2CCRMY2SZGB46AECMVXAHHBFVZVVUXE6EYRSKJ3BMBJYVC2",
       "home_domain": "unitedcoin.cc",
-      "ledger": 66315459,
-      "computed_at": "2027-01-02T05:47:24.387Z",
+      "ledger": 66318181,
+      "computed_at": "2027-01-02T09:34:17.059Z",
       "toml": {
         "url": "https://unitedcoin.cc/.well-known/stellar.toml",
         "http_status": 200,
@@ -9741,14 +10095,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://unitedcoin.cc/whitepaper/",
-        "checked_at": "2027-01-02T06:22:00.534Z",
+        "checked_at": "2027-01-02T10:07:01.442Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://unitedcoin.cc/whitepaper/",
         "content_type": "text/html; charset=UTF-8",
         "size_bytes": 69388,
         "last_modified": null,
-        "sha256": "190ffea83ffc67d0aaa959bd7147c596ed7aa8f0ff9c937f9a34569edd9891a8",
+        "sha256": "9351a0669b36b3c06a2de29253deb9219c4bb07ed26bd2bd6bd700910c1d6de2",
         "error_kind": null,
         "error": null
       },
@@ -9771,8 +10125,8 @@
       "code": "UCN",
       "issuer": "GBA7CPVFM2CCRMY2SZGB46AECMVXAHHBFVZVVUXE6EYRSKJ3BMBJYVC2",
       "home_domain": "unitedcoin.cc",
-      "ledger": 66315459,
-      "computed_at": "2027-01-02T05:47:24.387Z",
+      "ledger": 66318181,
+      "computed_at": "2027-01-02T09:34:17.059Z",
       "toml": {
         "url": "https://unitedcoin.cc/.well-known/stellar.toml",
         "http_status": 200,
@@ -9792,14 +10146,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://unitedcoin.cc/whitepaper/",
-        "checked_at": "2027-01-02T06:22:00.534Z",
+        "checked_at": "2027-01-02T10:07:01.442Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://unitedcoin.cc/whitepaper/",
         "content_type": "text/html; charset=UTF-8",
         "size_bytes": 69388,
         "last_modified": null,
-        "sha256": "190ffea83ffc67d0aaa959bd7147c596ed7aa8f0ff9c937f9a34569edd9891a8",
+        "sha256": "9351a0669b36b3c06a2de29253deb9219c4bb07ed26bd2bd6bd700910c1d6de2",
         "error_kind": null,
         "error": null
       },
@@ -9822,8 +10176,8 @@
       "code": "UCR",
       "issuer": "GBA7CPVFM2CCRMY2SZGB46AECMVXAHHBFVZVVUXE6EYRSKJ3BMBJYVC2",
       "home_domain": "unitedcoin.cc",
-      "ledger": 66315459,
-      "computed_at": "2027-01-02T05:47:24.387Z",
+      "ledger": 66318181,
+      "computed_at": "2027-01-02T09:34:17.059Z",
       "toml": {
         "url": "https://unitedcoin.cc/.well-known/stellar.toml",
         "http_status": 200,
@@ -9843,14 +10197,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://unitedcoin.cc/whitepaper/",
-        "checked_at": "2027-01-02T06:22:00.534Z",
+        "checked_at": "2027-01-02T10:07:01.442Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://unitedcoin.cc/whitepaper/",
         "content_type": "text/html; charset=UTF-8",
         "size_bytes": 69388,
         "last_modified": null,
-        "sha256": "190ffea83ffc67d0aaa959bd7147c596ed7aa8f0ff9c937f9a34569edd9891a8",
+        "sha256": "9351a0669b36b3c06a2de29253deb9219c4bb07ed26bd2bd6bd700910c1d6de2",
         "error_kind": null,
         "error": null
       },
@@ -9873,8 +10227,8 @@
       "code": "UCS",
       "issuer": "GBA7CPVFM2CCRMY2SZGB46AECMVXAHHBFVZVVUXE6EYRSKJ3BMBJYVC2",
       "home_domain": "unitedcoin.cc",
-      "ledger": 66315459,
-      "computed_at": "2027-01-02T05:47:24.387Z",
+      "ledger": 66318181,
+      "computed_at": "2027-01-02T09:34:17.059Z",
       "toml": {
         "url": "https://unitedcoin.cc/.well-known/stellar.toml",
         "http_status": 200,
@@ -9894,14 +10248,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://unitedcoin.cc/whitepaper/",
-        "checked_at": "2027-01-02T06:22:00.534Z",
+        "checked_at": "2027-01-02T10:07:01.442Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://unitedcoin.cc/whitepaper/",
         "content_type": "text/html; charset=UTF-8",
         "size_bytes": 69388,
         "last_modified": null,
-        "sha256": "190ffea83ffc67d0aaa959bd7147c596ed7aa8f0ff9c937f9a34569edd9891a8",
+        "sha256": "9351a0669b36b3c06a2de29253deb9219c4bb07ed26bd2bd6bd700910c1d6de2",
         "error_kind": null,
         "error": null
       },
@@ -9924,8 +10278,8 @@
       "code": "URU",
       "issuer": "GDZUD6SR64ITXJPRK5R4XV2HRIA3XVZAI7SARJIC3LBICCVYTHZORXKZ",
       "home_domain": "centralura.com",
-      "ledger": 66315462,
-      "computed_at": "2027-01-02T05:47:41.378Z",
+      "ledger": 66318185,
+      "computed_at": "2027-01-02T09:34:34.112Z",
       "toml": {
         "url": "https://centralura.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -9966,8 +10320,8 @@
       "code": "USD",
       "issuer": "GDUKMGUGDZQK6YHYA5Z6AY2G4XDSZPSZ3SW5UN3ARVMO6QSRDWP5YLEX",
       "home_domain": "stablecoin.anchorusd.com",
-      "ledger": 66315464,
-      "computed_at": "2027-01-02T05:47:47.379Z",
+      "ledger": 66318186,
+      "computed_at": "2027-01-02T09:34:40.095Z",
       "toml": {
         "url": "https://stablecoin.anchorusd.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10008,8 +10362,8 @@
       "code": "USDC",
       "issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
       "home_domain": "circle.com",
-      "ledger": 66315464,
-      "computed_at": "2027-01-02T05:47:48.379Z",
+      "ledger": 66318186,
+      "computed_at": "2027-01-02T09:34:41.061Z",
       "toml": {
         "url": "https://circle.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10029,7 +10383,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://www.circle.com/en/transparency",
-        "checked_at": "2027-01-02T06:21:52.271Z",
+        "checked_at": "2027-01-02T10:06:53.394Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.circle.com/transparency",
@@ -10041,18 +10395,43 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-11-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 33,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "68097666030",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "68019310326",
+          "unit": "USDC"
+        },
+        "as_of": "2026-11-30T00:00:00.000Z",
+        "attestor": {
+          "name": "Deloitte & Touche LLP",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20November%2026.pdf",
+          "page": "2",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.001151,
+      "coverage_basis": "1 USDC = 1 USD (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 2649352,
-        "funded": 776862
+        "total": 2649443,
+        "funded": 776847
       },
       "reserve_link_on_issuer_domain": true,
       "headline": "holders_and_reserve_link"
@@ -10062,8 +10441,8 @@
       "code": "USDGLO",
       "issuer": "GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV",
       "home_domain": "app.glodollar.org",
-      "ledger": 66315465,
-      "computed_at": "2027-01-02T05:47:52.396Z",
+      "ledger": 66318187,
+      "computed_at": "2027-01-02T09:34:45.167Z",
       "toml": {
         "url": "https://app.glodollar.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -10083,7 +10462,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://brale.xyz/stablecoins/USDGLO",
-        "checked_at": "2027-01-02T06:22:01.014Z",
+        "checked_at": "2027-01-02T10:07:01.737Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://brale.xyz/stablecoins/USDGLO",
@@ -10095,13 +10474,34 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-09-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 94,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "988057",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "988057",
+          "unit": "USDGLO"
+        },
+        "as_of": "2026-09-30T00:00:00.000Z",
+        "attestor": null,
+        "source": "manual",
+        "manual": {
+          "source_url": "https://brale.xyz/assets/reports/USDGLO-Glo-Dollar-Reserve-Attestation-Report-09-2026.pdf",
+          "page": "1",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1,
+      "coverage_basis": "1 USDGLO = 1 USD (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
@@ -10116,8 +10516,8 @@
       "code": "USDM",
       "issuer": "GDHDC4GBNPMENZAOBB4NCQ25TGZPDRK6ZGWUGSI22TVFATOLRPSUUSDM",
       "home_domain": "mtlf.me",
-      "ledger": 66315465,
-      "computed_at": "2027-01-02T05:47:53.370Z",
+      "ledger": 66318187,
+      "computed_at": "2027-01-02T09:34:46.084Z",
       "toml": {
         "url": "https://mtlf.me/.well-known/stellar.toml",
         "http_status": 200,
@@ -10158,8 +10558,8 @@
       "code": "USDMAU",
       "issuer": "GABL7PXSAV4W4L32PI6E46HLLSMTEUKRDUMAY2Q6JXITNV2QCWABRAOB",
       "home_domain": "mauaccounts.net",
-      "ledger": 66315465,
-      "computed_at": "2027-01-02T05:47:53.370Z",
+      "ledger": 66318187,
+      "computed_at": "2027-01-02T09:34:46.084Z",
       "toml": {
         "url": "https://mauaccounts.net/.well-known/stellar.toml",
         "http_status": 200,
@@ -10200,8 +10600,8 @@
       "code": "USDr",
       "issuer": "GAKJM27QTNLBBZ352HQ4IDR3GWXUXQUEBKBDWOJG7RBH2NVEWUNSYCEF",
       "home_domain": "chainx.pages.dev",
-      "ledger": 66315465,
-      "computed_at": "2027-01-02T05:47:54.387Z",
+      "ledger": 66318187,
+      "computed_at": "2027-01-02T09:34:47.033Z",
       "toml": {
         "url": "https://chainx.pages.dev/.well-known/stellar.toml",
         "http_status": 200,
@@ -10242,8 +10642,8 @@
       "code": "USDX",
       "issuer": "GA5G7HKQBJ4PDKIVE53FOZPY3C7YZI5R4QTDQN3UKILQYME7KUL2CKKH",
       "home_domain": "xgoldmining.com",
-      "ledger": 66315466,
-      "computed_at": "2027-01-02T05:47:57.398Z",
+      "ledger": 66318188,
+      "computed_at": "2027-01-02T09:34:50.122Z",
       "toml": {
         "url": "https://xgoldmining.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10284,8 +10684,8 @@
       "code": "USDx",
       "issuer": "GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
       "home_domain": "assets.fxdao.io",
-      "ledger": 66315466,
-      "computed_at": "2027-01-02T05:47:57.398Z",
+      "ledger": 66318188,
+      "computed_at": "2027-01-02T09:34:50.122Z",
       "toml": {
         "url": "https://assets.fxdao.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -10326,8 +10726,8 @@
       "code": "USDY",
       "issuer": "GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6",
       "home_domain": "ondo.finance",
-      "ledger": 66315466,
-      "computed_at": "2027-01-02T05:47:57.398Z",
+      "ledger": 66318188,
+      "computed_at": "2027-01-02T09:34:50.122Z",
       "toml": {
         "url": "https://ondo.finance/.well-known/stellar.toml",
         "http_status": 200,
@@ -10347,29 +10747,54 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://ondo.finance/usdy",
-        "checked_at": "2027-01-02T06:22:01.127Z",
+        "checked_at": "2027-01-02T10:07:01.946Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://ondo.finance/usdy",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 792311,
         "last_modified": null,
-        "sha256": "e576598e560f8fb35578f1a697b487da555b6f72c46584b5bfe761ad25ccadbb",
+        "sha256": "7c01edcb3a699d85ae264e80a5f5d7b48ee35bc1e8fe1df4990f1ee2291cec53",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-28T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 5,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "1991123764.98",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "1957000704.42",
+          "unit": "USD"
+        },
+        "as_of": "2026-12-28T00:00:00.000Z",
+        "attestor": {
+          "name": "Ankura Trust Company, LLC",
+          "stellar_key": null,
+          "role": "verification agent"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://www.dropbox.com/scl/fo/375wdvar3rbc7o23nxsgp/AMi2KKI-esP9At1jsLqkxQI/2026/12%20December?rlkey=4icqn1z9bez725wywr30fx52a&dl=0&preview=Ondo+USDY+LLC_ATCAttest_261228.pdf",
+          "page": "1",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.017436,
+      "coverage_basis": "reserves and liabilities both in USD",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 3499,
+        "total": 3497,
         "funded": 738
       },
       "reserve_link_on_issuer_domain": true,
@@ -10380,8 +10805,8 @@
       "code": "USDZ",
       "issuer": "GAKTLPC4ZV37SSCITQ5IS5AQ4WPF4CF4VZJQPPAROSGXMYOATF5U6XPR",
       "home_domain": "zeam.money",
-      "ledger": 66315466,
-      "computed_at": "2027-01-02T05:47:58.395Z",
+      "ledger": 66318188,
+      "computed_at": "2027-01-02T09:34:51.060Z",
       "toml": {
         "url": "https://zeam.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -10401,7 +10826,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://zeam.money/transparency",
-        "checked_at": "2027-01-02T06:22:01.315Z",
+        "checked_at": "2027-01-02T10:07:02.128Z",
         "method": "GET",
         "http_status": 403,
         "final_url": "https://www.zeam.money/transparency",
@@ -10423,7 +10848,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 181424,
+        "total": 181425,
         "funded": 11439
       },
       "reserve_link_on_issuer_domain": true,
@@ -10434,8 +10859,8 @@
       "code": "USTRY",
       "issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
       "home_domain": "etherfuse.com",
-      "ledger": 66315466,
-      "computed_at": "2027-01-02T05:48:02.386Z",
+      "ledger": 66318189,
+      "computed_at": "2027-01-02T09:34:55.081Z",
       "toml": {
         "url": "https://etherfuse.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10455,30 +10880,55 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://etherfuse.com/resources/proof-of-reserves#ustry",
-        "checked_at": "2027-01-02T06:22:01.421Z",
+        "checked_at": "2027-01-02T10:07:02.142Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://etherfuse.com/resources/proof-of-reserves",
         "content_type": "text/html; charset=utf-8",
         "size_bytes": 407075,
         "last_modified": null,
-        "sha256": "d55b7c59ad254c778d46b9bafe2c4ca3a2bb7c2b7d8c9c87dab633d53907e541",
+        "sha256": "2bfabd4d732a4cdb977086612856ed5777d7d2db60b2e341dfabafe61438a8cd",
         "error_kind": null,
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-12-22T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 11,
+      "stated": {
+        "reserves": [
+          {
+            "type": null,
+            "amount": "12146420",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "12116209.08",
+          "unit": "USD"
+        },
+        "as_of": "2026-12-22T00:00:00.000Z",
+        "attestor": {
+          "name": "BHR México",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf",
+          "page": "10",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 1.002493,
+      "coverage_basis": "reserves and liabilities both in USD",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 1226,
-        "funded": 325
+        "total": 1227,
+        "funded": 326
       },
       "reserve_link_on_issuer_domain": true,
       "headline": "holders_and_reserve_link"
@@ -10488,8 +10938,8 @@
       "code": "VALE",
       "issuer": "GDOCD4N2KBTS2CNLOWVMTFZG3RN5VCFOU6F4XURKV7SXWVHCB2SAJAOP",
       "home_domain": "nickel.stellar-commodities.com",
-      "ledger": 66315467,
-      "computed_at": "2027-01-02T05:48:06.389Z",
+      "ledger": 66318190,
+      "computed_at": "2027-01-02T09:34:59.033Z",
       "toml": {
         "url": "https://nickel.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10530,8 +10980,8 @@
       "code": "VLE",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315471,
-      "computed_at": "2027-01-02T05:48:31.367Z",
+      "ledger": 66318195,
+      "computed_at": "2027-01-02T09:35:24.055Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10572,8 +11022,8 @@
       "code": "VOO",
       "issuer": "GADD5TFJQDUXFGOPMJWWAKVGEN27VT64A3DWKCTUADO7LPN423OVNU26",
       "home_domain": "vanguard.co.com",
-      "ledger": 66315471,
-      "computed_at": "2027-01-02T05:48:35.385Z",
+      "ledger": 66318195,
+      "computed_at": "2027-01-02T09:35:28.020Z",
       "toml": {
         "url": "https://vanguard.co.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10614,8 +11064,8 @@
       "code": "VRGWX",
       "issuer": "GCMRRUFXFTXFI5G5O2J522FUYL7LZSRQK6NJ2WSG67C5B22IIWXPUBAJ",
       "home_domain": "mutualfunds.vanguard.co.com",
-      "ledger": 66315471,
-      "computed_at": "2027-01-02T05:48:37.381Z",
+      "ledger": 66318196,
+      "computed_at": "2027-01-02T09:35:30.038Z",
       "toml": {
         "url": "https://mutualfunds.vanguard.co.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10656,8 +11106,8 @@
       "code": "VRL",
       "issuer": "GCR6FENAHT7GO5W4JEMUXCRZOZ2TDO457OWQHEJYTFNLTOZHKKJBXCWX",
       "home_domain": "diamond.stellar-commodities.com",
-      "ledger": 66315471,
-      "computed_at": "2027-01-02T05:48:37.381Z",
+      "ledger": 66318196,
+      "computed_at": "2027-01-02T09:35:30.038Z",
       "toml": {
         "url": "https://diamond.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10698,8 +11148,8 @@
       "code": "VSMPO",
       "issuer": "GAD7FCIEQ7LNYE3E5VJUE2DB7R6WSHD4NY66IJXPBQ3V7ZMCISKD2LRO",
       "home_domain": "titanium.stellar-commodities.com",
-      "ledger": 66315471,
-      "computed_at": "2027-01-02T05:48:37.381Z",
+      "ledger": 66318196,
+      "computed_at": "2027-01-02T09:35:30.038Z",
       "toml": {
         "url": "https://titanium.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10740,8 +11190,8 @@
       "code": "VST",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315471,
-      "computed_at": "2027-01-02T05:48:38.377Z",
+      "ledger": 66318196,
+      "computed_at": "2027-01-02T09:35:31.016Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10782,8 +11232,8 @@
       "code": "WD",
       "issuer": "GAUUOT4TMJRISCPYTJG75YAAFBOEMUCUXACGLE2JJXVAR3772XDK6OJL",
       "home_domain": "labdia.stellar-commodities.com",
-      "ledger": 66315476,
-      "computed_at": "2027-01-02T05:48:51.517Z",
+      "ledger": 66318198,
+      "computed_at": "2027-01-02T09:35:43.037Z",
       "toml": {
         "url": "https://labdia.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10824,8 +11274,8 @@
       "code": "WES",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315477,
-      "computed_at": "2027-01-02T05:48:55.522Z",
+      "ledger": 66318199,
+      "computed_at": "2027-01-02T09:35:47.030Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10866,8 +11316,8 @@
       "code": "WHC",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315478,
-      "computed_at": "2027-01-02T05:48:58.511Z",
+      "ledger": 66318200,
+      "computed_at": "2027-01-02T09:35:50.125Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10908,8 +11358,8 @@
       "code": "WICC",
       "issuer": "GACKZW62KSR37PEVRN6RUO2GKRONUZ5OHDUAEXJ3HFF3UN4RGDFEIIUU",
       "home_domain": "fchain.io",
-      "ledger": 66315478,
-      "computed_at": "2027-01-02T05:49:02.632Z",
+      "ledger": 66318201,
+      "computed_at": "2027-01-02T09:35:54.031Z",
       "toml": {
         "url": "https://fchain.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -10950,8 +11400,8 @@
       "code": "WLF",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315479,
-      "computed_at": "2027-01-02T05:49:07.581Z",
+      "ledger": 66318202,
+      "computed_at": "2027-01-02T09:35:59.020Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -10992,8 +11442,8 @@
       "code": "WWW",
       "issuer": "GDPJOY5G4XX5KMNHBJNT2KN7EM3Y2U2OG52Z7Q4DK2HZHBOVYOC3WWWW",
       "home_domain": "www-djt.co",
-      "ledger": 66315482,
-      "computed_at": "2027-01-02T05:49:20.706Z",
+      "ledger": 66318204,
+      "computed_at": "2027-01-02T09:36:11.095Z",
       "toml": {
         "url": "https://www-djt.co/.well-known/stellar.toml",
         "http_status": 200,
@@ -11034,8 +11484,8 @@
       "code": "WXLM",
       "issuer": "GBXV2KVBG7A2Q4DSZSMMBZJCDU6AFD23VQQSXOBQUFBTTTUKU3SGDKCC",
       "home_domain": "whipxlm.co",
-      "ledger": 66315482,
-      "computed_at": "2027-01-02T05:49:21.726Z",
+      "ledger": 66318204,
+      "computed_at": "2027-01-02T09:36:12.082Z",
       "toml": {
         "url": "https://whipxlm.co/.well-known/stellar.toml",
         "http_status": 200,
@@ -11076,8 +11526,8 @@
       "code": "XAUa",
       "issuer": "GB2I4YQVCMSKOFRAQYPRNLMCTGMO7OKHQ4YOBSDJ77BG2MYZYNET27YE",
       "home_domain": "gold.assetiko.com",
-      "ledger": 66315485,
-      "computed_at": "2027-01-02T05:49:35.662Z",
+      "ledger": 66318207,
+      "computed_at": "2027-01-02T09:36:26.005Z",
       "toml": {
         "url": "https://gold.assetiko.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11118,8 +11568,8 @@
       "code": "XAUZ",
       "issuer": "GD3MMNHD5U5H732GTLYO7DZVUNGPVP462KVNFO4HALNPP6C7ESQAGOLD",
       "home_domain": "zeam.money",
-      "ledger": 66315486,
-      "computed_at": "2027-01-02T05:49:37.681Z",
+      "ledger": 66318207,
+      "computed_at": "2027-01-02T09:36:28.046Z",
       "toml": {
         "url": "https://zeam.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -11141,7 +11591,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://mint.zeam.money/transparency",
-        "checked_at": "2027-01-02T06:22:02.018Z",
+        "checked_at": "2027-01-02T10:07:02.446Z",
         "method": "GET",
         "http_status": 403,
         "final_url": "https://www.zeam.money/transparency",
@@ -11175,7 +11625,7 @@
       ],
       "supply": null,
       "holders": {
-        "total": 742,
+        "total": 743,
         "funded": 63
       },
       "reserve_link_on_issuer_domain": true,
@@ -11186,8 +11636,8 @@
       "code": "XCHF",
       "issuer": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
       "home_domain": "kbtrading.org",
-      "ledger": 66315486,
-      "computed_at": "2027-01-02T05:49:40.670Z",
+      "ledger": 66318208,
+      "computed_at": "2027-01-02T09:36:31.029Z",
       "toml": {
         "url": "https://kbtrading.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -11207,7 +11657,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://www.swisscryptotokens.ch/wp-content/uploads/2019/06/Prospectus-XCHF-2019-07-v1.0-1.pdf",
-        "checked_at": "2027-01-02T06:22:02.025Z",
+        "checked_at": "2027-01-02T10:07:02.509Z",
         "method": "GET",
         "http_status": null,
         "final_url": null,
@@ -11240,8 +11690,8 @@
       "code": "XRP",
       "issuer": "GBVOL67TMUQBGL4TZYNMY3ZQ5WGQYFPFD5VJRWXR72VA33VFNL225PL5",
       "home_domain": "stellarport.io",
-      "ledger": 66315495,
-      "computed_at": "2027-01-02T05:50:25.665Z",
+      "ledger": 66318217,
+      "computed_at": "2027-01-02T09:37:15.999Z",
       "toml": {
         "url": "https://stellarport.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -11271,7 +11721,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 12208,
+        "total": 12206,
         "funded": 3149
       },
       "reserve_link_on_issuer_domain": null,
@@ -11282,8 +11732,8 @@
       "code": "XRP",
       "issuer": "GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
       "home_domain": "fchain.io",
-      "ledger": 66315495,
-      "computed_at": "2027-01-02T05:50:25.665Z",
+      "ledger": 66318217,
+      "computed_at": "2027-01-02T09:37:15.999Z",
       "toml": {
         "url": "https://fchain.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -11313,8 +11763,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 57728,
-        "funded": 27506
+        "total": 57726,
+        "funded": 27509
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -11324,8 +11774,8 @@
       "code": "XSGD",
       "issuer": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
       "home_domain": "kbtrading.org",
-      "ledger": 66315499,
-      "computed_at": "2027-01-02T05:50:43.652Z",
+      "ledger": 66318221,
+      "computed_at": "2027-01-02T09:37:34.000Z",
       "toml": {
         "url": "https://kbtrading.org/.well-known/stellar.toml",
         "http_status": 200,
@@ -11366,8 +11816,8 @@
       "code": "YAL",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315500,
-      "computed_at": "2027-01-02T05:50:51.653Z",
+      "ledger": 66318222,
+      "computed_at": "2027-01-02T09:37:41.999Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11408,8 +11858,8 @@
       "code": "yBTC",
       "issuer": "GBUVRNH4RW4VLHP4C5MOF46RRIRZLAVHYGX45MVSTKA2F6TMR7E7L6NW",
       "home_domain": "ultracapital.xyz",
-      "ledger": 66315500,
-      "computed_at": "2027-01-02T05:50:53.661Z",
+      "ledger": 66318223,
+      "computed_at": "2027-01-02T09:37:44.108Z",
       "toml": {
         "url": "https://ultracapital.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -11439,7 +11889,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 4674,
+        "total": 4673,
         "funded": 1344
       },
       "reserve_link_on_issuer_domain": null,
@@ -11450,8 +11900,8 @@
       "code": "yETH",
       "issuer": "GDYQNEF2UWTK4L6HITMT53MZ6F5QWO3Q4UVE6SCGC4OMEQIZQQDERQFD",
       "home_domain": "ultracapital.xyz",
-      "ledger": 66315501,
-      "computed_at": "2027-01-02T05:50:56.672Z",
+      "ledger": 66318223,
+      "computed_at": "2027-01-02T09:37:46.995Z",
       "toml": {
         "url": "https://ultracapital.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -11481,7 +11931,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 4286,
+        "total": 4287,
         "funded": 1512
       },
       "reserve_link_on_issuer_domain": null,
@@ -11492,8 +11942,8 @@
       "code": "YHTS",
       "issuer": "GDDBWGSAEG4OXKCHJCKPI2LDMYHOTHR4NPKJSBR7FQVQZKAPNVJ324KE",
       "home_domain": "umbrella-intwaters.pages.dev",
-      "ledger": 66315502,
-      "computed_at": "2027-01-02T05:50:58.644Z",
+      "ledger": 66318224,
+      "computed_at": "2027-01-02T09:37:48.990Z",
       "toml": {
         "url": "https://umbrella-intwaters.pages.dev/.well-known/stellar.toml",
         "http_status": 200,
@@ -11513,7 +11963,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://stellar.expert/explorer/public/asset/YHTS-GDDBWGSAEG4OXKCHJCKPI2LDMYHOTHR4NPKJSBR7FQVQZKAPNVJ324KE-1?filter=markets",
-        "checked_at": "2027-01-02T06:22:02.032Z",
+        "checked_at": "2027-01-02T10:07:02.588Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://stellar.expert/explorer/public/asset/YHTS-GDDBWGSAEG4OXKCHJCKPI2LDMYHOTHR4NPKJSBR7FQVQZKAPNVJ324KE-1?filter=markets",
@@ -11546,8 +11996,8 @@
       "code": "YLDS",
       "issuer": "GAC7MOPTQLQUM3KC24AW4GHS3RLF72LPEZO54AH7EZ6TSMGRB5SOAVH3",
       "home_domain": "www.ylds.com",
-      "ledger": 66315502,
-      "computed_at": "2027-01-02T05:50:59.647Z",
+      "ledger": 66318224,
+      "computed_at": "2027-01-02T09:37:49.997Z",
       "toml": {
         "url": "https://www.ylds.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11567,7 +12017,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://ylds.com",
-        "checked_at": "2027-01-02T06:22:02.334Z",
+        "checked_at": "2027-01-02T10:07:02.854Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.ylds.com/",
@@ -11600,8 +12050,8 @@
       "code": "YNZ",
       "issuer": "GBLXTN45XHGJG5E64HTLQJUM3AWLCGMQAEARXY6MTHBQKUHJWG5UPZHI",
       "home_domain": "coal.stellar-commodities.com",
-      "ledger": 66315502,
-      "computed_at": "2027-01-02T05:51:01.648Z",
+      "ledger": 66318224,
+      "computed_at": "2027-01-02T09:37:51.998Z",
       "toml": {
         "url": "https://coal.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11642,8 +12092,8 @@
       "code": "YRC",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315503,
-      "computed_at": "2027-01-02T05:51:03.670Z",
+      "ledger": 66318225,
+      "computed_at": "2027-01-02T09:37:54.011Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11684,8 +12134,8 @@
       "code": "yUSDC",
       "issuer": "GDGTVWSM4MGS4T7Z6W4RPWOCHE2I6RDFCIFZGS3DOA63LWQTRNZNTTFF",
       "home_domain": "ultracapital.xyz",
-      "ledger": 66315503,
-      "computed_at": "2027-01-02T05:51:06.645Z",
+      "ledger": 66318225,
+      "computed_at": "2027-01-02T09:37:56.995Z",
       "toml": {
         "url": "https://ultracapital.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -11715,8 +12165,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 34840,
-        "funded": 10466
+        "total": 34834,
+        "funded": 10462
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -11726,8 +12176,8 @@
       "code": "yXLM",
       "issuer": "GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55",
       "home_domain": "ultracapital.xyz",
-      "ledger": 66315504,
-      "computed_at": "2027-01-02T05:51:08.673Z",
+      "ledger": 66318226,
+      "computed_at": "2027-01-02T09:37:58.993Z",
       "toml": {
         "url": "https://ultracapital.xyz/.well-known/stellar.toml",
         "http_status": 200,
@@ -11757,8 +12207,8 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 54176,
-        "funded": 24481
+        "total": 54170,
+        "funded": 24480
       },
       "reserve_link_on_issuer_domain": null,
       "headline": "holders"
@@ -11768,8 +12218,8 @@
       "code": "ZARC",
       "issuer": "GAJKJQSVUUPKDWV6SS3COVVREPR5YGJEM2MHKG6AWPNCTX4IUFBPT6MU",
       "home_domain": "tdmarkets.io",
-      "ledger": 66315504,
-      "computed_at": "2027-01-02T05:51:11.733Z",
+      "ledger": 66318226,
+      "computed_at": "2027-01-02T09:38:01.996Z",
       "toml": {
         "url": "https://tdmarkets.io/.well-known/stellar.toml",
         "http_status": 200,
@@ -11789,14 +12239,14 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://www.tdmarkets.io/proof-of-reserves",
-        "checked_at": "2027-01-02T06:22:02.409Z",
+        "checked_at": "2027-01-02T10:07:02.965Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://www.tdmarkets.io/proof-of-reserves/",
         "content_type": "text/html; charset=UTF-8",
         "size_bytes": 52713,
-        "last_modified": "Sat, 02 Jan 2027 06:22:02 GMT",
-        "sha256": "cf26dfa61e8fe5ce168518c9c24cb543e538aed15e46d4b1a64f584b6fb99f67",
+        "last_modified": "Sat, 02 Jan 2027 10:07:03 GMT",
+        "sha256": "6accb706a06f1a0d768aefde9fc39edf42da9a771842cdf60f91785ceed62ece",
         "error_kind": null,
         "error": null
       },
@@ -11819,8 +12269,8 @@
       "code": "ZARZ",
       "issuer": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U",
       "home_domain": "zeam.money",
-      "ledger": 66315504,
-      "computed_at": "2027-01-02T05:51:11.733Z",
+      "ledger": 66318226,
+      "computed_at": "2027-01-02T09:38:01.996Z",
       "toml": {
         "url": "https://zeam.money/.well-known/stellar.toml",
         "http_status": 200,
@@ -11840,7 +12290,7 @@
       "status": "LINK_BROKEN",
       "report_link": {
         "url": "https://zeam.money/transparency",
-        "checked_at": "2027-01-02T06:22:01.315Z",
+        "checked_at": "2027-01-02T10:07:02.128Z",
         "method": "GET",
         "http_status": 403,
         "final_url": "https://www.zeam.money/transparency",
@@ -11862,7 +12312,7 @@
       "collateral": [],
       "supply": null,
       "holders": {
-        "total": 181715,
+        "total": 181716,
         "funded": 28136
       },
       "reserve_link_on_issuer_domain": true,
@@ -11873,8 +12323,8 @@
       "code": "ZEON",
       "issuer": "GCYIPD2C7DMFZ45UNJRFBXDQ57A55LXP7SFGHOJHOT7DPYM3PG2OJB33",
       "home_domain": "rubber.stellar-commodities.com",
-      "ledger": 66315505,
-      "computed_at": "2027-01-02T05:51:14.653Z",
+      "ledger": 66318227,
+      "computed_at": "2027-01-02T09:38:05.009Z",
       "toml": {
         "url": "https://rubber.stellar-commodities.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11915,8 +12365,8 @@
       "code": "ZUSD",
       "issuer": "GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB",
       "home_domain": "stablecoin.z.com",
-      "ledger": 66315507,
-      "computed_at": "2027-01-02T05:51:25.639Z",
+      "ledger": 66318229,
+      "computed_at": "2027-01-02T09:38:15.979Z",
       "toml": {
         "url": "https://stablecoin.z.com/.well-known/stellar.toml",
         "http_status": 200,
@@ -11936,7 +12386,7 @@
       "status": "UNSTRUCTURED_REPORT",
       "report_link": {
         "url": "https://stablecoin.z.com/attestation/",
-        "checked_at": "2027-01-02T06:21:53.644Z",
+        "checked_at": "2027-01-02T10:06:55.139Z",
         "method": "GET",
         "http_status": 200,
         "final_url": "https://stablecoin.z.com/attestation/",
@@ -11948,13 +12398,38 @@
         "error": null
       },
       "report_kind": "html",
-      "report_date": null,
-      "report_date_source": null,
-      "report_age_days": null,
-      "stated": null,
-      "coverage_as_stated": null,
-      "coverage_basis": null,
-      "manually_transcribed": false,
+      "report_date": "2026-11-30T00:00:00.000Z",
+      "report_date_source": "manual",
+      "report_age_days": 33,
+      "stated": {
+        "reserves": [
+          {
+            "type": "cash",
+            "amount": "84738",
+            "unit": "USD"
+          }
+        ],
+        "liabilities": {
+          "supply": "15273",
+          "unit": "ZUSD"
+        },
+        "as_of": "2026-11-30T00:00:00.000Z",
+        "attestor": {
+          "name": "The Network Firm LLP",
+          "stellar_key": null,
+          "role": "independent accountant"
+        },
+        "source": "manual",
+        "manual": {
+          "source_url": "https://stablecoin.z.com/attestation/file/2026-11%20GYEN%20%26%20ZUSD%20Attestation.pdf",
+          "page": "16",
+          "transcribed_on": "2027-01-02",
+          "transcriber": "James Harrison"
+        }
+      },
+      "coverage_as_stated": 5.548222,
+      "coverage_basis": "1 ZUSD = 1 USD (fiat anchor stated in stellar.toml)",
+      "manually_transcribed": true,
       "collateral": [],
       "supply": null,
       "holders": {
