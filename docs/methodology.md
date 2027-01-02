@@ -6,7 +6,8 @@ transcriptions are recorded. For a quick overview, see the
 
 ## What a run does
 
-1. Pages through Horizon `/assets`, keeping assets with a `home_domain`
+1. Pages through Horizon `/assets`, recording the ledger and time of each
+   page and keeping assets with a `home_domain`
    (Horizon's `_links.toml`). Invalid domains are counted and skipped.
 2. Fetches each `stellar.toml` once, follows `toml = "…"` currency links,
    and matches `[[CURRENCIES]]` by code **and** issuer.
@@ -25,6 +26,62 @@ transcriptions are recorded. For a quick overview, see the
 
 A run is resumable: the Horizon cursor, asset list and fetched
 `stellar.toml` files are cached in `data/cache/` (git-ignored).
+
+## How assets are discovered
+
+Discovery starts from the ledger, not from a list of known issuers:
+
+1. Horizon's [`/assets`](https://developers.stellar.org/docs/data/apis/horizon/api-reference/list-all-assets)
+   lists every classic asset. Where the issuing account has a `home_domain`,
+   Horizon adds a link to that domain's `stellar.toml`.
+2. That file is read under
+   [SEP-1](https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0001.md).
+   An asset matches a `[[CURRENCIES]]` entry with its issuer and either its
+   exact `code` or a `code_template` (`?` is any one character). Entries that
+   only link to another file (`toml = "…"`) are followed.
+3. A temporary failure (timeout, network, HTTP 429 or 5xx) is tried a second
+   time.
+
+`summary.toml_files` and `summary.linked_currency_files` say how many files
+were fetched, loaded and failed, by reason. **Coverage is every asset matched
+in a file that loaded.** These are not covered:
+
+- assets whose file did not load in that run; the file count is published, but
+  what such a file would have listed is unknown;
+- assets whose issuer has no `home_domain`, or an invalid one
+  (`assets_invalid_home_domain`);
+- tokens that exist only as a contract (SEP-1's `contract` field), because
+  Horizon's `/assets` does not list them.
+
+## Ledger and time on each record
+
+Every asset record has its own `ledger` and `computed_at`: the ledger in
+Horizon's `Latest-Ledger` header on the page that listed the asset, and the
+time that page arrived. They are `null` if Horizon did not send the header or
+the run resumed an older cache. Other readings keep their own time:
+`report_link.checked_at` for the reserve link and `run.holders_source.fetched_at`
+(`holders_source` in the board file) for holder counts.
+The snapshot's own `ledger` is the last ledger of the whole run.
+
+## Why the full snapshot is much larger than the board
+
+Any issuer can write `is_asset_anchored = true`. In the 2026-12-28 snapshot
+21,301 assets on 439 domains did, and the board showed 257 assets. Of the
+21,301:
+
+- 21,042 had fewer than 50 trustlines, or none that stellar.expert listed;
+- 249 met the board's rule below.
+
+**The full list** is in every
+[release](https://github.com/Garkuwa-Studio/assay-indexer/releases) as
+`snapshot-YYYY-MM-DD.json.gz`. Releases made after 2026-12-28 also have it under
+a fixed name, so this address always gives the newest:
+
+```text
+https://github.com/Garkuwa-Studio/assay-indexer/releases/latest/download/snapshot.json.gz
+```
+
+The board's list is `board.json` at the same address.
 
 ## Headline set
 
@@ -50,6 +107,13 @@ stay in the full snapshot; `self_declared_anchored` counts all of them.
   a manual transcription. A PDF's file date is recorded as
   `report_date_source: "pdf_metadata"` but never used as the report's age.
   HTTP headers are never used.
+- `summary.with_recent_report` counts board assets whose `report_age_days` is
+  known and under 35.
+- `summary.with_unknown_report_date` counts board assets whose reserve link
+  works but whose `report_age_days` is `null`. Read the two together: in the
+  2026-12-28 snapshot all 37 working links had no known report date, so "0
+  recent" meant "not known", not "old". A PDF's file date does not count as
+  known.
 - `coverage_as_stated` = stated reserves ÷ stated liabilities, only when the
   units can be compared without an assumption (same unit, or liabilities in
   the token and reserves in the fiat currency the issuer's stellar.toml
@@ -78,18 +142,48 @@ reserves:
 liabilities: { supply: "1000000.00", unit: USD }
 ```
 
-## Weekly census
+## Daily census
 
-`.github/workflows/census.yml` runs every Monday at 03:00 UTC (and on
-demand from the Actions tab). It runs a fresh census, commits the small
-`data/snapshots/board-YYYY-MM-DD.json`, and publishes a release
-`snapshot-YYYY-MM-DD` with `board.json` and the full snapshot (gzipped).
-Full snapshots are not committed. The board pulls
-`releases/latest/download/board.json` at 08:00 UTC.
+`.github/workflows/census.yml` runs every day at 01:17 UTC, with a backup at
+13:47 UTC that stops if that day's snapshot is already published. GitHub can
+start scheduled runs late (past runs began 5 to 15 hours after their slot), so
+a snapshot is dated by the UTC day its census actually started. Runs never
+overlap; a second run waits for the first.
 
-To test the workflow without publishing, run it manually with
-`max_assets` set (for example 500): a capped run is never committed or
-released.
+A full run on `main` commits the small `data/snapshots/board-YYYY-MM-DD.json`
+and publishes a release `snapshot-YYYY-MM-DD`. Full snapshots are not
+committed. Every run, including a failed one, adds a row to
+[RUN-LOG.md](RUN-LOG.md). A failed run opens an issue labelled
+`census-failure`, or comments on the one already open.
+
+### Limits before publishing
+
+Each run is compared with the last published board file (`src/guard.ts`). Past
+any limit, nothing is published and the last good snapshot stays.
+
+| Measure | Worst past change | Blocked at |
+|---|---|---|
+| Assets with a toml link | never fell | 5% fall |
+| Assets with holder counts | never fell | 10% fall |
+| Assets listed in their toml | 22.5% fall | 40% fall |
+| Self-declared anchored | 16.1% fall | 35% fall |
+| Board assets | 5.0% fall | 15% fall |
+| Working reserve links | 5.6% fall | 30% fall |
+| Previous board assets still present | 89.7% kept | under 80% kept |
+
+"Past" means the 12 snapshots from 2026-10-13 to 2026-12-28, compared in
+order; most are a week apart. The counts that depend on issuer websites swing
+because whole domains, often with about 200 assets each, fail to load in one
+run and load in the next. A rise of more than 35% is noted in the run log but
+not blocked.
+
+### Running it by hand
+
+From the Actions tab. `max_assets` caps a test run. `accept_change` publishes
+past a limit, for use only after checking that the change is real (the blocked
+files are kept as a run artifact for 30 days). `force_failure` tests the
+failure issue. Capped runs, and runs on any branch but `main`, are never
+published.
 
 ## Why Hono
 

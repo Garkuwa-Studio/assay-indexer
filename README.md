@@ -69,7 +69,8 @@ built from.
 ## Learn more
 
 - [Methodology](docs/methodology.md): how a run works, the headline set,
-  manual transcriptions, the weekly census
+  manual transcriptions, the daily census and its limits
+- [Run log](docs/RUN-LOG.md): every census run, including failed ones
 - [Assay](https://github.com/Garkuwa-Studio/assay): the core project
 
 ## Contributing

@@ -103,6 +103,8 @@ describe("enrichSnapshot and boardFile", () => {
     expect(e.summary.by_status.NO_REPORT_LINK).toBe(1);
     expect(e.run.holders_source).toMatchObject({ assets: 2, min_total: 50 });
 
+    expect(e.summary.toml_files).toEqual(snap.summary.toml_files); // kept through enrichment
+
     const b = boardFile(e);
     expect(b.assets.map((a) => a.code).sort()).toEqual(["BOND", "POPULAR", "USDX"]);
     expect(b.assets.every(inHeadline)).toBe(true);

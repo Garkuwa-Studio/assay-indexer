@@ -1,86 +1,257 @@
-# Weekly mainnet census.
-#   1. Runs a fresh census + enrichment (about 1.5 hours).
-#   2. Commits the small board file (data/snapshots/board-YYYY-MM-DD.json),
+# Daily mainnet census.
+#   1. Runs a fresh census + enrichment (about 1 to 1.5 hours).
+#   2. Compares it with the last published snapshot (src/guard.ts). Past a
+#      limit nothing is published and the last good snapshot stays.
+#   3. Commits the small board file (data/snapshots/board-YYYY-MM-DD.json),
 #      which is also the history the board's chart reads.
-#   3. Publishes a GitHub Release "snapshot-YYYY-MM-DD" with the board file
+#   4. Publishes a GitHub Release "snapshot-YYYY-MM-DD" with the board file
 #      and the full snapshot (gzipped). The board pulls from the latest one:
 #      https://github.com/Garkuwa-Studio/assay-indexer/releases/latest/download/board.json
+#   5. Adds a row to docs/RUN-LOG.md. A run that fails opens an issue.
 # Full snapshots (about 25 MB) are not committed, to keep the repo small.
+# Only a full run on main publishes; anything else is a test.
 name: census
 
 on:
   schedule:
-    - cron: "0 3 * * 1" # Mondays 03:00 UTC; the board picks it up at 08:00
+    # Off the hour, when GitHub's queue is shorter. Runs have still started up
+    # to 15 hours after their slot, so a snapshot is dated by its actual start.
+    - cron: "17 1 * * *"
+    # Backup: does nothing if today's snapshot is already published.
+    - cron: "47 13 * * *"
   workflow_dispatch:
     inputs:
       max_assets:
-        description: "Cap the run for testing (leave empty for a full census)"
+        description: "Cap the run for testing; never published (leave empty for a full census)"
         required: false
+      accept_change:
+        description: "Publish even if a limit is passed (only after checking the change is real)"
+        type: boolean
+        default: false
+      force_failure:
+        description: "Fail on purpose, to test the failure issue"
+        type: boolean
+        default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: census
   cancel-in-progress: false
+  queue: max # a waiting run is kept, not replaced
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  BRANCH: ${{ github.ref_name }}
+  RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
 
 jobs:
   census:
     runs-on: ubuntu-latest
     timeout-minutes: 330 # GitHub's limit is 360
+    permissions:
+      contents: write
+    env:
+      MAX_ASSETS: ${{ inputs.max_assets }}
+      PUBLISH: ${{ inputs.max_assets == '' && github.ref == 'refs/heads/main' }}
+    outputs:
+      start: ${{ steps.begin.outputs.start }}
+      skip: ${{ steps.begin.outputs.skip }}
+      ledgers: ${{ steps.files.outputs.ledgers }}
+      blocked: ${{ steps.guard.outputs.blocked }}
+      notes: ${{ steps.guard.outputs.notes }}
+      published: ${{ steps.release.outputs.published }}
     steps:
+      - name: Record the start, and skip if today is already published
+        id: begin
+        env:
+          AUTOMATIC: ${{ github.event_name == 'schedule' && github.run_attempt == 1 }}
+        run: |
+          echo "start=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+          tag="snapshot-$(date -u +%F)"
+          if [ "$AUTOMATIC" = true ] && gh release view "$tag" > /dev/null 2>&1; then
+            echo "$tag is already published; nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Forced failure (test)
+        if: inputs.force_failure
+        run: |
+          echo "Failing on purpose: force_failure was set."
+          exit 1
+
+      # The branch tip, not the commit that queued this run: a run that waited
+      # must compare with the snapshot published meanwhile.
       - uses: actions/checkout@v4
+        if: steps.begin.outputs.skip != 'true'
+        with:
+          ref: ${{ github.ref_name }}
       - uses: pnpm/action-setup@v4
+        if: steps.begin.outputs.skip != 'true'
       - uses: actions/setup-node@v4
+        if: steps.begin.outputs.skip != 'true'
         with:
           node-version-file: .nvmrc
           cache: pnpm
-      - run: pnpm install --frozen-lockfile
+      - name: Install
+        if: steps.begin.outputs.skip != 'true'
+        run: pnpm install --frozen-lockfile
 
       - name: Census and enrichment
+        if: steps.begin.outputs.skip != 'true'
         run: |
-          args="--fresh --concurrency 32"
-          if [ -n "${{ inputs.max_assets }}" ]; then args="$args --max-assets ${{ inputs.max_assets }}"; fi
-          pnpm census $args
+          # Kept aside first: a second run on one day overwrites that day's file.
+          last=$(ls data/snapshots/board-*.json | sort | tail -1)
+          cp "$last" "$RUNNER_TEMP/previous-board.json"
+          args=(--fresh --concurrency 32)
+          if [ -n "$MAX_ASSETS" ]; then args+=(--max-assets "$MAX_ASSETS"); fi
+          pnpm census "${args[@]}"
 
       - name: Find this run's files
         id: files
+        if: steps.begin.outputs.skip != 'true'
         run: |
           board=$(ls data/snapshots/board-*.json | sort | tail -1)
           date=$(basename "$board" .json | sed 's/^board-//')
-          echo "board=$board" >> "$GITHUB_OUTPUT"
-          echo "date=$date" >> "$GITHUB_OUTPUT"
-          echo "full=data/snapshots/$date.json" >> "$GITHUB_OUTPUT"
+          {
+            echo "board=$board"
+            echo "date=$date"
+            echo "full=data/snapshots/$date.json"
+            echo "ledgers=$(jq -r '"\(.ledger_start)–\(.ledger_end)"' "$board")"
+          } >> "$GITHUB_OUTPUT"
           jq -c .summary "$board"
 
-      - name: Refuse a capped run as a published snapshot
-        if: inputs.max_assets != ''
-        run: |
-          echo "Capped test run (max_assets=${{ inputs.max_assets }}): not committing or releasing."
-          exit 0
+      - name: Compare with the last published snapshot
+        id: guard
+        if: steps.begin.outputs.skip != 'true' && inputs.max_assets == ''
+        env:
+          ACCEPT_CHANGE: ${{ inputs.accept_change }}
+          BOARD: ${{ steps.files.outputs.board }}
+        run: pnpm exec tsx src/guard.ts "$RUNNER_TEMP/previous-board.json" "$BOARD"
+
+      - name: Keep a blocked snapshot for checking
+        if: failure() && steps.guard.outputs.blocked != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: blocked-snapshot
+          path: |
+            ${{ steps.files.outputs.board }}
+            ${{ steps.files.outputs.full }}
+          retention-days: 30
 
       - name: Commit the board file
-        if: inputs.max_assets == ''
+        if: steps.begin.outputs.skip != 'true' && env.PUBLISH == 'true'
+        env:
+          BOARD: ${{ steps.files.outputs.board }}
+          DATE: ${{ steps.files.outputs.date }}
         run: |
           git config user.name "assay-census[bot]"
           git config user.email "assay-census[bot]@users.noreply.github.com"
-          git add "${{ steps.files.outputs.board }}"
+          git add "$BOARD"
           git diff --cached --quiet && { echo "No change"; exit 0; }
-          git commit -m "Data: census snapshot ${{ steps.files.outputs.date }}"
-          git push
+          git commit -m "Data: census snapshot $DATE"
+          scripts/push.sh "$BRANCH"
 
       - name: Publish release
-        if: inputs.max_assets == ''
+        id: release
+        if: steps.begin.outputs.skip != 'true' && env.PUBLISH == 'true'
         env:
-          GH_TOKEN: ${{ github.token }}
+          BOARD: ${{ steps.files.outputs.board }}
+          FULL: ${{ steps.files.outputs.full }}
+          DATE: ${{ steps.files.outputs.date }}
         run: |
-          d=${{ steps.files.outputs.date }}
-          cp "${{ steps.files.outputs.board }}" board.json
-          gzip -9 -c "${{ steps.files.outputs.full }}" > "snapshot-$d.json.gz"
+          tag="snapshot-$DATE"
+          cp "$BOARD" board.json
+          gzip -9 -c "$FULL" > "$tag.json.gz"
+          cp "$tag.json.gz" snapshot.json.gz # same file under a name that never changes
           summary=$(jq -r '.summary | "Assets checked: \(.assets_checked) · with a working reserve link: \(.with_working_link) · self-declared anchored: \(.self_declared_anchored)"' board.json)
           ledgers=$(jq -r '"Ledgers \(.ledger_start)–\(.ledger_end), computed \(.computed_at)"' board.json)
-          gh release delete "snapshot-$d" --yes --cleanup-tag 2>/dev/null || true
-          gh release create "snapshot-$d" board.json "snapshot-$d.json.gz" \
-            --title "Census snapshot $d" \
-            --notes "$summary"$'\n\n'"$ledgers"$'\n\n'"board.json: the board's headline set. snapshot-$d.json.gz: every asset the census kept. Figures as stated by issuers or attestors; not an audit, not investment advice." \
-            --latest
+          notes="$summary"$'\n\n'"$ledgers"$'\n\n'"board.json: the board's headline set. $tag.json.gz (also as snapshot.json.gz): every asset the census kept. Figures as stated by issuers or attestors; not an audit, not investment advice."
+          if gh release view "$tag" > /dev/null 2>&1; then
+            # A second run on the same day replaces the files and keeps the release.
+            gh release upload "$tag" board.json "$tag.json.gz" snapshot.json.gz --clobber
+            gh release edit "$tag" --notes "$notes" --latest
+          else
+            gh release create "$tag" board.json "$tag.json.gz" snapshot.json.gz \
+              --title "Census snapshot $DATE" --notes "$notes" --latest
+          fi
+          echo "published=true" >> "$GITHUB_OUTPUT"
+
+  # Separate job, so it also runs after a timeout or a failed setup step.
+  record:
+    needs: census
+    if: always() && needs.census.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      contents: write
+      issues: write
+    steps:
+      - name: Work out the result
+        id: result
+        env:
+          STATUS: ${{ needs.census.result }}
+          START: ${{ needs.census.outputs.start }}
+          PUBLISHED: ${{ needs.census.outputs.published }}
+          BLOCKED: ${{ needs.census.outputs.blocked }}
+          NOTES: ${{ needs.census.outputs.notes }}
+          ATTEMPT: ${{ github.run_attempt }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ "$STATUS" = success ] && [ "$PUBLISHED" = true ]; then result="published"
+          elif [ "$STATUS" = success ]; then result="test run, not published"
+          elif [ -n "$BLOCKED" ]; then result="not published, limit passed: $BLOCKED"
+          else
+            step=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/attempts/$ATTEMPT/jobs" \
+              --jq '[.jobs[] | select(.name == "census") | .steps[]? | select(.conclusion == "failure" or .conclusion == "cancelled" or .conclusion == "timed_out") | .name][0] // empty' || true)
+            result="failed at: ${step:-unknown step}"
+          fi
+          if [ -n "$NOTES" ]; then result="$result; $NOTES"; fi
+          end=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          {
+            echo "result=$result"
+            echo "start=${START:-$end}"
+            echo "end=$end"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the failure issue
+        if: needs.census.result != 'success'
+        env:
+          RESULT: ${{ steps.result.outputs.result }}
+          START: ${{ steps.result.outputs.start }}
+        run: |
+          label=census-failure
+          gh label create "$label" --description "A census run did not publish" --color D4C5F9 --force
+          body="Census run started $START: $RESULT."$'\n\n'"Log: $RUN_URL"$'\n\n'"The last good snapshot is still the latest release. Close this issue once the cause is dealt with; until then, further failures are added as comments."
+          open=$(gh issue list --label "$label" --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then gh issue comment "$open" --body "$body"
+          else gh issue create --title "Census run failed" --label "$label" --body "$body"
+          fi
+
+      - uses: actions/checkout@v4
+        if: always()
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        if: always()
+        with:
+          node-version-file: .nvmrc
+      - name: Add a row to the run log
+        if: always()
+        env:
+          RUN_START: ${{ steps.result.outputs.start }}
+          RUN_END: ${{ steps.result.outputs.end }}
+          RUN_LEDGERS: ${{ needs.census.outputs.ledgers }}
+          RUN_RESULT: ${{ steps.result.outputs.result }}
+          RUN_EVENT: ${{ github.event_name }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          node src/runlog.ts docs/RUN-LOG.md
+          git config user.name "assay-census[bot]"
+          git config user.email "assay-census[bot]@users.noreply.github.com"
+          git add docs/RUN-LOG.md
+          git commit -m "Docs: log census run ${RUN_START:0:10}"
+          scripts/push.sh "$BRANCH"

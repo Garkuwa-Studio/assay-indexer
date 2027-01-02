@@ -1,6 +1,6 @@
 import { parse } from "smol-toml";
 import { classifyError, classifyStatus, type Fetcher } from "../http.js";
-import type { FetchErrorKind } from "../types.js";
+import type { FetchErrorKind, FetchTally } from "../types.js";
 
 export type Toml = Record<string, unknown>;
 
@@ -10,6 +10,8 @@ export interface TomlFetch {
   error_kind: FetchErrorKind | "not_toml" | null;
   error: string | null;
   data: Toml | null;
+  /** Set once a temporary failure has had its second try. */
+  retried?: boolean;
 }
 
 const MAX_TOML_BYTES = 512 * 1024;
@@ -45,13 +47,44 @@ export async function fetchToml(f: Fetcher, url: string): Promise<TomlFetch> {
   }
 }
 
+/** Failures that may pass by themselves. A missing domain or page is not one. */
+export function isTemporary(t: TomlFetch): boolean {
+  return (
+    t.error_kind === "timeout" ||
+    t.error_kind === "network" ||
+    t.error_kind === "http_5xx" ||
+    t.http_status === 429 ||
+    (t.error_kind === "dns" && /EAI_AGAIN/.test(t.error ?? ""))
+  );
+}
+
+export function tally(files: Iterable<TomlFetch>): FetchTally {
+  const out: FetchTally = { total: 0, loaded: 0, failed: {} };
+  for (const t of files) {
+    out.total++;
+    if (t.error_kind) out.failed[t.error_kind] = (out.failed[t.error_kind] ?? 0) + 1;
+    else out.loaded++;
+  }
+  return out;
+}
+
+/** SEP-1 code_template: `?` stands for any single character, e.g. "CORN????????". */
+export function matchesTemplate(template: unknown, code: string): boolean {
+  return (
+    typeof template === "string" &&
+    template.length === code.length &&
+    [...template].every((ch, i) => ch === "?" || ch === code[i])
+  );
+}
+
 export interface CurrencyMatch {
   currency: Toml;
   via: string; // "stellar.toml" or the linked currency TOML URL
 }
 
 /**
- * Find the [[CURRENCIES]] entry for code + issuer. Entries that are only a
+ * Find the [[CURRENCIES]] entry for code + issuer. An exact code wins over a
+ * code_template. Entries that are only a
  * `toml = "…"` link are fetched (via `fetchLinked`, cached by the caller).
  */
 export async function findCurrency(
@@ -67,9 +100,16 @@ export async function findCurrency(
   for (const c of list) {
     if (typeof c.toml === "string" && c.code == null) {
       const linked = await fetchLinked(c.toml);
-      if (linked?.code === code && linked?.issuer === issuer)
+      if (
+        linked?.issuer === issuer &&
+        (linked.code === code || matchesTemplate(linked.code_template, code))
+      )
         return { currency: linked, via: c.toml };
     }
+  }
+  for (const c of list) {
+    if (c.issuer === issuer && matchesTemplate(c.code_template, code))
+      return { currency: c, via: "stellar.toml" };
   }
   return null;
 }

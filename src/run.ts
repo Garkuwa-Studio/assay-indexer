@@ -23,7 +23,14 @@ import {
   reportDate,
   reportStatus,
 } from "./status.js";
-import { fetchToml, findCurrency, sep1Fields, type Toml, type TomlFetch } from "./toml/index.js";
+import {
+  fetchToml,
+  findCurrency,
+  isTemporary,
+  sep1Fields,
+  tally,
+  type TomlFetch,
+} from "./toml/index.js";
 import type { AssetEntry, Snapshot } from "./types.js";
 
 const log = (s: string) => process.stderr.write(`${new Date().toISOString().slice(11, 19)} ${s}\n`);
@@ -95,6 +102,7 @@ export async function runCensus(o: RunOptions): Promise<Snapshot> {
     for await (const ref of listAssetsWithToml(f, {
       cursor: state.cursor,
       horizon,
+      now,
       onInvalid: () => {
         state.invalid++;
       },
@@ -134,14 +142,24 @@ export async function runCensus(o: RunOptions): Promise<Snapshot> {
     if (++done % 250 === 0) log(`  … ${done}/${tomlUrls.length} toml`);
   });
 
-  const linkedCache = new Map<string, Promise<Toml | null>>();
-  const fetchLinked = (url: string) => {
-    if (!linkedCache.has(url))
-      linkedCache.set(
-        url,
-        fetchToml(f, url).then((t) => t.data),
-      );
-    return linkedCache.get(url)!;
+  // Second try for temporary failures, after every other file has been read.
+  const again = tomlUrls.filter((u) => isTemporary(tomls.get(u)!) && !tomls.get(u)!.retried);
+  if (again.length) log(`retrying ${again.length} stellar.toml files that failed temporarily`);
+  await mapPool(again, o.tomlConcurrency ?? 12, async (url) => {
+    const t: TomlFetch = { ...(await fetchToml(f, url)), retried: true };
+    writeFileSync(join(o.cacheDir, "toml", `${hash(url)}.json`), JSON.stringify(t));
+    tomls.set(url, t);
+  });
+
+  const linked = new Map<string, TomlFetch>();
+  const fetchLinked = async (url: string) => {
+    let t = linked.get(url);
+    if (!t) {
+      t = await fetchToml(f, url);
+      if (isTemporary(t)) t = await fetchToml(f, url);
+      linked.set(url, t);
+    }
+    return t.data;
   };
 
   // 3. Match currencies; keep anchored assets and any asset with a reserve link
@@ -191,6 +209,9 @@ export async function runCensus(o: RunOptions): Promise<Snapshot> {
       code: ref.code,
       issuer: ref.issuer,
       home_domain: ref.homeDomain,
+      // Lists cached before these fields existed have neither.
+      ledger: ref.ledger ?? null,
+      computed_at: ref.readAt ?? null,
       toml: {
         url: ref.tomlUrl,
         http_status: t.http_status,
@@ -257,6 +278,8 @@ export async function runCensus(o: RunOptions): Promise<Snapshot> {
       assets_with_toml_link: refs.length,
       assets_listed: listed,
       assets_invalid_home_domain: state.invalid,
+      toml_files: tally(tomls.values()),
+      linked_currency_files: tally(linked.values()),
     }),
     assets,
   };

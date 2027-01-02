@@ -31,7 +31,14 @@ describe("runCensus (fixtures only)", () => {
     expect(by.GOLD!.report_link?.error_kind).toBe("blocked_403");
     expect(by.GOLD!.toml.currency_via).toBe("https://example.org/.well-known/GOLD.toml");
 
+    // Each record carries the ledger of the Horizon page it was read from.
+    expect(snap.assets.every((a) => a.ledger === 64904321)).toBe(true);
+    expect(snap.assets.every((a) => a.computed_at === "2026-10-12T12:00:00.000Z")).toBe(true);
+    expect(snap.ledger).toBe(64905000);
+
     expect(snap.summary).toMatchObject({
+      toml_files: { total: 2, loaded: 1, failed: { not_toml: 1 } },
+      linked_currency_files: { total: 1, loaded: 1, failed: {} },
       assets_with_toml_link: 5,
       assets_listed: 4,
       assets_invalid_home_domain: 1,
@@ -42,6 +49,7 @@ describe("runCensus (fixtures only)", () => {
       with_report_link: 2,
       with_working_link: 2,
       with_recent_report: 2,
+      with_unknown_report_date: 0,
       by_status: {
         NO_REPORT_LINK: 0,
         LINK_BROKEN: 0,

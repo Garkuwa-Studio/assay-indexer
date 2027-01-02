@@ -48,7 +48,8 @@ Checked 2 January 2027. **3 done, 10 partly done, 4 missing.**
 
 Code was read at commit `21fbc5e`; `main` on GitHub differs from it only by
 newer `data/snapshots/board-*.json` files. Lint, typecheck and all 56 tests
-passed. "Latest snapshot" means
+passed. The first three entries under 1.1 were updated later the same day, with
+the daily census work. "Latest snapshot" means
 [snapshot-2026-12-28](https://github.com/Garkuwa-Studio/assay-indexer/releases/tag/snapshot-2026-12-28)
 (ledgers 66232462 to 66233174). Files marked (board) or (docs) are in the
 `assay-board` and `assay-docs` repos; `assay-board` is private.
@@ -56,15 +57,16 @@ passed. "Latest snapshot" means
 ### 1.1 Indexer v1
 
 - **Partly done: 100% of discoverable anchored assets covered, method documented.**
-  - The method is documented in [methodology.md](methodology.md), "What a run does", and implemented in `src/census/horizon.ts` and `src/toml/index.ts`.
-  - Nothing measures the 100%. A `stellar.toml` that fails to load is tried once, and its assets are left out without being counted (`src/run.ts`, steps 2 and 3). In the local cache of the 12 October 2026 run, 12,245 of 19,346 files did not load or parse, 9,395 of them because the domain did not resolve.
-  - Discovery starts from Horizon's asset list and matches exact `code` and `issuer`. Entries that use `code_template` or name only a contract are not matched (`findCurrency` in `src/toml/index.ts`).
+  - The method, and what it does not cover, is in [methodology.md](methodology.md), "How assets are discovered". The code is in `src/census/horizon.ts` and `src/toml/index.ts`.
+  - Runs now count the files that loaded and failed, by reason (`summary.toml_files`), retry temporary failures once and match `code_template`. Tests: `test/toml.test.ts`, `test/run.test.ts`.
+  - Still needed: a published full run with these counts.
 - **Partly done: daily refresh for 7 consecutive days.**
-  - The census is scheduled weekly, not daily (`.github/workflows/census.yml`, line 13). All 11 scheduled runs from 19 October to 28 December 2026 succeeded: [run log](https://github.com/Garkuwa-Studio/assay-indexer/actions/workflows/census.yml).
-  - The board's refresh is weekly too: `.github/workflows/refresh.yml` (board).
+  - The workflow is now daily (`.github/workflows/census.yml`), and every run is recorded in [RUN-LOG.md](RUN-LOG.md). Still needed: 7 consecutive days started by schedule.
+  - Before this, it ran weekly. 10 of the 11 scheduled runs from 19 October to 28 December 2026 succeeded. The 2 November run failed (HTTP 429 from stellar.expert) and was re-run by hand on 3 November.
+  - The board's refresh is still weekly: `.github/workflows/refresh.yml` (board).
 - **Partly done: ledger and timestamp on each asset record.**
-  - They are on the snapshot and on every data response of the API (`meta` in `src/api/app.ts`; `test/api.test.ts`).
-  - The asset record has neither field (`AssetEntry` in `src/types.ts`).
+  - Each record now has its own `ledger` and `computed_at` (`AssetEntry` in `src/types.ts`; tested in `test/run.test.ts`).
+  - Still needed: a published snapshot that contains them.
 - **Partly done: four fixture tests.**
   - Passing in `test/run.test.ts`: broken link (GOLD, HTTP 403), unstructured PDF (BOND, `test/fixtures/report.pdf`), structured report (USDX, `test/fixtures/reserves.json`).
   - A missing link is tested only as a function input (`test/status.test.ts`) and a hand-built record (`test/headline.test.ts`). No fixture asset goes through a run and ends as `NO_REPORT_LINK`.
