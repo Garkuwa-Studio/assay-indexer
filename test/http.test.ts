@@ -54,6 +54,13 @@ describe("getWithRetry", async () => {
     };
     expect(await getWithRetry(f, "https://h.example/x", 5, noSleep)).toEqual({ ok: 1 });
   });
+  it("waits as long as Retry-After asks, and not after the last try", async () => {
+    const waits: number[] = [];
+    const f = async () => new Response("", { status: 429, headers: { "retry-after": "90" } });
+    const sleep = async (ms: number) => void waits.push(ms);
+    await expect(getWithRetry(f, "https://h.example/x", 3, sleep)).rejects.toThrow("HTTP 429");
+    expect(waits).toEqual([90_000, 90_000]);
+  });
   it("does not retry a 404", async () => {
     let n = 0;
     const f = async () => {

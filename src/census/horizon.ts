@@ -19,25 +19,52 @@ export interface AssetRef {
   issuer: string;
   tomlUrl: string;
   homeDomain: string;
+  /** Horizon's Latest-Ledger header on the page this asset was read from; null if absent. */
+  ledger: number | null;
+  /** When that page was received. */
+  readAt: string;
 }
 
 interface Page {
   _embedded: { records: HorizonAsset[] };
 }
 
-/** GET JSON from Horizon, retrying 429/5xx and network errors with backoff. */
+const MAX_WAIT_MS = 120_000;
+
+/** Seconds form of Retry-After, in ms and capped; null when absent or not a number. */
+function retryAfterMs(r: Response): number | null {
+  const s = Number(r.headers.get("retry-after") ?? NaN);
+  return Number.isFinite(s) && s >= 0 ? Math.min(MAX_WAIT_MS, s * 1000) : null;
+}
+
+/** GET JSON, retrying 429/5xx and network errors with backoff (about 2 minutes in all). */
 export async function getWithRetry(
   f: Fetcher,
   url: string,
-  attempts = 5,
+  attempts = 8,
   sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms)),
 ): Promise<unknown> {
+  return (await getPageWithRetry(f, url, attempts, sleep)).body;
+}
+
+/** As getWithRetry, with the ledger from Horizon's Latest-Ledger response header. */
+export async function getPageWithRetry(
+  f: Fetcher,
+  url: string,
+  attempts = 8,
+  sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms)),
+): Promise<{ body: unknown; ledger: number | null }> {
   let last: unknown;
   for (let i = 0; i < attempts; i++) {
+    let wait = Math.min(60_000, 1000 * 2 ** i);
     try {
       const r = await f(url);
-      if (r.ok) return await r.json();
+      if (r.ok) {
+        const header = r.headers.get("latest-ledger") ?? "";
+        return { body: await r.json(), ledger: /^\d+$/.test(header) ? Number(header) : null };
+      }
       await r.body?.cancel();
+      wait = Math.max(wait, retryAfterMs(r) ?? 0);
       last = new Error(`HTTP ${r.status} for ${url}`);
       if (r.status !== 429 && r.status < 500) throw last;
     } catch (e) {
@@ -45,7 +72,7 @@ export async function getWithRetry(
       if (e instanceof Error && /^HTTP 4\d\d/.test(e.message) && !e.message.startsWith("HTTP 429"))
         throw e;
     }
-    await sleep(Math.min(30_000, 1000 * 2 ** i));
+    if (i < attempts - 1) await sleep(wait);
   }
   throw last;
 }
@@ -71,14 +98,18 @@ export async function* listAssetsWithToml(
     onPage?: (cursor: string, seen: number) => void;
     /** Called for a home_domain that does not form a valid URL (e.g. "%%%" seen on mainnet). */
     onInvalid?: (code: string, issuer: string, href: string) => void;
+    now?: () => Date;
   } = {},
 ): AsyncGenerator<AssetRef> {
   const horizon = opts.horizon ?? HORIZON;
+  const now = opts.now ?? (() => new Date());
   let cursor = opts.cursor ?? "";
   let seen = 0;
   for (;;) {
     const url = `${horizon}/assets?limit=200&order=asc${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`;
-    const records = ((await getWithRetry(f, url)) as Page)._embedded.records;
+    const { body, ledger } = await getPageWithRetry(f, url);
+    const readAt = now().toISOString();
+    const records = (body as Page)._embedded.records;
     if (records.length === 0) return;
     for (const a of records) {
       const href = a._links?.toml?.href;
@@ -90,7 +121,14 @@ export async function* listAssetsWithToml(
         opts.onInvalid?.(a.asset_code, a.asset_issuer, href);
         continue;
       }
-      yield { code: a.asset_code, issuer: a.asset_issuer, tomlUrl: href, homeDomain: host };
+      yield {
+        code: a.asset_code,
+        issuer: a.asset_issuer,
+        tomlUrl: href,
+        homeDomain: host,
+        ledger,
+        readAt,
+      };
     }
     seen += records.length;
     cursor = records[records.length - 1]!.paging_token;

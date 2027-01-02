@@ -1,4 +1,4 @@
-import type { AssetEntry, ReportStatus, Snapshot, SnapshotSummary } from "./types.js";
+import type { AssetEntry, FetchTally, ReportStatus, Snapshot, SnapshotSummary } from "./types.js";
 import { headline, HEADLINE_MIN_FUNDED_HOLDERS, isRecent, linkOnIssuerDomain } from "./status.js";
 import type { Holders } from "./holders/index.js";
 
@@ -25,18 +25,22 @@ export function summarize(
     assets_with_toml_link: number;
     assets_listed: number;
     assets_invalid_home_domain: number;
+    toml_files?: FetchTally;
+    linked_currency_files?: FetchTally;
   },
 ): SnapshotSummary {
   const set = assets.filter(inHeadline);
   const by_status = Object.fromEntries(STATUSES.map((s) => [s, 0])) as Record<ReportStatus, number>;
   for (const a of set) by_status[a.status]++;
+  const working = set.filter((a) => a.report_link && !a.report_link.error_kind);
   return {
     ...counts,
     self_declared_anchored: assets.filter((a) => a.sep1.is_asset_anchored === true).length,
     assets_checked: set.length,
     with_report_link: set.filter((a) => a.sep1.attestation_of_reserve).length,
-    with_working_link: set.filter((a) => a.report_link && !a.report_link.error_kind).length,
+    with_working_link: working.length,
     with_recent_report: set.filter((a) => isRecent(a.report_age_days)).length,
+    with_unknown_report_date: working.filter((a) => a.report_age_days == null).length,
     by_status,
     coverage: {
       method: "value-weighted",
@@ -70,6 +74,7 @@ export function enrichSnapshot(
     };
   });
   const { assets_with_toml_link, assets_listed, assets_invalid_home_domain } = s.summary;
+  const { toml_files, linked_currency_files } = s.summary;
   return {
     ...s,
     run: {
@@ -81,6 +86,8 @@ export function enrichSnapshot(
       assets_with_toml_link,
       assets_listed,
       assets_invalid_home_domain: assets_invalid_home_domain ?? 0,
+      ...(toml_files && { toml_files }),
+      ...(linked_currency_files && { linked_currency_files }),
     }),
     assets,
   };

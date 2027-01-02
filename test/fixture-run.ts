@@ -22,6 +22,7 @@ const asset = (code: string, toml: string | null) => ({
 const routes: Record<string, Route> = {
   [H]: { body: { history_latest_ledger: 64905000 } },
   [`${H}/assets?limit=200&order=asc`]: {
+    headers: { "latest-ledger": "64904321" }, // read before the run's last ledger
     body: {
       _embedded: {
         records: [

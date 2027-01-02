@@ -56,6 +56,12 @@ export interface AssetEntry {
   code: string;
   issuer: string;
   home_domain: string | null;
+  /**
+   * Ledger and time at which this asset was read from Horizon, not the
+   * snapshot's. null when Horizon did not say (or in a resumed older cache).
+   */
+  ledger: number | null;
+  computed_at: string | null;
   toml: {
     url: string | null;
     http_status: number | null;
@@ -93,6 +99,13 @@ export interface AssetEntry {
   headline: "holders" | "reserve_link" | "holders_and_reserve_link" | null;
 }
 
+/** How many files were fetched, loaded and failed, by reason. */
+export interface FetchTally {
+  total: number;
+  loaded: number;
+  failed: Partial<Record<FetchErrorKind | "not_toml", number>>;
+}
+
 export interface SnapshotSummary {
   assets_with_toml_link: number;
   assets_listed: number;
@@ -100,11 +113,19 @@ export interface SnapshotSummary {
   assets_invalid_home_domain: number;
   /** Every asset whose stellar.toml says is_asset_anchored = true. */
   self_declared_anchored: number;
+  /**
+   * stellar.toml files fetched, and separate currency files they link to.
+   * Assets whose file did not load cannot be matched. Absent before 2027-01.
+   */
+  toml_files?: FetchTally;
+  linked_currency_files?: FetchTally;
   /** Headline set: anchored, with >= 50 funded holders or a reserve link. The board's "checked" figure. */
   assets_checked: number;
   with_report_link: number;
   with_working_link: number;
   with_recent_report: number; // report_age_days < 35
+  /** Working links whose report date is not known, so they are neither recent nor old. */
+  with_unknown_report_date: number;
   by_status: Record<ReportStatus, number>;
   coverage: {
     method: "value-weighted";
