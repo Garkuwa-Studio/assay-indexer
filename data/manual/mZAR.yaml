@@ -1,0 +1,16 @@
+# Newest report on the page: its 2026 rows for March to December link to 2025 files.
+asset: mZAR-GCBNWTCCMC32UHZ5OCC2PNMFDGXRVPA7MFFBFFTCVW77SX5PMRB7Q4BY
+source_url: https://mzar.co.za/wp-content/uploads/2026/04/mZAR_Attestation_02_26.pdf
+page: 5
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 5: "28 February 2026 at 5pm SAST (hereafter "Report Date and Time")"
+# The web page labels this file 28/02/2025; the report itself says 2026.
+as_of: 2026-02-28
+reserves:
+  # p. 5: "ZAR reserved for mZAR token holders. (Note 2) R4 251 446.27"
+  - { amount: "4251446.27", unit: ZAR }
+# p. 5: "mZAR tokens issued and in circulation. (Notes 1 and 3) mZAR 4 249 400.26"
+liabilities: { supply: "4249400.26", unit: mZAR }
+# p. 4: "Acredo Accounting (Pty) Ltd"
+attestor: { name: Acredo Accounting (Pty) Ltd, role: independent accountant }

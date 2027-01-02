@@ -1,0 +1,15 @@
+# Figures cover USDGLO on all chains, not only Stellar.
+# The file is a one-page statement by the issuer's management; no accountant is named, so attestor is left out.
+asset: USDGLO-GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV
+source_url: https://brale.xyz/assets/reports/USDGLO-Glo-Dollar-Reserve-Attestation-Report-09-2026.pdf
+page: 1
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "as of the reporting date of September 30, 2026, at 11:50pm Eastern Time"
+as_of: 2026-09-30
+reserves:
+  # p. 1: "Fair Value of Reserve Assets $988,057"
+  # The total is used: its two parts add up to 1 less, from rounding in the report.
+  - { amount: "988057", unit: USD }
+# p. 1: "USDGLO Issued 988,057"
+liabilities: { supply: "988057", unit: USDGLO }

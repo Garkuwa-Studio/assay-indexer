@@ -1,0 +1,17 @@
+# Figures cover ZUSD on Ethereum, Stellar and Solana combined.
+asset: ZUSD-GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB
+source_url: https://stablecoin.z.com/attestation/file/2026-11%20GYEN%20%26%20ZUSD%20Attestation.pdf
+# PDF page 16, printed page 4 of the ZUSD report
+page: 16
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 16: "Report Dates November 4, 2026 November 30, 2026" (the later column is used)
+as_of: 2026-11-30
+reserves:
+  # p. 16: "Fair Value of Redemption Assets ... $84,738"
+  # p. 17, note 2: the account also holds GYEN's reserves; ZUSD is allocated the remaining balance.
+  - { type: cash, amount: "84738", unit: USD }
+# p. 16: "ZUSD tokens in circulation ... 15,273"
+liabilities: { supply: "15273", unit: ZUSD }
+# p. 15: "The Network Firm LLP"
+attestor: { name: The Network Firm LLP, role: independent accountant }

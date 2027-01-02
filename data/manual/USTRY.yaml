@@ -1,0 +1,16 @@
+# The report identifies the token as USTRYnGgcHAhdWsanv8BG6vHGd4p7UGgoB9NRd8ei7j.
+# It does not mention Stellar or say which chains its token count covers.
+asset: USTRY-GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+source_url: https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf
+page: 10
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "backed by funds available in bank accounts and investments in financial instruments as of December 22, 2026"
+as_of: 2026-12-22
+reserves:
+  # p. 10: "Total USD $12,146,420"
+  - { amount: "12146420", unit: USD }
+# p. 10: "Token Value in Circulation USD $12,116,209.08"
+liabilities: { supply: "12116209.08", unit: USD }
+# p. 3: signed by "C.P.C. Ramón Máynez Cervantes"; "BHR México" on every page
+attestor: { name: BHR México, role: independent accountant }

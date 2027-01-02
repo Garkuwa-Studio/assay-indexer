@@ -1,0 +1,15 @@
+# Figures cover AUDD on all chains; Stellar is 2,951,744.31 of the total.
+asset: AUDD-GDC7X2MXTYSAKUUGAIQ7J7RPEIM7GXSAIWFYWWH4GLNFECQVJJLB2EEU
+source_url: https://www.audd.digital/documents/assurance/2026-11-agreed-upon-procedures.pdf
+page: 4
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 4: "VERIFICATION OF AUDD RESERVES AS OF 30TH OF NOVEMBER 2026"
+as_of: 2026-11-30
+reserves:
+  # p. 4: "Total: $10,419,563.29", both accounts marked "100% cash"
+  - { type: cash, amount: "10419563.29", unit: AUD }
+# p. 4: "AUDD On-Chain ... 10,258,637.67" (total row)
+liabilities: { supply: "10258637.67", unit: AUDD }
+# p. 2: "This agreed-upon procedures engagement is not an assurance engagement."
+attestor: { name: William Buck Audit (Vic) Pty Ltd, role: agreed-upon procedures }

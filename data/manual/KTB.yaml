@@ -1,0 +1,16 @@
+# The report identifies the token as KTBeXe7VMPMLxBsqDQu4KA9PdSajF3Hkw1y9qRsKqfL.
+# It does not mention Stellar or say which chains its token count covers.
+asset: KTB-GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+source_url: https://api.etherfuse.com/statement/attestation/f31235a0-1d2e-4a2c-8f57-0b3773ee59b6.pdf
+page: 8
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "backed by funds available in bank accounts and investments in financial instruments as of December 22, 2026"
+as_of: 2026-12-22
+reserves:
+  # p. 8: "Total KRW ₩240,976,116"
+  - { amount: "240976116", unit: KRW }
+# p. 8: "Token Value in Circulation KRW ₩224,099,359"
+liabilities: { supply: "224099359", unit: KRW }
+# p. 3: signed by "C.P.C. Ramón Máynez Cervantes"; "BHR México" on every page
+attestor: { name: BHR México, role: independent accountant }

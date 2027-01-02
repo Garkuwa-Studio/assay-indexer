@@ -1,0 +1,18 @@
+# Figures cover GYEN on Ethereum, Stellar and Solana combined.
+asset: GYEN-GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB
+source_url: https://stablecoin.z.com/attestation/file/2026-11%20GYEN%20%26%20ZUSD%20Attestation.pdf
+# PDF page 6, printed page 4 of the GYEN report
+page: 6
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 6: "Report Dates November 4, 2026 November 30, 2026" (the later column is used)
+as_of: 2026-11-30
+reserves:
+  # p. 6: "Fair Value of Redemption Assets ... $2,100,475"
+  # p. 6, note 2: the account also holds ZUSD's reserves; this is the part allocated to GYEN.
+  - { type: cash, amount: "2100475", unit: USD }
+# p. 6: "U.S. dollar equivalent of GYEN in circulation at the Fixed Conversion Rate ... $2,100,475"
+# p. 6: "GYEN tokens in circulation ... 337,105,233"
+liabilities: { supply: "2100475", unit: USD }
+# p. 5: "The Network Firm LLP"
+attestor: { name: The Network Firm LLP, role: independent accountant }

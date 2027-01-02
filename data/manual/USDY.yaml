@@ -1,0 +1,16 @@
+# The report does not split its figures by chain or mention Stellar on the pages read.
+# Newest file in the daily reports folder linked from https://ondo.finance/usdy on 2 January 2027.
+asset: USDY-GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6
+source_url: https://www.dropbox.com/scl/fo/375wdvar3rbc7o23nxsgp/AMi2KKI-esP9At1jsLqkxQI/2026/12%20December?rlkey=4icqn1z9bez725wywr30fx52a&dl=0&preview=Ondo+USDY+LLC_ATCAttest_261228.pdf
+page: 1
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# p. 1: "Date (end of day) 12/28/2026"
+as_of: 2026-12-28
+reserves:
+  # p. 1: "Permitted Assets (at market value) 1,991,123,764.98"
+  - { amount: "1991123764.98", unit: USD }
+# p. 1: "Token Principal Outstanding 1,957,000,704.42" (1,689,393,216.636 tokens at 1.158405)
+liabilities: { supply: "1957000704.42", unit: USD }
+# p. 1: "Ankura Trust Company, LLC, in its capacity as Verification Agent"
+attestor: { name: "Ankura Trust Company, LLC", role: verification agent }

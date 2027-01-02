@@ -1,0 +1,13 @@
+# Live page, read on 2 January 2027; it can change. The PDF report does not cover MEXe.
+asset: MEXe-GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC
+source_url: https://etherfuse.com/resources/proof-of-reserves
+page: web page, "Principal tokens"
+transcribed_on: 2027-01-02
+transcriber: James Harrison
+# "Reported January 2, 2027"
+as_of: 2027-01-02
+reserves:
+  # "In escrow MX$197,828"; "MEXe wraps the CETES Stablebond."
+  - { type: CETES in escrow, amount: "197828", unit: MXN }
+# "Circulating MX$193,538"
+liabilities: { supply: "193538", unit: MXN }
