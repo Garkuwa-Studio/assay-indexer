@@ -10,6 +10,7 @@ history and the published snapshots.
 
 | Date | Start | End | Ledgers | Result | Started by | Log |
 |---|---|---|---|---|---|---|
+| 2027-01-02 | 2027-01-02 03:42 | 2027-01-02 03:42 | unknown | failed at: Forced failure (test) | hand | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/53243600974/attempts/1) |
 | 2026-12-28 | 2026-12-28 10:29 | 2026-12-28 11:31 | 66232462–66233174 | published | schedule | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/52276129787/attempts/1) |
 | 2026-12-21 | 2026-12-21 09:49 | 2026-12-21 10:56 | 66111047–66111818 | published | schedule | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/50773867660/attempts/1) |
 | 2026-12-14 | 2026-12-14 18:04 | 2026-12-14 19:11 | 65996034–65996819 | published | schedule | [run](https://github.com/Garkuwa-Studio/assay-indexer/actions/runs/49355565064/attempts/1) |
